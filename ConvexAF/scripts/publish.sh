@@ -52,6 +52,9 @@ TREE=$(python3 -c 'import json,sys;print(json.dumps({"base_tree":sys.argv[1],"tr
 MSG="ConvexAF publish ${DATE:-sync} ${GAME} ($(date '+%Y-%m-%d %H:%M %Z'))"
 COMMIT=$(gh api "repos/$REPO/git/commits" -f message="$MSG" -f tree="$TREE" -f "parents[]=$BASE" --jq .sha)
 gh api -X PATCH "repos/$REPO/git/refs/heads/$BRANCH" -f sha="$COMMIT" >/dev/null
-echo "pushed $COMMIT"
+# Pages serves from the gh-pages branch (auto-enabled when the branch was created); keep it pointed at main.
+gh api -X PATCH "repos/$REPO/git/refs/heads/gh-pages" -f sha="$COMMIT" -F force=true >/dev/null 2>&1 \
+  || gh api "repos/$REPO/git/refs" -f ref=refs/heads/gh-pages -f sha="$COMMIT" >/dev/null
+echo "pushed $COMMIT (main + gh-pages)"
 [ -n "$DATE" ] && echo "dashboard: https://girnarholdings.github.io/GrokBotAgents/$PREFIX/dashboards/$DATE-$GAME.html"
 echo "landing:   https://girnarholdings.github.io/GrokBotAgents/$PREFIX/"
