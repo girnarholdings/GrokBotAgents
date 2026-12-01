@@ -1,0 +1,868 @@
+# Model catalog index
+
+_Generated 2026-11-30 3:17 PM ET (America/New_York). Canonical file: `catalog.json`. Full write-up: `CATALOG.md`. CLI: `python3 /workspace/model-catalog/catalog_cli.py`._
+
+**81** entries (79 excluding aggregators). **Pipeline:** 25. **GitHub (entries):** 19. **Datasets:** 0.
+**By sport** (entry can appear in more than one; aggregators omitted): NFL 45, CFB 32, NBA 36, CBB 21, NHL 18.
+
+One-line fields: `id` — name | handles | sports | markets | tier | pipe y/n | gh y/n | record status.
+
+## Quick lookup
+
+- `torvik` — Bart Torvik (T-Rank / barttorvik.com) | @barttorvik | CBB | sides, totals, futures | tier A | pipe n | gh n | record: not public
+- `cfbfastR` — cfbfastR / CollegeFootballData | — | CFB | sides, totals | tier A | pipe n | gh y | record: n/a (data/model platform)
+- `cfbpicker` — CFBPicker (Andrew Percival) | @PDawg206 | CFB | sides | tier A | pipe n | gh n | record: third-party tracked (tracker itself)
+- `closingline` — ClosingLine | @closinglineus | NFL, NBA | sides, totals, props | tier A | pipe y | gh n | record: self-reported
+- `darko` — DARKO (Andrew Patton et al.) | @apstats | NBA | sides, props, futures | tier A | pipe n | gh n | record: not public
+- `sasser` — David Sasser | @davidsasser | NFL, NBA, CFB | sides, totals, props | tier A | pipe y | gh n | record: third-party tracked (CFB only; NFL/NBA not public)
+- `odds-api-io-etc` — DraftKings / ESPN / public books (line sources) | — | NFL, NBA, NHL, CFB, CBB | sides, totals, props | tier A | pipe y | gh n | record: n/a (data/model platform)
+- `dunks-epm` — Dunks & Threes EPM | @nbadunksandthrees | NBA | sides, props, futures | tier A | pipe n | gh n | record: self-reported (projection error only)
+- `evanmiya` — EvanMiya (Evan Miyakawa) | @EvanMiya | CBB | sides, totals, futures | tier A | pipe n | gh n | record: not public
+- `evolving-hockey` — Evolving-Hockey | @EvolvingHockey | NHL | sides, props, futures | tier A | pipe n | gh n | record: not public
+- `fastrhockey` — fastRhockey / hockeyR | — | NHL | — | tier A | pipe n | gh y | record: n/a (data/model platform)
+- `fivethirtyeight-data` — FiveThirtyEight sports models (historical) | @538 | NFL, NBA, NHL, CFB, CBB | sides, futures | tier A | pipe n | gh y | record: unverified
+- `hoopr` — hoopR / sportsdataverse basketball | — | NBA, CBB | — | tier A | pipe n | gh y | record: n/a (data/model platform)
+- `josh-silverman-nfl` — josh-silverman NFL win-probability model | — | NFL | sides | tier A | pipe n | gh y | record: self-reported
+- `jp-plus` — JP+ | @JPPlusCFB | CFB | sides, totals | tier A | pipe n | gh n | record: third-party tracked
+- `kenpom` — KenPom (Ken Pomeroy) | @KenPom | CBB | sides, totals, futures | tier A | pipe n | gh n | record: not public
+- `moneypuck` — MoneyPuck | @MoneyPuck | NHL | sides, totals, props, futures | tier A | pipe n | gh n | record: self-reported (model AUC, not betting)
+- `nba-api` — nba_api (swar) | — | NBA | — | tier A | pipe n | gh y | record: n/a (data/model platform)
+- `nfelo` — nfelo | — | NFL | sides, totals | tier A | pipe y | gh n | record: self-reported
+- `nflreadr` — nflreadr / nflreadpy | — | NFL | — | tier A | pipe n | gh y | record: n/a (data/model platform)
+- `nflverse-nflfastR` — nflverse / nflfastR | @nflfastR | NFL | sides, totals, props | tier A | pipe n | gh y | record: n/a (data/model platform)
+- `nflverse-data` — nflverse-data | — | NFL | — | tier A | pipe n | gh y | record: n/a (data/model platform)
+- `sam-the-model-man` — Sam the Model Man (Sam's Models) | @TheModelManSam @sammodelmanhoop | NFL, NBA | sides, totals | tier A | pipe y | gh n | record: self-reported
+- `sp-plus` — SP+ (Bill Connelly) | @ESPN_BillC @bcfremeau | CFB | sides, totals | tier A | pipe n | gh n | record: third-party tracked
+- `the-odds-api` — The Odds API | — | NFL, NBA, NHL, CFB, CBB | sides, totals, props | tier A | pipe n | gh n | record: n/a (data/model platform)
+- `the-power-rank` — The Power Rank (Ed Feng) | @thepowerrank | NFL, CFB | sides, totals | tier A | pipe n | gh n | record: third-party tracked (CFB only; NFL unverified)
+- `action-network-models` — Action Network (model / power ratings) | @ActionNetworkHQ | NFL, NBA, NHL, CFB, CBB | sides, totals | tier B | pipe n | gh n | record: third-party tracked (CFB model row)
+- `armchair-logan` — Armchair Logan | @ArmChairLogan | NFL | sides, totals | tier B | pipe y | gh n | record: not public
+- `dimers` — Dimers | — | NFL, NBA, NHL, CFB, CBB | sides, totals, props | tier B | pipe y | gh n | record: not public
+- `dratings` — DRatings (Jeff Donchess) | @DRatings | NFL, NBA, NHL, CFB, CBB | sides, totals | tier B | pipe y | gh n | record: third-party tracked (CFB only)
+- `espn-fpi-bpi` — ESPN FPI / BPI / football and basketball projections | @espn | NFL, NBA, CFB, CBB | sides, totals, futures | tier B | pipe y | gh n | record: third-party tracked (CFB only)
+- `fei-billc` — FEI / other Connelly-adjacent CFB ratings | @bcfremeau | CFB | sides | tier B | pipe n | gh n | record: unverified
+- `hockeyr-models` — hockeyR / expected-goals open models | — | NHL | sides | tier B | pipe n | gh y | record: n/a (data/model platform)
+- `inpredictable` — inpredictable | — | NFL, NBA | sides, totals | tier B | pipe n | gh n | record: unverified
+- `lebron-bballindex` — LEBRON (BBall-Index / BBall-Index successors) | @bball_index | NBA | sides, props, futures | tier B | pipe n | gh n | record: not public
+- `massey` — Massey Ratings (Ken Massey) | @masseyratings | NFL, NBA, NHL, CFB, CBB | sides, totals | tier B | pipe n | gh n | record: third-party tracked (CFB only)
+- `natural-stat-trick` — Natural Stat Trick | @NatStatTrick | NHL | — | tier B | pipe n | gh n | record: n/a (data/model platform)
+- `nbacapital` — NBACapital (internal) | — | NBA | props, sides | tier B | pipe y | gh y | record: self-reported (vs Kalshi market)
+- `ncaahoopr` — ncaahoopR | — | CBB | — | tier B | pipe n | gh y | record: n/a (data/model platform)
+- `nfl4th` — nfl4th | — | NFL | sides | tier B | pipe n | gh y | record: n/a (data/model platform)
+- `nflscrapR` — nflscrapR (legacy) | — | NFL | — | tier B | pipe n | gh y | record: n/a (data/model platform)
+- `nflseedR` — nflseedR | — | NFL | futures | tier B | pipe n | gh y | record: n/a (data/model platform)
+- `nfldata` — nflverse/nfldata | — | NFL | — | tier B | pipe n | gh y | record: n/a (data/model platform)
+- `prediction-engine` — Prediction Engine | @Prediction_Eng | NFL, NBA, NHL, CBB | sides, totals, props | tier B | pipe y | gh n | record: self-reported
+- `propsims` — PropSims | @PropSims | NFL, NBA | props | tier B | pipe y | gh n | record: not public
+- `raptor-538` — RAPTOR (FiveThirtyEight, historical) | @538 | NBA | sides, futures | tier B | pipe n | gh y | record: unverified
+- `sagarin` — Sagarin Ratings (Jeff Sagarin) | — | NFL, NBA, CFB, CBB | sides, totals | tier B | pipe n | gh n | record: third-party tracked (CFB only)
+- `sebastian-nfl-engine` — sebastianBP26 nfl_probability_engine | — | NFL | sides | tier B | pipe n | gh y | record: n/a (data/model platform)
+- `sportsline` — SportsLine | @SportsLine | NFL, NBA, NHL, CFB, CBB | sides, totals, props | tier B | pipe n | gh n | record: third-party tracked (CFB only)
+- `teamrankings` — TeamRankings | @TeamRankings | NFL, NBA, CFB, CBB | sides, totals | tier B | pipe n | gh n | record: not public
+- `university-football` — University Foot-Ball | @Unive_FootBall | CFB | sides | tier B | pipe n | gh n | record: third-party tracked
+- `alex-monahan` — Alex Monahan | @alexmonahan | NFL, NBA, NHL, CFB, CBB | sides, totals, props | tier C | pipe n | gh n | record: unverified
+- `alphasportsinsights` — Alpha Sports Insights / similar prop tools | — | NFL, NBA | props | tier C | pipe n | gh n | record: unverified
+- `beta-rank` — Beta_Rank | @beta_rank_fb | CFB | sides | tier C | pipe n | gh n | record: third-party tracked
+- `blue-chip` — Blue Chip Analytics | @BlueChipAnalyt | CFB | sides | tier C | pipe n | gh n | record: third-party tracked
+- `cfb-geek` — CFB Geek | @CFB_Geek | CFB | sides | tier C | pipe n | gh n | record: third-party tracked
+- `cfbpredictor` — cfbpredictor / SatAnalytics / related BetBoltWatch CFB models | @cfbpredictor @SatAnalytics @TripsG11_ @slate_fluker @Room44B @OddsTrader_ @statsowar @CFPResumeRanks @jhnhrris @Collin1 | CFB | sides | tier C | pipe n | gh n | record: unverified
+- `dfskitchen` — DFS Kitchen | @dfskitchen | NFL, NBA | props | tier C | pipe n | gh n | record: not public
+- `fantasypros` — FantasyPros (ECR / projections) | @FantasyPros | NFL, NBA | props | tier C | pipe y | gh n | record: n/a (data/model platform)
+- `football-gold` — Football Gold | — | NFL | sides, totals, props | tier C | pipe y | gh n | record: not public
+- `g3-cfb` — G3 | — | CFB | sides | tier C | pipe n | gh n | record: third-party tracked
+- `haslametrics` — Haslametrics (John H. Wetzel / related) | — | CBB | sides | tier C | pipe n | gh n | record: unverified
+- `hedging-henry` — hedging_henry | @hedging_henry | NFL | sides, totals | tier C | pipe y | gh n | record: not public
+- `jake-venom` — Jake Venom | @jakevenomapp | NFL, NBA, CFB | sides, props | tier C | pipe y | gh n | record: not public
+- `waldman` — Matt Waldman / Footballguys (and Waldman sims) | @MattWaldman | NFL | props, futures | tier C | pipe y | gh n | record: not public
+- `mcillece` — McIllece Sports | @mcillecesports | CFB | sides | tier C | pipe n | gh n | record: third-party tracked
+- `mcmacdonald-xg` — mcmacdonald/expected-goals-models | — | NHL | sides | tier C | pipe n | gh y | record: n/a (data/model platform)
+- `myspariedge` — MySpariEdge | @MySpariEdge | NFL, NBA | props, sides | tier C | pipe y | gh n | record: not public
+- `nba-handle-watchlist` — NBA model / props X handles (watch list) | @sammodelmanhoop | NBA | sides, props | tier C | pipe y | gh n | record: unverified
+- `oddsshark-covers` — OddsShark / Covers computer picks | — | NFL, NBA, NHL, CFB, CBB | sides, totals | tier C | pipe y | gh n | record: unverified
+- `pearatings` — PEARatings | @PEARatings | CFB | sides | tier C | pipe n | gh n | record: third-party tracked
+- `props-made-easy` — Props Made Easy | — | NFL, NBA | props | tier C | pipe n | gh n | record: not public
+- `rotowire` — RotoWire projections | @RotoWire | NFL, NBA, NHL, CFB, CBB | props | tier C | pipe y | gh n | record: n/a (data/model platform)
+- `ryder` — Ryder Analytics | @RyderAnalytics | CFB | sides | tier C | pipe n | gh n | record: third-party tracked
+- `handle-report` — The Handle Report | @TheHandleReport | NFL | sides, totals | tier C | pipe y | gh n | record: n/a (data/model platform)
+- `tshoeindex` — TShoeIndex | @TShoeIndex | CFB | sides | tier C | pipe n | gh n | record: third-party tracked
+- `warren-sharp` — Warren Sharp / Sharp Football Analysis | @SharpFootball | NFL | sides, totals, props | tier C | pipe y | gh n | record: not public
+- `whizarddata` — WhizardData | @WhizardData | NFL, NBA | props | tier C | pipe y | gh n | record: not public
+- `xep` — xEP (expected points / props handle) | @xEP | NFL, NBA | props | tier C | pipe y | gh n | record: not public
+- `oddsjam` — OddsJam | @OddsJam | NFL, NBA, NHL, CFB, CBB | sides, totals, props | tier excluded | pipe n | gh n | record: aggregator - excluded
+- `pba-style` — PBA-style / other +EV aggregator screens | — | NFL, NBA, NHL, CFB, CBB | sides, totals, props | tier excluded | pipe n | gh n | record: aggregator - excluded
+
+## By sport: NFL
+
+- `closingline` — ClosingLine | @closinglineus | NFL, NBA | sides, totals, props | tier A | pipe y | gh n | record: self-reported
+- `sasser` — David Sasser | @davidsasser | NFL, NBA, CFB | sides, totals, props | tier A | pipe y | gh n | record: third-party tracked (CFB only; NFL/NBA not public)
+- `odds-api-io-etc` — DraftKings / ESPN / public books (line sources) | — | NFL, NBA, NHL, CFB, CBB | sides, totals, props | tier A | pipe y | gh n | record: n/a (data/model platform)
+- `fivethirtyeight-data` — FiveThirtyEight sports models (historical) | @538 | NFL, NBA, NHL, CFB, CBB | sides, futures | tier A | pipe n | gh y | record: unverified
+- `josh-silverman-nfl` — josh-silverman NFL win-probability model | — | NFL | sides | tier A | pipe n | gh y | record: self-reported
+- `nfelo` — nfelo | — | NFL | sides, totals | tier A | pipe y | gh n | record: self-reported
+- `nflreadr` — nflreadr / nflreadpy | — | NFL | — | tier A | pipe n | gh y | record: n/a (data/model platform)
+- `nflverse-nflfastR` — nflverse / nflfastR | @nflfastR | NFL | sides, totals, props | tier A | pipe n | gh y | record: n/a (data/model platform)
+- `nflverse-data` — nflverse-data | — | NFL | — | tier A | pipe n | gh y | record: n/a (data/model platform)
+- `sam-the-model-man` — Sam the Model Man (Sam's Models) | @TheModelManSam @sammodelmanhoop | NFL, NBA | sides, totals | tier A | pipe y | gh n | record: self-reported
+- `the-odds-api` — The Odds API | — | NFL, NBA, NHL, CFB, CBB | sides, totals, props | tier A | pipe n | gh n | record: n/a (data/model platform)
+- `the-power-rank` — The Power Rank (Ed Feng) | @thepowerrank | NFL, CFB | sides, totals | tier A | pipe n | gh n | record: third-party tracked (CFB only; NFL unverified)
+- `action-network-models` — Action Network (model / power ratings) | @ActionNetworkHQ | NFL, NBA, NHL, CFB, CBB | sides, totals | tier B | pipe n | gh n | record: third-party tracked (CFB model row)
+- `armchair-logan` — Armchair Logan | @ArmChairLogan | NFL | sides, totals | tier B | pipe y | gh n | record: not public
+- `dimers` — Dimers | — | NFL, NBA, NHL, CFB, CBB | sides, totals, props | tier B | pipe y | gh n | record: not public
+- `dratings` — DRatings (Jeff Donchess) | @DRatings | NFL, NBA, NHL, CFB, CBB | sides, totals | tier B | pipe y | gh n | record: third-party tracked (CFB only)
+- `espn-fpi-bpi` — ESPN FPI / BPI / football and basketball projections | @espn | NFL, NBA, CFB, CBB | sides, totals, futures | tier B | pipe y | gh n | record: third-party tracked (CFB only)
+- `inpredictable` — inpredictable | — | NFL, NBA | sides, totals | tier B | pipe n | gh n | record: unverified
+- `massey` — Massey Ratings (Ken Massey) | @masseyratings | NFL, NBA, NHL, CFB, CBB | sides, totals | tier B | pipe n | gh n | record: third-party tracked (CFB only)
+- `nfl4th` — nfl4th | — | NFL | sides | tier B | pipe n | gh y | record: n/a (data/model platform)
+- `nflscrapR` — nflscrapR (legacy) | — | NFL | — | tier B | pipe n | gh y | record: n/a (data/model platform)
+- `nflseedR` — nflseedR | — | NFL | futures | tier B | pipe n | gh y | record: n/a (data/model platform)
+- `nfldata` — nflverse/nfldata | — | NFL | — | tier B | pipe n | gh y | record: n/a (data/model platform)
+- `prediction-engine` — Prediction Engine | @Prediction_Eng | NFL, NBA, NHL, CBB | sides, totals, props | tier B | pipe y | gh n | record: self-reported
+- `propsims` — PropSims | @PropSims | NFL, NBA | props | tier B | pipe y | gh n | record: not public
+- `sagarin` — Sagarin Ratings (Jeff Sagarin) | — | NFL, NBA, CFB, CBB | sides, totals | tier B | pipe n | gh n | record: third-party tracked (CFB only)
+- `sebastian-nfl-engine` — sebastianBP26 nfl_probability_engine | — | NFL | sides | tier B | pipe n | gh y | record: n/a (data/model platform)
+- `sportsline` — SportsLine | @SportsLine | NFL, NBA, NHL, CFB, CBB | sides, totals, props | tier B | pipe n | gh n | record: third-party tracked (CFB only)
+- `teamrankings` — TeamRankings | @TeamRankings | NFL, NBA, CFB, CBB | sides, totals | tier B | pipe n | gh n | record: not public
+- `alex-monahan` — Alex Monahan | @alexmonahan | NFL, NBA, NHL, CFB, CBB | sides, totals, props | tier C | pipe n | gh n | record: unverified
+- `alphasportsinsights` — Alpha Sports Insights / similar prop tools | — | NFL, NBA | props | tier C | pipe n | gh n | record: unverified
+- `dfskitchen` — DFS Kitchen | @dfskitchen | NFL, NBA | props | tier C | pipe n | gh n | record: not public
+- `fantasypros` — FantasyPros (ECR / projections) | @FantasyPros | NFL, NBA | props | tier C | pipe y | gh n | record: n/a (data/model platform)
+- `football-gold` — Football Gold | — | NFL | sides, totals, props | tier C | pipe y | gh n | record: not public
+- `hedging-henry` — hedging_henry | @hedging_henry | NFL | sides, totals | tier C | pipe y | gh n | record: not public
+- `jake-venom` — Jake Venom | @jakevenomapp | NFL, NBA, CFB | sides, props | tier C | pipe y | gh n | record: not public
+- `waldman` — Matt Waldman / Footballguys (and Waldman sims) | @MattWaldman | NFL | props, futures | tier C | pipe y | gh n | record: not public
+- `myspariedge` — MySpariEdge | @MySpariEdge | NFL, NBA | props, sides | tier C | pipe y | gh n | record: not public
+- `oddsshark-covers` — OddsShark / Covers computer picks | — | NFL, NBA, NHL, CFB, CBB | sides, totals | tier C | pipe y | gh n | record: unverified
+- `props-made-easy` — Props Made Easy | — | NFL, NBA | props | tier C | pipe n | gh n | record: not public
+- `rotowire` — RotoWire projections | @RotoWire | NFL, NBA, NHL, CFB, CBB | props | tier C | pipe y | gh n | record: n/a (data/model platform)
+- `handle-report` — The Handle Report | @TheHandleReport | NFL | sides, totals | tier C | pipe y | gh n | record: n/a (data/model platform)
+- `warren-sharp` — Warren Sharp / Sharp Football Analysis | @SharpFootball | NFL | sides, totals, props | tier C | pipe y | gh n | record: not public
+- `whizarddata` — WhizardData | @WhizardData | NFL, NBA | props | tier C | pipe y | gh n | record: not public
+- `xep` — xEP (expected points / props handle) | @xEP | NFL, NBA | props | tier C | pipe y | gh n | record: not public
+- `oddsjam` — OddsJam | @OddsJam | NFL, NBA, NHL, CFB, CBB | sides, totals, props | tier excluded | pipe n | gh n | record: aggregator - excluded
+- `pba-style` — PBA-style / other +EV aggregator screens | — | NFL, NBA, NHL, CFB, CBB | sides, totals, props | tier excluded | pipe n | gh n | record: aggregator - excluded
+
+## By sport: NBA
+
+- `closingline` — ClosingLine | @closinglineus | NFL, NBA | sides, totals, props | tier A | pipe y | gh n | record: self-reported
+- `darko` — DARKO (Andrew Patton et al.) | @apstats | NBA | sides, props, futures | tier A | pipe n | gh n | record: not public
+- `sasser` — David Sasser | @davidsasser | NFL, NBA, CFB | sides, totals, props | tier A | pipe y | gh n | record: third-party tracked (CFB only; NFL/NBA not public)
+- `odds-api-io-etc` — DraftKings / ESPN / public books (line sources) | — | NFL, NBA, NHL, CFB, CBB | sides, totals, props | tier A | pipe y | gh n | record: n/a (data/model platform)
+- `dunks-epm` — Dunks & Threes EPM | @nbadunksandthrees | NBA | sides, props, futures | tier A | pipe n | gh n | record: self-reported (projection error only)
+- `fivethirtyeight-data` — FiveThirtyEight sports models (historical) | @538 | NFL, NBA, NHL, CFB, CBB | sides, futures | tier A | pipe n | gh y | record: unverified
+- `hoopr` — hoopR / sportsdataverse basketball | — | NBA, CBB | — | tier A | pipe n | gh y | record: n/a (data/model platform)
+- `nba-api` — nba_api (swar) | — | NBA | — | tier A | pipe n | gh y | record: n/a (data/model platform)
+- `sam-the-model-man` — Sam the Model Man (Sam's Models) | @TheModelManSam @sammodelmanhoop | NFL, NBA | sides, totals | tier A | pipe y | gh n | record: self-reported
+- `the-odds-api` — The Odds API | — | NFL, NBA, NHL, CFB, CBB | sides, totals, props | tier A | pipe n | gh n | record: n/a (data/model platform)
+- `action-network-models` — Action Network (model / power ratings) | @ActionNetworkHQ | NFL, NBA, NHL, CFB, CBB | sides, totals | tier B | pipe n | gh n | record: third-party tracked (CFB model row)
+- `dimers` — Dimers | — | NFL, NBA, NHL, CFB, CBB | sides, totals, props | tier B | pipe y | gh n | record: not public
+- `dratings` — DRatings (Jeff Donchess) | @DRatings | NFL, NBA, NHL, CFB, CBB | sides, totals | tier B | pipe y | gh n | record: third-party tracked (CFB only)
+- `espn-fpi-bpi` — ESPN FPI / BPI / football and basketball projections | @espn | NFL, NBA, CFB, CBB | sides, totals, futures | tier B | pipe y | gh n | record: third-party tracked (CFB only)
+- `inpredictable` — inpredictable | — | NFL, NBA | sides, totals | tier B | pipe n | gh n | record: unverified
+- `lebron-bballindex` — LEBRON (BBall-Index / BBall-Index successors) | @bball_index | NBA | sides, props, futures | tier B | pipe n | gh n | record: not public
+- `massey` — Massey Ratings (Ken Massey) | @masseyratings | NFL, NBA, NHL, CFB, CBB | sides, totals | tier B | pipe n | gh n | record: third-party tracked (CFB only)
+- `nbacapital` — NBACapital (internal) | — | NBA | props, sides | tier B | pipe y | gh y | record: self-reported (vs Kalshi market)
+- `prediction-engine` — Prediction Engine | @Prediction_Eng | NFL, NBA, NHL, CBB | sides, totals, props | tier B | pipe y | gh n | record: self-reported
+- `propsims` — PropSims | @PropSims | NFL, NBA | props | tier B | pipe y | gh n | record: not public
+- `raptor-538` — RAPTOR (FiveThirtyEight, historical) | @538 | NBA | sides, futures | tier B | pipe n | gh y | record: unverified
+- `sagarin` — Sagarin Ratings (Jeff Sagarin) | — | NFL, NBA, CFB, CBB | sides, totals | tier B | pipe n | gh n | record: third-party tracked (CFB only)
+- `sportsline` — SportsLine | @SportsLine | NFL, NBA, NHL, CFB, CBB | sides, totals, props | tier B | pipe n | gh n | record: third-party tracked (CFB only)
+- `teamrankings` — TeamRankings | @TeamRankings | NFL, NBA, CFB, CBB | sides, totals | tier B | pipe n | gh n | record: not public
+- `alex-monahan` — Alex Monahan | @alexmonahan | NFL, NBA, NHL, CFB, CBB | sides, totals, props | tier C | pipe n | gh n | record: unverified
+- `alphasportsinsights` — Alpha Sports Insights / similar prop tools | — | NFL, NBA | props | tier C | pipe n | gh n | record: unverified
+- `dfskitchen` — DFS Kitchen | @dfskitchen | NFL, NBA | props | tier C | pipe n | gh n | record: not public
+- `fantasypros` — FantasyPros (ECR / projections) | @FantasyPros | NFL, NBA | props | tier C | pipe y | gh n | record: n/a (data/model platform)
+- `jake-venom` — Jake Venom | @jakevenomapp | NFL, NBA, CFB | sides, props | tier C | pipe y | gh n | record: not public
+- `myspariedge` — MySpariEdge | @MySpariEdge | NFL, NBA | props, sides | tier C | pipe y | gh n | record: not public
+- `nba-handle-watchlist` — NBA model / props X handles (watch list) | @sammodelmanhoop | NBA | sides, props | tier C | pipe y | gh n | record: unverified
+- `oddsshark-covers` — OddsShark / Covers computer picks | — | NFL, NBA, NHL, CFB, CBB | sides, totals | tier C | pipe y | gh n | record: unverified
+- `props-made-easy` — Props Made Easy | — | NFL, NBA | props | tier C | pipe n | gh n | record: not public
+- `rotowire` — RotoWire projections | @RotoWire | NFL, NBA, NHL, CFB, CBB | props | tier C | pipe y | gh n | record: n/a (data/model platform)
+- `whizarddata` — WhizardData | @WhizardData | NFL, NBA | props | tier C | pipe y | gh n | record: not public
+- `xep` — xEP (expected points / props handle) | @xEP | NFL, NBA | props | tier C | pipe y | gh n | record: not public
+- `oddsjam` — OddsJam | @OddsJam | NFL, NBA, NHL, CFB, CBB | sides, totals, props | tier excluded | pipe n | gh n | record: aggregator - excluded
+- `pba-style` — PBA-style / other +EV aggregator screens | — | NFL, NBA, NHL, CFB, CBB | sides, totals, props | tier excluded | pipe n | gh n | record: aggregator - excluded
+
+## By sport: NHL
+
+- `odds-api-io-etc` — DraftKings / ESPN / public books (line sources) | — | NFL, NBA, NHL, CFB, CBB | sides, totals, props | tier A | pipe y | gh n | record: n/a (data/model platform)
+- `evolving-hockey` — Evolving-Hockey | @EvolvingHockey | NHL | sides, props, futures | tier A | pipe n | gh n | record: not public
+- `fastrhockey` — fastRhockey / hockeyR | — | NHL | — | tier A | pipe n | gh y | record: n/a (data/model platform)
+- `fivethirtyeight-data` — FiveThirtyEight sports models (historical) | @538 | NFL, NBA, NHL, CFB, CBB | sides, futures | tier A | pipe n | gh y | record: unverified
+- `moneypuck` — MoneyPuck | @MoneyPuck | NHL | sides, totals, props, futures | tier A | pipe n | gh n | record: self-reported (model AUC, not betting)
+- `the-odds-api` — The Odds API | — | NFL, NBA, NHL, CFB, CBB | sides, totals, props | tier A | pipe n | gh n | record: n/a (data/model platform)
+- `action-network-models` — Action Network (model / power ratings) | @ActionNetworkHQ | NFL, NBA, NHL, CFB, CBB | sides, totals | tier B | pipe n | gh n | record: third-party tracked (CFB model row)
+- `dimers` — Dimers | — | NFL, NBA, NHL, CFB, CBB | sides, totals, props | tier B | pipe y | gh n | record: not public
+- `dratings` — DRatings (Jeff Donchess) | @DRatings | NFL, NBA, NHL, CFB, CBB | sides, totals | tier B | pipe y | gh n | record: third-party tracked (CFB only)
+- `hockeyr-models` — hockeyR / expected-goals open models | — | NHL | sides | tier B | pipe n | gh y | record: n/a (data/model platform)
+- `massey` — Massey Ratings (Ken Massey) | @masseyratings | NFL, NBA, NHL, CFB, CBB | sides, totals | tier B | pipe n | gh n | record: third-party tracked (CFB only)
+- `natural-stat-trick` — Natural Stat Trick | @NatStatTrick | NHL | — | tier B | pipe n | gh n | record: n/a (data/model platform)
+- `prediction-engine` — Prediction Engine | @Prediction_Eng | NFL, NBA, NHL, CBB | sides, totals, props | tier B | pipe y | gh n | record: self-reported
+- `sportsline` — SportsLine | @SportsLine | NFL, NBA, NHL, CFB, CBB | sides, totals, props | tier B | pipe n | gh n | record: third-party tracked (CFB only)
+- `alex-monahan` — Alex Monahan | @alexmonahan | NFL, NBA, NHL, CFB, CBB | sides, totals, props | tier C | pipe n | gh n | record: unverified
+- `mcmacdonald-xg` — mcmacdonald/expected-goals-models | — | NHL | sides | tier C | pipe n | gh y | record: n/a (data/model platform)
+- `oddsshark-covers` — OddsShark / Covers computer picks | — | NFL, NBA, NHL, CFB, CBB | sides, totals | tier C | pipe y | gh n | record: unverified
+- `rotowire` — RotoWire projections | @RotoWire | NFL, NBA, NHL, CFB, CBB | props | tier C | pipe y | gh n | record: n/a (data/model platform)
+- `oddsjam` — OddsJam | @OddsJam | NFL, NBA, NHL, CFB, CBB | sides, totals, props | tier excluded | pipe n | gh n | record: aggregator - excluded
+- `pba-style` — PBA-style / other +EV aggregator screens | — | NFL, NBA, NHL, CFB, CBB | sides, totals, props | tier excluded | pipe n | gh n | record: aggregator - excluded
+
+## By sport: CFB
+
+- `cfbfastR` — cfbfastR / CollegeFootballData | — | CFB | sides, totals | tier A | pipe n | gh y | record: n/a (data/model platform)
+- `cfbpicker` — CFBPicker (Andrew Percival) | @PDawg206 | CFB | sides | tier A | pipe n | gh n | record: third-party tracked (tracker itself)
+- `sasser` — David Sasser | @davidsasser | NFL, NBA, CFB | sides, totals, props | tier A | pipe y | gh n | record: third-party tracked (CFB only; NFL/NBA not public)
+- `odds-api-io-etc` — DraftKings / ESPN / public books (line sources) | — | NFL, NBA, NHL, CFB, CBB | sides, totals, props | tier A | pipe y | gh n | record: n/a (data/model platform)
+- `fivethirtyeight-data` — FiveThirtyEight sports models (historical) | @538 | NFL, NBA, NHL, CFB, CBB | sides, futures | tier A | pipe n | gh y | record: unverified
+- `jp-plus` — JP+ | @JPPlusCFB | CFB | sides, totals | tier A | pipe n | gh n | record: third-party tracked
+- `sp-plus` — SP+ (Bill Connelly) | @ESPN_BillC @bcfremeau | CFB | sides, totals | tier A | pipe n | gh n | record: third-party tracked
+- `the-odds-api` — The Odds API | — | NFL, NBA, NHL, CFB, CBB | sides, totals, props | tier A | pipe n | gh n | record: n/a (data/model platform)
+- `the-power-rank` — The Power Rank (Ed Feng) | @thepowerrank | NFL, CFB | sides, totals | tier A | pipe n | gh n | record: third-party tracked (CFB only; NFL unverified)
+- `action-network-models` — Action Network (model / power ratings) | @ActionNetworkHQ | NFL, NBA, NHL, CFB, CBB | sides, totals | tier B | pipe n | gh n | record: third-party tracked (CFB model row)
+- `dimers` — Dimers | — | NFL, NBA, NHL, CFB, CBB | sides, totals, props | tier B | pipe y | gh n | record: not public
+- `dratings` — DRatings (Jeff Donchess) | @DRatings | NFL, NBA, NHL, CFB, CBB | sides, totals | tier B | pipe y | gh n | record: third-party tracked (CFB only)
+- `espn-fpi-bpi` — ESPN FPI / BPI / football and basketball projections | @espn | NFL, NBA, CFB, CBB | sides, totals, futures | tier B | pipe y | gh n | record: third-party tracked (CFB only)
+- `fei-billc` — FEI / other Connelly-adjacent CFB ratings | @bcfremeau | CFB | sides | tier B | pipe n | gh n | record: unverified
+- `massey` — Massey Ratings (Ken Massey) | @masseyratings | NFL, NBA, NHL, CFB, CBB | sides, totals | tier B | pipe n | gh n | record: third-party tracked (CFB only)
+- `sagarin` — Sagarin Ratings (Jeff Sagarin) | — | NFL, NBA, CFB, CBB | sides, totals | tier B | pipe n | gh n | record: third-party tracked (CFB only)
+- `sportsline` — SportsLine | @SportsLine | NFL, NBA, NHL, CFB, CBB | sides, totals, props | tier B | pipe n | gh n | record: third-party tracked (CFB only)
+- `teamrankings` — TeamRankings | @TeamRankings | NFL, NBA, CFB, CBB | sides, totals | tier B | pipe n | gh n | record: not public
+- `university-football` — University Foot-Ball | @Unive_FootBall | CFB | sides | tier B | pipe n | gh n | record: third-party tracked
+- `alex-monahan` — Alex Monahan | @alexmonahan | NFL, NBA, NHL, CFB, CBB | sides, totals, props | tier C | pipe n | gh n | record: unverified
+- `beta-rank` — Beta_Rank | @beta_rank_fb | CFB | sides | tier C | pipe n | gh n | record: third-party tracked
+- `blue-chip` — Blue Chip Analytics | @BlueChipAnalyt | CFB | sides | tier C | pipe n | gh n | record: third-party tracked
+- `cfb-geek` — CFB Geek | @CFB_Geek | CFB | sides | tier C | pipe n | gh n | record: third-party tracked
+- `cfbpredictor` — cfbpredictor / SatAnalytics / related BetBoltWatch CFB models | @cfbpredictor @SatAnalytics @TripsG11_ @slate_fluker @Room44B @OddsTrader_ @statsowar @CFPResumeRanks @jhnhrris @Collin1 | CFB | sides | tier C | pipe n | gh n | record: unverified
+- `g3-cfb` — G3 | — | CFB | sides | tier C | pipe n | gh n | record: third-party tracked
+- `jake-venom` — Jake Venom | @jakevenomapp | NFL, NBA, CFB | sides, props | tier C | pipe y | gh n | record: not public
+- `mcillece` — McIllece Sports | @mcillecesports | CFB | sides | tier C | pipe n | gh n | record: third-party tracked
+- `oddsshark-covers` — OddsShark / Covers computer picks | — | NFL, NBA, NHL, CFB, CBB | sides, totals | tier C | pipe y | gh n | record: unverified
+- `pearatings` — PEARatings | @PEARatings | CFB | sides | tier C | pipe n | gh n | record: third-party tracked
+- `rotowire` — RotoWire projections | @RotoWire | NFL, NBA, NHL, CFB, CBB | props | tier C | pipe y | gh n | record: n/a (data/model platform)
+- `ryder` — Ryder Analytics | @RyderAnalytics | CFB | sides | tier C | pipe n | gh n | record: third-party tracked
+- `tshoeindex` — TShoeIndex | @TShoeIndex | CFB | sides | tier C | pipe n | gh n | record: third-party tracked
+- `oddsjam` — OddsJam | @OddsJam | NFL, NBA, NHL, CFB, CBB | sides, totals, props | tier excluded | pipe n | gh n | record: aggregator - excluded
+- `pba-style` — PBA-style / other +EV aggregator screens | — | NFL, NBA, NHL, CFB, CBB | sides, totals, props | tier excluded | pipe n | gh n | record: aggregator - excluded
+
+## By sport: CBB
+
+- `torvik` — Bart Torvik (T-Rank / barttorvik.com) | @barttorvik | CBB | sides, totals, futures | tier A | pipe n | gh n | record: not public
+- `odds-api-io-etc` — DraftKings / ESPN / public books (line sources) | — | NFL, NBA, NHL, CFB, CBB | sides, totals, props | tier A | pipe y | gh n | record: n/a (data/model platform)
+- `evanmiya` — EvanMiya (Evan Miyakawa) | @EvanMiya | CBB | sides, totals, futures | tier A | pipe n | gh n | record: not public
+- `fivethirtyeight-data` — FiveThirtyEight sports models (historical) | @538 | NFL, NBA, NHL, CFB, CBB | sides, futures | tier A | pipe n | gh y | record: unverified
+- `hoopr` — hoopR / sportsdataverse basketball | — | NBA, CBB | — | tier A | pipe n | gh y | record: n/a (data/model platform)
+- `kenpom` — KenPom (Ken Pomeroy) | @KenPom | CBB | sides, totals, futures | tier A | pipe n | gh n | record: not public
+- `the-odds-api` — The Odds API | — | NFL, NBA, NHL, CFB, CBB | sides, totals, props | tier A | pipe n | gh n | record: n/a (data/model platform)
+- `action-network-models` — Action Network (model / power ratings) | @ActionNetworkHQ | NFL, NBA, NHL, CFB, CBB | sides, totals | tier B | pipe n | gh n | record: third-party tracked (CFB model row)
+- `dimers` — Dimers | — | NFL, NBA, NHL, CFB, CBB | sides, totals, props | tier B | pipe y | gh n | record: not public
+- `dratings` — DRatings (Jeff Donchess) | @DRatings | NFL, NBA, NHL, CFB, CBB | sides, totals | tier B | pipe y | gh n | record: third-party tracked (CFB only)
+- `espn-fpi-bpi` — ESPN FPI / BPI / football and basketball projections | @espn | NFL, NBA, CFB, CBB | sides, totals, futures | tier B | pipe y | gh n | record: third-party tracked (CFB only)
+- `massey` — Massey Ratings (Ken Massey) | @masseyratings | NFL, NBA, NHL, CFB, CBB | sides, totals | tier B | pipe n | gh n | record: third-party tracked (CFB only)
+- `ncaahoopr` — ncaahoopR | — | CBB | — | tier B | pipe n | gh y | record: n/a (data/model platform)
+- `prediction-engine` — Prediction Engine | @Prediction_Eng | NFL, NBA, NHL, CBB | sides, totals, props | tier B | pipe y | gh n | record: self-reported
+- `sagarin` — Sagarin Ratings (Jeff Sagarin) | — | NFL, NBA, CFB, CBB | sides, totals | tier B | pipe n | gh n | record: third-party tracked (CFB only)
+- `sportsline` — SportsLine | @SportsLine | NFL, NBA, NHL, CFB, CBB | sides, totals, props | tier B | pipe n | gh n | record: third-party tracked (CFB only)
+- `teamrankings` — TeamRankings | @TeamRankings | NFL, NBA, CFB, CBB | sides, totals | tier B | pipe n | gh n | record: not public
+- `alex-monahan` — Alex Monahan | @alexmonahan | NFL, NBA, NHL, CFB, CBB | sides, totals, props | tier C | pipe n | gh n | record: unverified
+- `haslametrics` — Haslametrics (John H. Wetzel / related) | — | CBB | sides | tier C | pipe n | gh n | record: unverified
+- `oddsshark-covers` — OddsShark / Covers computer picks | — | NFL, NBA, NHL, CFB, CBB | sides, totals | tier C | pipe y | gh n | record: unverified
+- `rotowire` — RotoWire projections | @RotoWire | NFL, NBA, NHL, CFB, CBB | props | tier C | pipe y | gh n | record: n/a (data/model platform)
+- `oddsjam` — OddsJam | @OddsJam | NFL, NBA, NHL, CFB, CBB | sides, totals, props | tier excluded | pipe n | gh n | record: aggregator - excluded
+- `pba-style` — PBA-style / other +EV aggregator screens | — | NFL, NBA, NHL, CFB, CBB | sides, totals, props | tier excluded | pipe n | gh n | record: aggregator - excluded
+
+## By market type: sides
+
+- `torvik` — Bart Torvik (T-Rank / barttorvik.com) | @barttorvik | CBB | sides, totals, futures | tier A | pipe n | gh n | record: not public
+- `cfbfastR` — cfbfastR / CollegeFootballData | — | CFB | sides, totals | tier A | pipe n | gh y | record: n/a (data/model platform)
+- `cfbpicker` — CFBPicker (Andrew Percival) | @PDawg206 | CFB | sides | tier A | pipe n | gh n | record: third-party tracked (tracker itself)
+- `closingline` — ClosingLine | @closinglineus | NFL, NBA | sides, totals, props | tier A | pipe y | gh n | record: self-reported
+- `darko` — DARKO (Andrew Patton et al.) | @apstats | NBA | sides, props, futures | tier A | pipe n | gh n | record: not public
+- `sasser` — David Sasser | @davidsasser | NFL, NBA, CFB | sides, totals, props | tier A | pipe y | gh n | record: third-party tracked (CFB only; NFL/NBA not public)
+- `odds-api-io-etc` — DraftKings / ESPN / public books (line sources) | — | NFL, NBA, NHL, CFB, CBB | sides, totals, props | tier A | pipe y | gh n | record: n/a (data/model platform)
+- `dunks-epm` — Dunks & Threes EPM | @nbadunksandthrees | NBA | sides, props, futures | tier A | pipe n | gh n | record: self-reported (projection error only)
+- `evanmiya` — EvanMiya (Evan Miyakawa) | @EvanMiya | CBB | sides, totals, futures | tier A | pipe n | gh n | record: not public
+- `evolving-hockey` — Evolving-Hockey | @EvolvingHockey | NHL | sides, props, futures | tier A | pipe n | gh n | record: not public
+- `fivethirtyeight-data` — FiveThirtyEight sports models (historical) | @538 | NFL, NBA, NHL, CFB, CBB | sides, futures | tier A | pipe n | gh y | record: unverified
+- `josh-silverman-nfl` — josh-silverman NFL win-probability model | — | NFL | sides | tier A | pipe n | gh y | record: self-reported
+- `jp-plus` — JP+ | @JPPlusCFB | CFB | sides, totals | tier A | pipe n | gh n | record: third-party tracked
+- `kenpom` — KenPom (Ken Pomeroy) | @KenPom | CBB | sides, totals, futures | tier A | pipe n | gh n | record: not public
+- `moneypuck` — MoneyPuck | @MoneyPuck | NHL | sides, totals, props, futures | tier A | pipe n | gh n | record: self-reported (model AUC, not betting)
+- `nfelo` — nfelo | — | NFL | sides, totals | tier A | pipe y | gh n | record: self-reported
+- `nflverse-nflfastR` — nflverse / nflfastR | @nflfastR | NFL | sides, totals, props | tier A | pipe n | gh y | record: n/a (data/model platform)
+- `sam-the-model-man` — Sam the Model Man (Sam's Models) | @TheModelManSam @sammodelmanhoop | NFL, NBA | sides, totals | tier A | pipe y | gh n | record: self-reported
+- `sp-plus` — SP+ (Bill Connelly) | @ESPN_BillC @bcfremeau | CFB | sides, totals | tier A | pipe n | gh n | record: third-party tracked
+- `the-odds-api` — The Odds API | — | NFL, NBA, NHL, CFB, CBB | sides, totals, props | tier A | pipe n | gh n | record: n/a (data/model platform)
+- `the-power-rank` — The Power Rank (Ed Feng) | @thepowerrank | NFL, CFB | sides, totals | tier A | pipe n | gh n | record: third-party tracked (CFB only; NFL unverified)
+- `action-network-models` — Action Network (model / power ratings) | @ActionNetworkHQ | NFL, NBA, NHL, CFB, CBB | sides, totals | tier B | pipe n | gh n | record: third-party tracked (CFB model row)
+- `armchair-logan` — Armchair Logan | @ArmChairLogan | NFL | sides, totals | tier B | pipe y | gh n | record: not public
+- `dimers` — Dimers | — | NFL, NBA, NHL, CFB, CBB | sides, totals, props | tier B | pipe y | gh n | record: not public
+- `dratings` — DRatings (Jeff Donchess) | @DRatings | NFL, NBA, NHL, CFB, CBB | sides, totals | tier B | pipe y | gh n | record: third-party tracked (CFB only)
+- `espn-fpi-bpi` — ESPN FPI / BPI / football and basketball projections | @espn | NFL, NBA, CFB, CBB | sides, totals, futures | tier B | pipe y | gh n | record: third-party tracked (CFB only)
+- `fei-billc` — FEI / other Connelly-adjacent CFB ratings | @bcfremeau | CFB | sides | tier B | pipe n | gh n | record: unverified
+- `hockeyr-models` — hockeyR / expected-goals open models | — | NHL | sides | tier B | pipe n | gh y | record: n/a (data/model platform)
+- `inpredictable` — inpredictable | — | NFL, NBA | sides, totals | tier B | pipe n | gh n | record: unverified
+- `lebron-bballindex` — LEBRON (BBall-Index / BBall-Index successors) | @bball_index | NBA | sides, props, futures | tier B | pipe n | gh n | record: not public
+- `massey` — Massey Ratings (Ken Massey) | @masseyratings | NFL, NBA, NHL, CFB, CBB | sides, totals | tier B | pipe n | gh n | record: third-party tracked (CFB only)
+- `nbacapital` — NBACapital (internal) | — | NBA | props, sides | tier B | pipe y | gh y | record: self-reported (vs Kalshi market)
+- `nfl4th` — nfl4th | — | NFL | sides | tier B | pipe n | gh y | record: n/a (data/model platform)
+- `prediction-engine` — Prediction Engine | @Prediction_Eng | NFL, NBA, NHL, CBB | sides, totals, props | tier B | pipe y | gh n | record: self-reported
+- `raptor-538` — RAPTOR (FiveThirtyEight, historical) | @538 | NBA | sides, futures | tier B | pipe n | gh y | record: unverified
+- `sagarin` — Sagarin Ratings (Jeff Sagarin) | — | NFL, NBA, CFB, CBB | sides, totals | tier B | pipe n | gh n | record: third-party tracked (CFB only)
+- `sebastian-nfl-engine` — sebastianBP26 nfl_probability_engine | — | NFL | sides | tier B | pipe n | gh y | record: n/a (data/model platform)
+- `sportsline` — SportsLine | @SportsLine | NFL, NBA, NHL, CFB, CBB | sides, totals, props | tier B | pipe n | gh n | record: third-party tracked (CFB only)
+- `teamrankings` — TeamRankings | @TeamRankings | NFL, NBA, CFB, CBB | sides, totals | tier B | pipe n | gh n | record: not public
+- `university-football` — University Foot-Ball | @Unive_FootBall | CFB | sides | tier B | pipe n | gh n | record: third-party tracked
+- `alex-monahan` — Alex Monahan | @alexmonahan | NFL, NBA, NHL, CFB, CBB | sides, totals, props | tier C | pipe n | gh n | record: unverified
+- `beta-rank` — Beta_Rank | @beta_rank_fb | CFB | sides | tier C | pipe n | gh n | record: third-party tracked
+- `blue-chip` — Blue Chip Analytics | @BlueChipAnalyt | CFB | sides | tier C | pipe n | gh n | record: third-party tracked
+- `cfb-geek` — CFB Geek | @CFB_Geek | CFB | sides | tier C | pipe n | gh n | record: third-party tracked
+- `cfbpredictor` — cfbpredictor / SatAnalytics / related BetBoltWatch CFB models | @cfbpredictor @SatAnalytics @TripsG11_ @slate_fluker @Room44B @OddsTrader_ @statsowar @CFPResumeRanks @jhnhrris @Collin1 | CFB | sides | tier C | pipe n | gh n | record: unverified
+- `football-gold` — Football Gold | — | NFL | sides, totals, props | tier C | pipe y | gh n | record: not public
+- `g3-cfb` — G3 | — | CFB | sides | tier C | pipe n | gh n | record: third-party tracked
+- `haslametrics` — Haslametrics (John H. Wetzel / related) | — | CBB | sides | tier C | pipe n | gh n | record: unverified
+- `hedging-henry` — hedging_henry | @hedging_henry | NFL | sides, totals | tier C | pipe y | gh n | record: not public
+- `jake-venom` — Jake Venom | @jakevenomapp | NFL, NBA, CFB | sides, props | tier C | pipe y | gh n | record: not public
+- `mcillece` — McIllece Sports | @mcillecesports | CFB | sides | tier C | pipe n | gh n | record: third-party tracked
+- `mcmacdonald-xg` — mcmacdonald/expected-goals-models | — | NHL | sides | tier C | pipe n | gh y | record: n/a (data/model platform)
+- `myspariedge` — MySpariEdge | @MySpariEdge | NFL, NBA | props, sides | tier C | pipe y | gh n | record: not public
+- `nba-handle-watchlist` — NBA model / props X handles (watch list) | @sammodelmanhoop | NBA | sides, props | tier C | pipe y | gh n | record: unverified
+- `oddsshark-covers` — OddsShark / Covers computer picks | — | NFL, NBA, NHL, CFB, CBB | sides, totals | tier C | pipe y | gh n | record: unverified
+- `pearatings` — PEARatings | @PEARatings | CFB | sides | tier C | pipe n | gh n | record: third-party tracked
+- `ryder` — Ryder Analytics | @RyderAnalytics | CFB | sides | tier C | pipe n | gh n | record: third-party tracked
+- `handle-report` — The Handle Report | @TheHandleReport | NFL | sides, totals | tier C | pipe y | gh n | record: n/a (data/model platform)
+- `tshoeindex` — TShoeIndex | @TShoeIndex | CFB | sides | tier C | pipe n | gh n | record: third-party tracked
+- `warren-sharp` — Warren Sharp / Sharp Football Analysis | @SharpFootball | NFL | sides, totals, props | tier C | pipe y | gh n | record: not public
+- `oddsjam` — OddsJam | @OddsJam | NFL, NBA, NHL, CFB, CBB | sides, totals, props | tier excluded | pipe n | gh n | record: aggregator - excluded
+- `pba-style` — PBA-style / other +EV aggregator screens | — | NFL, NBA, NHL, CFB, CBB | sides, totals, props | tier excluded | pipe n | gh n | record: aggregator - excluded
+
+## By market type: totals
+
+- `torvik` — Bart Torvik (T-Rank / barttorvik.com) | @barttorvik | CBB | sides, totals, futures | tier A | pipe n | gh n | record: not public
+- `cfbfastR` — cfbfastR / CollegeFootballData | — | CFB | sides, totals | tier A | pipe n | gh y | record: n/a (data/model platform)
+- `closingline` — ClosingLine | @closinglineus | NFL, NBA | sides, totals, props | tier A | pipe y | gh n | record: self-reported
+- `sasser` — David Sasser | @davidsasser | NFL, NBA, CFB | sides, totals, props | tier A | pipe y | gh n | record: third-party tracked (CFB only; NFL/NBA not public)
+- `odds-api-io-etc` — DraftKings / ESPN / public books (line sources) | — | NFL, NBA, NHL, CFB, CBB | sides, totals, props | tier A | pipe y | gh n | record: n/a (data/model platform)
+- `evanmiya` — EvanMiya (Evan Miyakawa) | @EvanMiya | CBB | sides, totals, futures | tier A | pipe n | gh n | record: not public
+- `jp-plus` — JP+ | @JPPlusCFB | CFB | sides, totals | tier A | pipe n | gh n | record: third-party tracked
+- `kenpom` — KenPom (Ken Pomeroy) | @KenPom | CBB | sides, totals, futures | tier A | pipe n | gh n | record: not public
+- `moneypuck` — MoneyPuck | @MoneyPuck | NHL | sides, totals, props, futures | tier A | pipe n | gh n | record: self-reported (model AUC, not betting)
+- `nfelo` — nfelo | — | NFL | sides, totals | tier A | pipe y | gh n | record: self-reported
+- `nflverse-nflfastR` — nflverse / nflfastR | @nflfastR | NFL | sides, totals, props | tier A | pipe n | gh y | record: n/a (data/model platform)
+- `sam-the-model-man` — Sam the Model Man (Sam's Models) | @TheModelManSam @sammodelmanhoop | NFL, NBA | sides, totals | tier A | pipe y | gh n | record: self-reported
+- `sp-plus` — SP+ (Bill Connelly) | @ESPN_BillC @bcfremeau | CFB | sides, totals | tier A | pipe n | gh n | record: third-party tracked
+- `the-odds-api` — The Odds API | — | NFL, NBA, NHL, CFB, CBB | sides, totals, props | tier A | pipe n | gh n | record: n/a (data/model platform)
+- `the-power-rank` — The Power Rank (Ed Feng) | @thepowerrank | NFL, CFB | sides, totals | tier A | pipe n | gh n | record: third-party tracked (CFB only; NFL unverified)
+- `action-network-models` — Action Network (model / power ratings) | @ActionNetworkHQ | NFL, NBA, NHL, CFB, CBB | sides, totals | tier B | pipe n | gh n | record: third-party tracked (CFB model row)
+- `armchair-logan` — Armchair Logan | @ArmChairLogan | NFL | sides, totals | tier B | pipe y | gh n | record: not public
+- `dimers` — Dimers | — | NFL, NBA, NHL, CFB, CBB | sides, totals, props | tier B | pipe y | gh n | record: not public
+- `dratings` — DRatings (Jeff Donchess) | @DRatings | NFL, NBA, NHL, CFB, CBB | sides, totals | tier B | pipe y | gh n | record: third-party tracked (CFB only)
+- `espn-fpi-bpi` — ESPN FPI / BPI / football and basketball projections | @espn | NFL, NBA, CFB, CBB | sides, totals, futures | tier B | pipe y | gh n | record: third-party tracked (CFB only)
+- `inpredictable` — inpredictable | — | NFL, NBA | sides, totals | tier B | pipe n | gh n | record: unverified
+- `massey` — Massey Ratings (Ken Massey) | @masseyratings | NFL, NBA, NHL, CFB, CBB | sides, totals | tier B | pipe n | gh n | record: third-party tracked (CFB only)
+- `prediction-engine` — Prediction Engine | @Prediction_Eng | NFL, NBA, NHL, CBB | sides, totals, props | tier B | pipe y | gh n | record: self-reported
+- `sagarin` — Sagarin Ratings (Jeff Sagarin) | — | NFL, NBA, CFB, CBB | sides, totals | tier B | pipe n | gh n | record: third-party tracked (CFB only)
+- `sportsline` — SportsLine | @SportsLine | NFL, NBA, NHL, CFB, CBB | sides, totals, props | tier B | pipe n | gh n | record: third-party tracked (CFB only)
+- `teamrankings` — TeamRankings | @TeamRankings | NFL, NBA, CFB, CBB | sides, totals | tier B | pipe n | gh n | record: not public
+- `alex-monahan` — Alex Monahan | @alexmonahan | NFL, NBA, NHL, CFB, CBB | sides, totals, props | tier C | pipe n | gh n | record: unverified
+- `football-gold` — Football Gold | — | NFL | sides, totals, props | tier C | pipe y | gh n | record: not public
+- `hedging-henry` — hedging_henry | @hedging_henry | NFL | sides, totals | tier C | pipe y | gh n | record: not public
+- `oddsshark-covers` — OddsShark / Covers computer picks | — | NFL, NBA, NHL, CFB, CBB | sides, totals | tier C | pipe y | gh n | record: unverified
+- `handle-report` — The Handle Report | @TheHandleReport | NFL | sides, totals | tier C | pipe y | gh n | record: n/a (data/model platform)
+- `warren-sharp` — Warren Sharp / Sharp Football Analysis | @SharpFootball | NFL | sides, totals, props | tier C | pipe y | gh n | record: not public
+- `oddsjam` — OddsJam | @OddsJam | NFL, NBA, NHL, CFB, CBB | sides, totals, props | tier excluded | pipe n | gh n | record: aggregator - excluded
+- `pba-style` — PBA-style / other +EV aggregator screens | — | NFL, NBA, NHL, CFB, CBB | sides, totals, props | tier excluded | pipe n | gh n | record: aggregator - excluded
+
+## By market type: props
+
+- `closingline` — ClosingLine | @closinglineus | NFL, NBA | sides, totals, props | tier A | pipe y | gh n | record: self-reported
+- `darko` — DARKO (Andrew Patton et al.) | @apstats | NBA | sides, props, futures | tier A | pipe n | gh n | record: not public
+- `sasser` — David Sasser | @davidsasser | NFL, NBA, CFB | sides, totals, props | tier A | pipe y | gh n | record: third-party tracked (CFB only; NFL/NBA not public)
+- `odds-api-io-etc` — DraftKings / ESPN / public books (line sources) | — | NFL, NBA, NHL, CFB, CBB | sides, totals, props | tier A | pipe y | gh n | record: n/a (data/model platform)
+- `dunks-epm` — Dunks & Threes EPM | @nbadunksandthrees | NBA | sides, props, futures | tier A | pipe n | gh n | record: self-reported (projection error only)
+- `evolving-hockey` — Evolving-Hockey | @EvolvingHockey | NHL | sides, props, futures | tier A | pipe n | gh n | record: not public
+- `moneypuck` — MoneyPuck | @MoneyPuck | NHL | sides, totals, props, futures | tier A | pipe n | gh n | record: self-reported (model AUC, not betting)
+- `nflverse-nflfastR` — nflverse / nflfastR | @nflfastR | NFL | sides, totals, props | tier A | pipe n | gh y | record: n/a (data/model platform)
+- `the-odds-api` — The Odds API | — | NFL, NBA, NHL, CFB, CBB | sides, totals, props | tier A | pipe n | gh n | record: n/a (data/model platform)
+- `dimers` — Dimers | — | NFL, NBA, NHL, CFB, CBB | sides, totals, props | tier B | pipe y | gh n | record: not public
+- `lebron-bballindex` — LEBRON (BBall-Index / BBall-Index successors) | @bball_index | NBA | sides, props, futures | tier B | pipe n | gh n | record: not public
+- `nbacapital` — NBACapital (internal) | — | NBA | props, sides | tier B | pipe y | gh y | record: self-reported (vs Kalshi market)
+- `prediction-engine` — Prediction Engine | @Prediction_Eng | NFL, NBA, NHL, CBB | sides, totals, props | tier B | pipe y | gh n | record: self-reported
+- `propsims` — PropSims | @PropSims | NFL, NBA | props | tier B | pipe y | gh n | record: not public
+- `sportsline` — SportsLine | @SportsLine | NFL, NBA, NHL, CFB, CBB | sides, totals, props | tier B | pipe n | gh n | record: third-party tracked (CFB only)
+- `alex-monahan` — Alex Monahan | @alexmonahan | NFL, NBA, NHL, CFB, CBB | sides, totals, props | tier C | pipe n | gh n | record: unverified
+- `alphasportsinsights` — Alpha Sports Insights / similar prop tools | — | NFL, NBA | props | tier C | pipe n | gh n | record: unverified
+- `dfskitchen` — DFS Kitchen | @dfskitchen | NFL, NBA | props | tier C | pipe n | gh n | record: not public
+- `fantasypros` — FantasyPros (ECR / projections) | @FantasyPros | NFL, NBA | props | tier C | pipe y | gh n | record: n/a (data/model platform)
+- `football-gold` — Football Gold | — | NFL | sides, totals, props | tier C | pipe y | gh n | record: not public
+- `jake-venom` — Jake Venom | @jakevenomapp | NFL, NBA, CFB | sides, props | tier C | pipe y | gh n | record: not public
+- `waldman` — Matt Waldman / Footballguys (and Waldman sims) | @MattWaldman | NFL | props, futures | tier C | pipe y | gh n | record: not public
+- `myspariedge` — MySpariEdge | @MySpariEdge | NFL, NBA | props, sides | tier C | pipe y | gh n | record: not public
+- `nba-handle-watchlist` — NBA model / props X handles (watch list) | @sammodelmanhoop | NBA | sides, props | tier C | pipe y | gh n | record: unverified
+- `props-made-easy` — Props Made Easy | — | NFL, NBA | props | tier C | pipe n | gh n | record: not public
+- `rotowire` — RotoWire projections | @RotoWire | NFL, NBA, NHL, CFB, CBB | props | tier C | pipe y | gh n | record: n/a (data/model platform)
+- `warren-sharp` — Warren Sharp / Sharp Football Analysis | @SharpFootball | NFL | sides, totals, props | tier C | pipe y | gh n | record: not public
+- `whizarddata` — WhizardData | @WhizardData | NFL, NBA | props | tier C | pipe y | gh n | record: not public
+- `xep` — xEP (expected points / props handle) | @xEP | NFL, NBA | props | tier C | pipe y | gh n | record: not public
+- `oddsjam` — OddsJam | @OddsJam | NFL, NBA, NHL, CFB, CBB | sides, totals, props | tier excluded | pipe n | gh n | record: aggregator - excluded
+- `pba-style` — PBA-style / other +EV aggregator screens | — | NFL, NBA, NHL, CFB, CBB | sides, totals, props | tier excluded | pipe n | gh n | record: aggregator - excluded
+
+## By market type: futures
+
+- `torvik` — Bart Torvik (T-Rank / barttorvik.com) | @barttorvik | CBB | sides, totals, futures | tier A | pipe n | gh n | record: not public
+- `darko` — DARKO (Andrew Patton et al.) | @apstats | NBA | sides, props, futures | tier A | pipe n | gh n | record: not public
+- `dunks-epm` — Dunks & Threes EPM | @nbadunksandthrees | NBA | sides, props, futures | tier A | pipe n | gh n | record: self-reported (projection error only)
+- `evanmiya` — EvanMiya (Evan Miyakawa) | @EvanMiya | CBB | sides, totals, futures | tier A | pipe n | gh n | record: not public
+- `evolving-hockey` — Evolving-Hockey | @EvolvingHockey | NHL | sides, props, futures | tier A | pipe n | gh n | record: not public
+- `fivethirtyeight-data` — FiveThirtyEight sports models (historical) | @538 | NFL, NBA, NHL, CFB, CBB | sides, futures | tier A | pipe n | gh y | record: unverified
+- `kenpom` — KenPom (Ken Pomeroy) | @KenPom | CBB | sides, totals, futures | tier A | pipe n | gh n | record: not public
+- `moneypuck` — MoneyPuck | @MoneyPuck | NHL | sides, totals, props, futures | tier A | pipe n | gh n | record: self-reported (model AUC, not betting)
+- `espn-fpi-bpi` — ESPN FPI / BPI / football and basketball projections | @espn | NFL, NBA, CFB, CBB | sides, totals, futures | tier B | pipe y | gh n | record: third-party tracked (CFB only)
+- `lebron-bballindex` — LEBRON (BBall-Index / BBall-Index successors) | @bball_index | NBA | sides, props, futures | tier B | pipe n | gh n | record: not public
+- `nflseedR` — nflseedR | — | NFL | futures | tier B | pipe n | gh y | record: n/a (data/model platform)
+- `raptor-538` — RAPTOR (FiveThirtyEight, historical) | @538 | NBA | sides, futures | tier B | pipe n | gh y | record: unverified
+- `waldman` — Matt Waldman / Footballguys (and Waldman sims) | @MattWaldman | NFL | props, futures | tier C | pipe y | gh n | record: not public
+
+## By method: Elo
+
+- `fivethirtyeight-data` — FiveThirtyEight sports models (historical) | @538 | NFL, NBA, NHL, CFB, CBB | sides, futures | tier A | pipe n | gh y | record: unverified _(also: ratings)_
+- `josh-silverman-nfl` — josh-silverman NFL win-probability model | — | NFL | sides | tier A | pipe n | gh y | record: self-reported
+- `nfelo` — nfelo | — | NFL | sides, totals | tier A | pipe y | gh n | record: self-reported _(also: ratings, market-adjusted)_
+- `dratings` — DRatings (Jeff Donchess) | @DRatings | NFL, NBA, NHL, CFB, CBB | sides, totals | tier B | pipe y | gh n | record: third-party tracked (CFB only) _(also: regression)_
+- `massey` — Massey Ratings (Ken Massey) | @masseyratings | NFL, NBA, NHL, CFB, CBB | sides, totals | tier B | pipe n | gh n | record: third-party tracked (CFB only) _(also: ratings)_
+- `prediction-engine` — Prediction Engine | @Prediction_Eng | NFL, NBA, NHL, CBB | sides, totals, props | tier B | pipe y | gh n | record: self-reported _(also: ML)_
+- `sebastian-nfl-engine` — sebastianBP26 nfl_probability_engine | — | NFL | sides | tier B | pipe n | gh y | record: n/a (data/model platform) _(also: ML)_
+
+## By method: regression
+
+- `dratings` — DRatings (Jeff Donchess) | @DRatings | NFL, NBA, NHL, CFB, CBB | sides, totals | tier B | pipe y | gh n | record: third-party tracked (CFB only) _(also: Elo)_
+
+## By method: sim
+
+- `closingline` — ClosingLine | @closinglineus | NFL, NBA | sides, totals, props | tier A | pipe y | gh n | record: self-reported _(also: ratings)_
+- `dimers` — Dimers | — | NFL, NBA, NHL, CFB, CBB | sides, totals, props | tier B | pipe y | gh n | record: not public
+- `espn-fpi-bpi` — ESPN FPI / BPI / football and basketball projections | @espn | NFL, NBA, CFB, CBB | sides, totals, futures | tier B | pipe y | gh n | record: third-party tracked (CFB only) _(also: ratings)_
+- `nflseedR` — nflseedR | — | NFL | futures | tier B | pipe n | gh y | record: n/a (data/model platform)
+- `propsims` — PropSims | @PropSims | NFL, NBA | props | tier B | pipe y | gh n | record: not public
+- `sportsline` — SportsLine | @SportsLine | NFL, NBA, NHL, CFB, CBB | sides, totals, props | tier B | pipe n | gh n | record: third-party tracked (CFB only) _(also: ratings)_
+- `waldman` — Matt Waldman / Footballguys (and Waldman sims) | @MattWaldman | NFL | props, futures | tier C | pipe y | gh n | record: not public
+
+## By method: ML
+
+- `nflverse-nflfastR` — nflverse / nflfastR | @nflfastR | NFL | sides, totals, props | tier A | pipe n | gh y | record: n/a (data/model platform)
+- `prediction-engine` — Prediction Engine | @Prediction_Eng | NFL, NBA, NHL, CBB | sides, totals, props | tier B | pipe y | gh n | record: self-reported _(also: Elo)_
+- `sebastian-nfl-engine` — sebastianBP26 nfl_probability_engine | — | NFL | sides | tier B | pipe n | gh y | record: n/a (data/model platform) _(also: Elo)_
+
+## By method: ratings
+
+- `torvik` — Bart Torvik (T-Rank / barttorvik.com) | @barttorvik | CBB | sides, totals, futures | tier A | pipe n | gh n | record: not public
+- `cfbfastR` — cfbfastR / CollegeFootballData | — | CFB | sides, totals | tier A | pipe n | gh y | record: n/a (data/model platform)
+- `closingline` — ClosingLine | @closinglineus | NFL, NBA | sides, totals, props | tier A | pipe y | gh n | record: self-reported _(also: sim)_
+- `darko` — DARKO (Andrew Patton et al.) | @apstats | NBA | sides, props, futures | tier A | pipe n | gh n | record: not public
+- `dunks-epm` — Dunks & Threes EPM | @nbadunksandthrees | NBA | sides, props, futures | tier A | pipe n | gh n | record: self-reported (projection error only)
+- `evanmiya` — EvanMiya (Evan Miyakawa) | @EvanMiya | CBB | sides, totals, futures | tier A | pipe n | gh n | record: not public
+- `fastrhockey` — fastRhockey / hockeyR | — | NHL | — | tier A | pipe n | gh y | record: n/a (data/model platform)
+- `fivethirtyeight-data` — FiveThirtyEight sports models (historical) | @538 | NFL, NBA, NHL, CFB, CBB | sides, futures | tier A | pipe n | gh y | record: unverified _(also: Elo)_
+- `jp-plus` — JP+ | @JPPlusCFB | CFB | sides, totals | tier A | pipe n | gh n | record: third-party tracked
+- `kenpom` — KenPom (Ken Pomeroy) | @KenPom | CBB | sides, totals, futures | tier A | pipe n | gh n | record: not public
+- `moneypuck` — MoneyPuck | @MoneyPuck | NHL | sides, totals, props, futures | tier A | pipe n | gh n | record: self-reported (model AUC, not betting)
+- `nfelo` — nfelo | — | NFL | sides, totals | tier A | pipe y | gh n | record: self-reported _(also: Elo, market-adjusted)_
+- `sam-the-model-man` — Sam the Model Man (Sam's Models) | @TheModelManSam @sammodelmanhoop | NFL, NBA | sides, totals | tier A | pipe y | gh n | record: self-reported
+- `sp-plus` — SP+ (Bill Connelly) | @ESPN_BillC @bcfremeau | CFB | sides, totals | tier A | pipe n | gh n | record: third-party tracked
+- `the-power-rank` — The Power Rank (Ed Feng) | @thepowerrank | NFL, CFB | sides, totals | tier A | pipe n | gh n | record: third-party tracked (CFB only; NFL unverified)
+- `action-network-models` — Action Network (model / power ratings) | @ActionNetworkHQ | NFL, NBA, NHL, CFB, CBB | sides, totals | tier B | pipe n | gh n | record: third-party tracked (CFB model row)
+- `espn-fpi-bpi` — ESPN FPI / BPI / football and basketball projections | @espn | NFL, NBA, CFB, CBB | sides, totals, futures | tier B | pipe y | gh n | record: third-party tracked (CFB only) _(also: sim)_
+- `fei-billc` — FEI / other Connelly-adjacent CFB ratings | @bcfremeau | CFB | sides | tier B | pipe n | gh n | record: unverified
+- `hockeyr-models` — hockeyR / expected-goals open models | — | NHL | sides | tier B | pipe n | gh y | record: n/a (data/model platform)
+- `inpredictable` — inpredictable | — | NFL, NBA | sides, totals | tier B | pipe n | gh n | record: unverified _(also: market-adjusted)_
+- `lebron-bballindex` — LEBRON (BBall-Index / BBall-Index successors) | @bball_index | NBA | sides, props, futures | tier B | pipe n | gh n | record: not public
+- `massey` — Massey Ratings (Ken Massey) | @masseyratings | NFL, NBA, NHL, CFB, CBB | sides, totals | tier B | pipe n | gh n | record: third-party tracked (CFB only) _(also: Elo)_
+- `natural-stat-trick` — Natural Stat Trick | @NatStatTrick | NHL | — | tier B | pipe n | gh n | record: n/a (data/model platform)
+- `ncaahoopr` — ncaahoopR | — | CBB | — | tier B | pipe n | gh y | record: n/a (data/model platform)
+- `raptor-538` — RAPTOR (FiveThirtyEight, historical) | @538 | NBA | sides, futures | tier B | pipe n | gh y | record: unverified
+- `sagarin` — Sagarin Ratings (Jeff Sagarin) | — | NFL, NBA, CFB, CBB | sides, totals | tier B | pipe n | gh n | record: third-party tracked (CFB only)
+- `sportsline` — SportsLine | @SportsLine | NFL, NBA, NHL, CFB, CBB | sides, totals, props | tier B | pipe n | gh n | record: third-party tracked (CFB only) _(also: sim)_
+- `teamrankings` — TeamRankings | @TeamRankings | NFL, NBA, CFB, CBB | sides, totals | tier B | pipe n | gh n | record: not public
+- `beta-rank` — Beta_Rank | @beta_rank_fb | CFB | sides | tier C | pipe n | gh n | record: third-party tracked
+- `haslametrics` — Haslametrics (John H. Wetzel / related) | — | CBB | sides | tier C | pipe n | gh n | record: unverified
+- `mcmacdonald-xg` — mcmacdonald/expected-goals-models | — | NHL | sides | tier C | pipe n | gh y | record: n/a (data/model platform)
+- `pearatings` — PEARatings | @PEARatings | CFB | sides | tier C | pipe n | gh n | record: third-party tracked
+- `tshoeindex` — TShoeIndex | @TShoeIndex | CFB | sides | tier C | pipe n | gh n | record: third-party tracked
+
+## By method: market-adjusted
+
+- `nfelo` — nfelo | — | NFL | sides, totals | tier A | pipe y | gh n | record: self-reported _(also: Elo, ratings)_
+- `the-odds-api` — The Odds API | — | NFL, NBA, NHL, CFB, CBB | sides, totals, props | tier A | pipe n | gh n | record: n/a (data/model platform)
+- `inpredictable` — inpredictable | — | NFL, NBA | sides, totals | tier B | pipe n | gh n | record: unverified _(also: ratings)_
+
+## By method: other / unspecified
+
+- `cfbpicker` — CFBPicker (Andrew Percival) | @PDawg206 | CFB | sides | tier A | pipe n | gh n | record: third-party tracked (tracker itself)
+- `sasser` — David Sasser | @davidsasser | NFL, NBA, CFB | sides, totals, props | tier A | pipe y | gh n | record: third-party tracked (CFB only; NFL/NBA not public)
+- `odds-api-io-etc` — DraftKings / ESPN / public books (line sources) | — | NFL, NBA, NHL, CFB, CBB | sides, totals, props | tier A | pipe y | gh n | record: n/a (data/model platform)
+- `evolving-hockey` — Evolving-Hockey | @EvolvingHockey | NHL | sides, props, futures | tier A | pipe n | gh n | record: not public
+- `hoopr` — hoopR / sportsdataverse basketball | — | NBA, CBB | — | tier A | pipe n | gh y | record: n/a (data/model platform)
+- `nba-api` — nba_api (swar) | — | NBA | — | tier A | pipe n | gh y | record: n/a (data/model platform)
+- `nflreadr` — nflreadr / nflreadpy | — | NFL | — | tier A | pipe n | gh y | record: n/a (data/model platform)
+- `nflverse-data` — nflverse-data | — | NFL | — | tier A | pipe n | gh y | record: n/a (data/model platform)
+- `armchair-logan` — Armchair Logan | @ArmChairLogan | NFL | sides, totals | tier B | pipe y | gh n | record: not public
+- `nbacapital` — NBACapital (internal) | — | NBA | props, sides | tier B | pipe y | gh y | record: self-reported (vs Kalshi market)
+- `nfl4th` — nfl4th | — | NFL | sides | tier B | pipe n | gh y | record: n/a (data/model platform)
+- `nflscrapR` — nflscrapR (legacy) | — | NFL | — | tier B | pipe n | gh y | record: n/a (data/model platform)
+- `nfldata` — nflverse/nfldata | — | NFL | — | tier B | pipe n | gh y | record: n/a (data/model platform)
+- `university-football` — University Foot-Ball | @Unive_FootBall | CFB | sides | tier B | pipe n | gh n | record: third-party tracked
+- `alex-monahan` — Alex Monahan | @alexmonahan | NFL, NBA, NHL, CFB, CBB | sides, totals, props | tier C | pipe n | gh n | record: unverified
+- `alphasportsinsights` — Alpha Sports Insights / similar prop tools | — | NFL, NBA | props | tier C | pipe n | gh n | record: unverified
+- `blue-chip` — Blue Chip Analytics | @BlueChipAnalyt | CFB | sides | tier C | pipe n | gh n | record: third-party tracked
+- `cfb-geek` — CFB Geek | @CFB_Geek | CFB | sides | tier C | pipe n | gh n | record: third-party tracked
+- `cfbpredictor` — cfbpredictor / SatAnalytics / related BetBoltWatch CFB models | @cfbpredictor @SatAnalytics @TripsG11_ @slate_fluker @Room44B @OddsTrader_ @statsowar @CFPResumeRanks @jhnhrris @Collin1 | CFB | sides | tier C | pipe n | gh n | record: unverified
+- `dfskitchen` — DFS Kitchen | @dfskitchen | NFL, NBA | props | tier C | pipe n | gh n | record: not public
+- `fantasypros` — FantasyPros (ECR / projections) | @FantasyPros | NFL, NBA | props | tier C | pipe y | gh n | record: n/a (data/model platform)
+- `football-gold` — Football Gold | — | NFL | sides, totals, props | tier C | pipe y | gh n | record: not public
+- `g3-cfb` — G3 | — | CFB | sides | tier C | pipe n | gh n | record: third-party tracked
+- `hedging-henry` — hedging_henry | @hedging_henry | NFL | sides, totals | tier C | pipe y | gh n | record: not public
+- `jake-venom` — Jake Venom | @jakevenomapp | NFL, NBA, CFB | sides, props | tier C | pipe y | gh n | record: not public
+- `mcillece` — McIllece Sports | @mcillecesports | CFB | sides | tier C | pipe n | gh n | record: third-party tracked
+- `myspariedge` — MySpariEdge | @MySpariEdge | NFL, NBA | props, sides | tier C | pipe y | gh n | record: not public
+- `nba-handle-watchlist` — NBA model / props X handles (watch list) | @sammodelmanhoop | NBA | sides, props | tier C | pipe y | gh n | record: unverified
+- `oddsshark-covers` — OddsShark / Covers computer picks | — | NFL, NBA, NHL, CFB, CBB | sides, totals | tier C | pipe y | gh n | record: unverified
+- `props-made-easy` — Props Made Easy | — | NFL, NBA | props | tier C | pipe n | gh n | record: not public
+- `rotowire` — RotoWire projections | @RotoWire | NFL, NBA, NHL, CFB, CBB | props | tier C | pipe y | gh n | record: n/a (data/model platform)
+- `ryder` — Ryder Analytics | @RyderAnalytics | CFB | sides | tier C | pipe n | gh n | record: third-party tracked
+- `handle-report` — The Handle Report | @TheHandleReport | NFL | sides, totals | tier C | pipe y | gh n | record: n/a (data/model platform)
+- `warren-sharp` — Warren Sharp / Sharp Football Analysis | @SharpFootball | NFL | sides, totals, props | tier C | pipe y | gh n | record: not public
+- `whizarddata` — WhizardData | @WhizardData | NFL, NBA | props | tier C | pipe y | gh n | record: not public
+- `xep` — xEP (expected points / props handle) | @xEP | NFL, NBA | props | tier C | pipe y | gh n | record: not public
+- `oddsjam` — OddsJam | @OddsJam | NFL, NBA, NHL, CFB, CBB | sides, totals, props | tier excluded | pipe n | gh n | record: aggregator - excluded
+- `pba-style` — PBA-style / other +EV aggregator screens | — | NFL, NBA, NHL, CFB, CBB | sides, totals, props | tier excluded | pipe n | gh n | record: aggregator - excluded
+
+## Alias map
+
+Handle, URL, GitHub path, or name → entry id. Ambiguous aliases list every match.
+
+- `@538` → `fivethirtyeight-data`, `raptor-538`
+- `@ActionNetworkHQ` → `action-network-models`
+- `@alexmonahan` → `alex-monahan`
+- `@apstats` → `darko`
+- `@ArmChairLogan` → `armchair-logan`
+- `@barttorvik` → `torvik`
+- `@bball_index` → `lebron-bballindex`
+- `@bcfremeau` → `sp-plus`, `fei-billc`
+- `@beta_rank_fb` → `beta-rank`
+- `@BlueChipAnalyt` → `blue-chip`
+- `@CFB_Geek` → `cfb-geek`
+- `@cfbpredictor` → `cfbpredictor`
+- `@CFPResumeRanks` → `cfbpredictor`
+- `@closinglineus` → `closingline`
+- `@Collin1` → `cfbpredictor`
+- `@davidsasser` → `sasser`
+- `@dfskitchen` → `dfskitchen`
+- `@DRatings` → `dratings`
+- `@espn` → `espn-fpi-bpi`
+- `@ESPN_BillC` → `sp-plus`
+- `@EvanMiya` → `evanmiya`
+- `@EvolvingHockey` → `evolving-hockey`
+- `@FantasyPros` → `fantasypros`
+- `@hedging_henry` → `hedging-henry`
+- `@jakevenomapp` → `jake-venom`
+- `@jhnhrris` → `cfbpredictor`
+- `@JPPlusCFB` → `jp-plus`
+- `@KenPom` → `kenpom`
+- `@masseyratings` → `massey`
+- `@MattWaldman` → `waldman`
+- `@mcillecesports` → `mcillece`
+- `@MoneyPuck` → `moneypuck`
+- `@MySpariEdge` → `myspariedge`
+- `@NatStatTrick` → `natural-stat-trick`
+- `@nbadunksandthrees` → `dunks-epm`
+- `@nflfastR` → `nflverse-nflfastR`
+- `@OddsJam` → `oddsjam`
+- `@OddsTrader_` → `cfbpredictor`
+- `@PDawg206` → `cfbpicker`
+- `@PEARatings` → `pearatings`
+- `@Prediction_Eng` → `prediction-engine`
+- `@PropSims` → `propsims`
+- `@Room44B` → `cfbpredictor`
+- `@RotoWire` → `rotowire`
+- `@RyderAnalytics` → `ryder`
+- `@sammodelmanhoop` → `sam-the-model-man`, `nba-handle-watchlist`
+- `@SatAnalytics` → `cfbpredictor`
+- `@SharpFootball` → `warren-sharp`
+- `@slate_fluker` → `cfbpredictor`
+- `@SportsLine` → `sportsline`
+- `@statsowar` → `cfbpredictor`
+- `@TeamRankings` → `teamrankings`
+- `@TheHandleReport` → `handle-report`
+- `@TheModelManSam` → `sam-the-model-man`
+- `@thepowerrank` → `the-power-rank`
+- `@TripsG11_` → `cfbpredictor`
+- `@TShoeIndex` → `tshoeindex`
+- `@Unive_FootBall` → `university-football`
+- `@WhizardData` → `whizarddata`
+- `@xEP` → `xep`
+- `danmorse314/hockeyR` → `hockeyr-models`
+- `fivethirtyeight/data` → `fivethirtyeight-data`, `raptor-538`
+- `girnarholdings/NBACapital` → `nbacapital`
+- `josh-silverman/nfl-ats-predictor` → `josh-silverman-nfl`
+- `lbenz730/ncaahoopR` → `ncaahoopr`
+- `maksimhorowitz/nflscrapR` → `nflscrapR`
+- `mcmacdonald/expected-goals-models` → `mcmacdonald-xg`
+- `nflverse/nfl4th` → `nfl4th`
+- `nflverse/nfldata` → `nfldata`
+- `nflverse/nflfastR` → `nflverse-nflfastR`
+- `nflverse/nflreadr` → `nflreadr`
+- `nflverse/nflseedR` → `nflseedR`
+- `nflverse/nflverse-data` → `nflverse-data`
+- `sebastianBP26/nfl_probability_engine` → `sebastian-nfl-engine`
+- `sportsdataverse/cfbfastR` → `cfbfastR`
+- `sportsdataverse/fastRhockey` → `fastrhockey`
+- `sportsdataverse/hoopR` → `hoopr`
+- `swar/nba_api` → `nba-api`
+- `https://apanalytics.shinyapps.io/DARKO` → `darko`
+- `https://apanalytics.shinyapps.io/DARKO/` → `darko`
+- `https://barttorvik.com` → `torvik`
+- `https://barttorvik.com/` → `torvik`
+- `https://closingline.us` → `closingline`
+- `https://closingline.us/` → `closingline`
+- `https://collegefootballdata.com` → `cfbfastR`, `sp-plus`
+- `https://collegefootballdata.com/` → `cfbfastR`, `sp-plus`
+- `https://davidsasser.com/nfl` → `sasser`
+- `https://dunksandthrees.com` → `dunks-epm`
+- `https://dunksandthrees.com/` → `dunks-epm`
+- `https://evanmiya.com` → `evanmiya`
+- `https://evanmiya.com/` → `evanmiya`
+- `https://evolving-hockey.com` → `evolving-hockey`
+- `https://evolving-hockey.com/` → `evolving-hockey`
+- `https://fastrhockey.sportsdataverse.org` → `fastrhockey`
+- `https://fastrhockey.sportsdataverse.org/` → `fastrhockey`
+- `https://football.armchairlogan.workers.dev` → `armchair-logan`
+- `https://football.armchairlogan.workers.dev/` → `armchair-logan`
+- `https://footballguys.com` → `waldman`
+- `https://footballguys.com/` → `waldman`
+- `https://github.com/danmorse314/hockeyR` → `hockeyr-models`
+- `https://github.com/fivethirtyeight/data` → `fivethirtyeight-data`, `raptor-538`
+- `https://github.com/fivethirtyeight/data/tree/master/nba-raptor` → `raptor-538`
+- `https://github.com/girnarholdings/NBACapital` → `nbacapital`
+- `https://github.com/josh-silverman/nfl-ats-predictor` → `josh-silverman-nfl`
+- `https://github.com/lbenz730/ncaahoopR` → `ncaahoopr`
+- `https://github.com/maksimhorowitz/nflscrapR` → `nflscrapR`
+- `https://github.com/mcmacdonald/expected-goals-models` → `mcmacdonald-xg`
+- `https://github.com/nflverse/nfl4th` → `nfl4th`
+- `https://github.com/nflverse/nfldata` → `nfldata`
+- `https://github.com/nflverse/nflfastR` → `nflverse-nflfastR`
+- `https://github.com/nflverse/nflreadr` → `nflreadr`
+- `https://github.com/nflverse/nflseedR` → `nflseedR`
+- `https://github.com/nflverse/nflverse-data` → `nflverse-data`
+- `https://github.com/nflverse/nflverse-data/releases` → `nflverse-data`
+- `https://github.com/sebastianBP26/nfl_probability_engine` → `sebastian-nfl-engine`
+- `https://github.com/sportsdataverse/cfbfastR` → `cfbfastR`
+- `https://github.com/sportsdataverse/fastRhockey` → `fastrhockey`
+- `https://github.com/sportsdataverse/hoopR` → `hoopr`
+- `https://github.com/swar/nba_api` → `nba-api`
+- `https://haslametrics.com` → `haslametrics`
+- `https://haslametrics.com/` → `haslametrics`
+- `https://hoopr.sportsdataverse.org` → `hoopr`
+- `https://hoopr.sportsdataverse.org/` → `hoopr`
+- `https://josh-silverman.github.io/nfl-ats-predictor` → `josh-silverman-nfl`
+- `https://josh-silverman.github.io/nfl-ats-predictor/` → `josh-silverman-nfl`
+- `https://kenpom.com` → `kenpom`
+- `https://kenpom.com/` → `kenpom`
+- `https://masseyratings.com` → `massey`
+- `https://masseyratings.com/` → `massey`
+- `https://moneypuck.com` → `moneypuck`
+- `https://moneypuck.com/` → `moneypuck`
+- `https://nflreadr.nflverse.com` → `nflreadr`
+- `https://oddsjam.com` → `oddsjam`
+- `https://oddsjam.com/` → `oddsjam`
+- `https://predictionengine.app` → `prediction-engine`
+- `https://predictionengine.app/` → `prediction-engine`
+- `https://propsims.com` → `propsims`
+- `https://propsims.com/` → `propsims`
+- `https://public.tableau.com/app/profile/andrew.percival/viz/CFBPicker/Standings` → `cfbpicker`, `g3-cfb`
+- `https://sagarin.com` → `sagarin`
+- `https://sagarin.com/` → `sagarin`
+- `https://samthemodelman.smmodel.workers.dev/index.html` → `sam-the-model-man`
+- `https://sportsbook.draftkings.com` → `odds-api-io-etc`
+- `https://sportsbook.draftkings.com/` → `odds-api-io-etc`
+- `https://the-odds-api.com` → `the-odds-api`
+- `https://the-odds-api.com/` → `the-odds-api`
+- `https://thepowerrank.com` → `the-power-rank`
+- `https://thepowerrank.com/` → `the-power-rank`
+- `https://www.actionnetwork.com` → `action-network-models`
+- `https://www.actionnetwork.com/` → `action-network-models`
+- `https://www.bball-index.com` → `lebron-bballindex`
+- `https://www.bball-index.com/` → `lebron-bballindex`
+- `https://www.bcfremeau.com` → `fei-billc`
+- `https://www.bcfremeau.com/` → `fei-billc`
+- `https://www.dimers.com/bet-hub/nfl/schedule` → `dimers`
+- `https://www.dratings.com/predictor/nfl-football-predictions` → `dratings`
+- `https://www.dratings.com/predictor/nfl-football-predictions/` → `dratings`
+- `https://www.espn.com/nfl/fpi` → `espn-fpi-bpi`
+- `https://www.fantasypros.com` → `fantasypros`
+- `https://www.fantasypros.com/` → `fantasypros`
+- `https://www.footballgold.com` → `football-gold`
+- `https://www.footballgold.com/` → `football-gold`
+- `https://www.inpredictable.com` → `inpredictable`
+- `https://www.inpredictable.com/` → `inpredictable`
+- `https://www.naturalstattrick.com` → `natural-stat-trick`
+- `https://www.naturalstattrick.com/` → `natural-stat-trick`
+- `https://www.nfeloapp.com` → `nfelo`
+- `https://www.nfeloapp.com/` → `nfelo`
+- `https://www.nfl4th.com` → `nfl4th`
+- `https://www.nfl4th.com/` → `nfl4th`
+- `https://www.nflfastr.com` → `nflverse-nflfastR`
+- `https://www.nflfastr.com/` → `nflverse-nflfastR`
+- `https://www.oddsshark.com/nfl/computer-picks` → `oddsshark-covers`
+- `https://www.propsmadeeasy.com` → `props-made-easy`
+- `https://www.propsmadeeasy.com/` → `props-made-easy`
+- `https://www.rotowire.com` → `rotowire`
+- `https://www.rotowire.com/` → `rotowire`
+- `https://www.sharpfootballanalysis.com` → `warren-sharp`
+- `https://www.sharpfootballanalysis.com/` → `warren-sharp`
+- `https://www.sportsline.com` → `sportsline`
+- `https://www.sportsline.com/` → `sportsline`
+- `https://www.teamrankings.com` → `teamrankings`
+- `https://www.teamrankings.com/` → `teamrankings`
+- `https://x.com/alexmonahan` → `alex-monahan`
+- `https://x.com/beta_rank_fb` → `beta-rank`
+- `https://x.com/BlueChipAnalyt` → `blue-chip`
+- `https://x.com/CFB_Geek` → `cfb-geek`
+- `https://x.com/dfskitchen` → `dfskitchen`
+- `https://x.com/hedging_henry` → `hedging-henry`
+- `https://x.com/i/lists/2117257666732884322` → `cfbpredictor`
+- `https://x.com/jakevenomapp` → `jake-venom`
+- `https://x.com/JPPlusCFB` → `jp-plus`
+- `https://x.com/mcillecesports` → `mcillece`
+- `https://x.com/MySpariEdge` → `myspariedge`
+- `https://x.com/PEARatings` → `pearatings`
+- `https://x.com/RyderAnalytics` → `ryder`
+- `https://x.com/sammodelmanhoop` → `nba-handle-watchlist`
+- `https://x.com/TheHandleReport` → `handle-report`
+- `https://x.com/TShoeIndex` → `tshoeindex`
+- `https://x.com/Unive_FootBall` → `university-football`
+- `https://x.com/WhizardData` → `whizarddata`
+- `https://x.com/xEP` → `xep`
+- `538` → `fivethirtyeight-data`, `raptor-538`
+- `Action Network (model / power ratings)` → `action-network-models`
+- `ActionNetworkHQ` → `action-network-models`
+- `Alex Monahan` → `alex-monahan`
+- `alexmonahan` → `alex-monahan`
+- `Alpha Sports Insights / similar prop tools` → `alphasportsinsights`
+- `apstats` → `darko`
+- `Armchair Logan` → `armchair-logan`
+- `ArmChairLogan` → `armchair-logan`
+- `Bart Torvik (T-Rank / barttorvik.com)` → `torvik`
+- `barttorvik` → `torvik`
+- `bball_index` → `lebron-bballindex`
+- `bcfremeau` → `sp-plus`, `fei-billc`
+- `Beta_Rank` → `beta-rank`
+- `beta_rank_fb` → `beta-rank`
+- `Blue Chip Analytics` → `blue-chip`
+- `BlueChipAnalyt` → `blue-chip`
+- `CFB Geek` → `cfb-geek`
+- `CFB_Geek` → `cfb-geek`
+- `cfbfastR / CollegeFootballData` → `cfbfastR`
+- `CFBPicker (Andrew Percival)` → `cfbpicker`
+- `cfbpredictor / SatAnalytics / related BetBoltWatch CFB models` → `cfbpredictor`
+- `CFPResumeRanks` → `cfbpredictor`
+- `ClosingLine` → `closingline`
+- `closinglineus` → `closingline`
+- `Collin1` → `cfbpredictor`
+- `DARKO (Andrew Patton et al.)` → `darko`
+- `David Sasser` → `sasser`
+- `davidsasser` → `sasser`
+- `DFS Kitchen` → `dfskitchen`
+- `Dimers` → `dimers`
+- `DraftKings / ESPN / public books (line sources)` → `odds-api-io-etc`
+- `DRatings` → `dratings`
+- `DRatings (Jeff Donchess)` → `dratings`
+- `Dunks & Threes EPM` → `dunks-epm`
+- `espn` → `espn-fpi-bpi`
+- `ESPN FPI / BPI / football and basketball projections` → `espn-fpi-bpi`
+- `ESPN_BillC` → `sp-plus`
+- `EvanMiya` → `evanmiya`
+- `EvanMiya (Evan Miyakawa)` → `evanmiya`
+- `Evolving-Hockey` → `evolving-hockey`
+- `EvolvingHockey` → `evolving-hockey`
+- `FantasyPros` → `fantasypros`
+- `FantasyPros (ECR / projections)` → `fantasypros`
+- `fastRhockey / hockeyR` → `fastrhockey`
+- `FEI / other Connelly-adjacent CFB ratings` → `fei-billc`
+- `FiveThirtyEight sports models (historical)` → `fivethirtyeight-data`
+- `Football Gold` → `football-gold`
+- `G3` → `g3-cfb`
+- `Haslametrics (John H. Wetzel / related)` → `haslametrics`
+- `hedging_henry` → `hedging-henry`
+- `hockeyR / expected-goals open models` → `hockeyr-models`
+- `hoopR / sportsdataverse basketball` → `hoopr`
+- `Jake Venom` → `jake-venom`
+- `jakevenomapp` → `jake-venom`
+- `jhnhrris` → `cfbpredictor`
+- `josh-silverman NFL win-probability model` → `josh-silverman-nfl`
+- `JP+` → `jp-plus`
+- `JPPlusCFB` → `jp-plus`
+- `KenPom` → `kenpom`
+- `KenPom (Ken Pomeroy)` → `kenpom`
+- `LEBRON (BBall-Index / BBall-Index successors)` → `lebron-bballindex`
+- `Massey Ratings (Ken Massey)` → `massey`
+- `masseyratings` → `massey`
+- `Matt Waldman / Footballguys (and Waldman sims)` → `waldman`
+- `MattWaldman` → `waldman`
+- `McIllece Sports` → `mcillece`
+- `mcillecesports` → `mcillece`
+- `MoneyPuck` → `moneypuck`
+- `MySpariEdge` → `myspariedge`
+- `NatStatTrick` → `natural-stat-trick`
+- `Natural Stat Trick` → `natural-stat-trick`
+- `NBA model / props X handles (watch list)` → `nba-handle-watchlist`
+- `nba_api (swar)` → `nba-api`
+- `NBACapital (internal)` → `nbacapital`
+- `nbadunksandthrees` → `dunks-epm`
+- `ncaahoopR` → `ncaahoopr`
+- `nflfastR` → `nflverse-nflfastR`
+- `nflreadr / nflreadpy` → `nflreadr`
+- `nflscrapR (legacy)` → `nflscrapR`
+- `nflverse / nflfastR` → `nflverse-nflfastR`
+- `OddsJam` → `oddsjam`
+- `OddsShark / Covers computer picks` → `oddsshark-covers`
+- `OddsTrader_` → `cfbpredictor`
+- `PBA-style / other +EV aggregator screens` → `pba-style`
+- `PDawg206` → `cfbpicker`
+- `PEARatings` → `pearatings`
+- `Prediction Engine` → `prediction-engine`
+- `Prediction_Eng` → `prediction-engine`
+- `Props Made Easy` → `props-made-easy`
+- `PropSims` → `propsims`
+- `RAPTOR (FiveThirtyEight, historical)` → `raptor-538`
+- `Room44B` → `cfbpredictor`
+- `RotoWire` → `rotowire`
+- `RotoWire projections` → `rotowire`
+- `Ryder Analytics` → `ryder`
+- `RyderAnalytics` → `ryder`
+- `Sagarin Ratings (Jeff Sagarin)` → `sagarin`
+- `Sam the Model Man (Sam's Models)` → `sam-the-model-man`
+- `sammodelmanhoop` → `sam-the-model-man`, `nba-handle-watchlist`
+- `SatAnalytics` → `cfbpredictor`
+- `sebastianBP26 nfl_probability_engine` → `sebastian-nfl-engine`
+- `SharpFootball` → `warren-sharp`
+- `slate_fluker` → `cfbpredictor`
+- `SP+ (Bill Connelly)` → `sp-plus`
+- `SportsLine` → `sportsline`
+- `statsowar` → `cfbpredictor`
+- `TeamRankings` → `teamrankings`
+- `The Handle Report` → `handle-report`
+- `The Odds API` → `the-odds-api`
+- `The Power Rank (Ed Feng)` → `the-power-rank`
+- `TheHandleReport` → `handle-report`
+- `TheModelManSam` → `sam-the-model-man`
+- `thepowerrank` → `the-power-rank`
+- `TripsG11_` → `cfbpredictor`
+- `TShoeIndex` → `tshoeindex`
+- `Unive_FootBall` → `university-football`
+- `University Foot-Ball` → `university-football`
+- `Warren Sharp / Sharp Football Analysis` → `warren-sharp`
+- `WhizardData` → `whizarddata`
+- `xEP` → `xep`
+- `xEP (expected points / props handle)` → `xep`
+
+## Datasets
+
+_No datasets registered yet. Add one with `catalog_cli.py add-dataset`._
+

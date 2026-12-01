@@ -1,0 +1,3716 @@
+{
+  "schema_version": "1.1",
+  "generated": "2026-11-30 3:17 PM ET",
+  "timezone": "America/New_York",
+  "notes": "Model-backed sports betting / projection catalog for NBA, NFL, NHL, CFB, CBB. Track-record numbers are copied only from a cited URL on the stated date; otherwise verification is unverified or not public. Aggregator +EV screens are labeled aggregator - excluded. Self-reported vs third-party tracked is noted. Almost no Action/BetStamp/Pikkit-verified CLV was found.",
+  "counts": {
+    "entries_total": 81,
+    "entries_excluding_aggregators": 79,
+    "already_in_our_pipeline": 25,
+    "with_github": 19,
+    "per_sport": {
+      "NFL": 45,
+      "CFB": 32,
+      "NBA": 36,
+      "CBB": 21,
+      "NHL": 18
+    },
+    "github_repos_listed": 26,
+    "datasets": 0
+  },
+  "datasets": [],
+  "entries": [
+    {
+      "id": "nflverse-nflfastR",
+      "name": "nflverse / nflfastR",
+      "handles": [
+        "nflfastR"
+      ],
+      "url": "https://www.nflfastr.com/",
+      "github_url": "https://github.com/nflverse/nflfastR",
+      "sports": [
+        "NFL"
+      ],
+      "market_types": [
+        "sides",
+        "totals",
+        "props"
+      ],
+      "access": "free",
+      "output_format": [
+        "R package",
+        "parquet/CSV releases",
+        "docs"
+      ],
+      "methodology": "Play-by-play scrape plus in-package Expected Points, Win Probability (with/without pregame spread), Completion Probability, and expected YAC models. Releases via nflverse-data (PBP 1999–present, schedules with closing spread/total/ML, rosters, NGS, injuries).",
+      "unique_edge": "The public substrate almost every serious NFL model sits on. Learn EPA/play, CPOE, leakage-safe as-of-kickoff features, and how a WP model is built. Not itself a sides-betting product.",
+      "track_record": {
+        "summary": "Not a betting model; no ATS/CLV product. Model documentation is on Open Source Football / package docs.",
+        "metrics": [],
+        "sample_size": null,
+        "source_url": "https://github.com/nflverse/nflfastR",
+        "date_seen": "2026-11-28",
+        "verification": "n/a (data/model platform)"
+      },
+      "scrapeability": "works (GitHub releases / nflreadr / nflreadpy; no key)",
+      "already_in_our_pipeline": false,
+      "priority_tier": "A",
+      "category": "data_platform",
+      "notes": ""
+    },
+    {
+      "id": "nflverse-data",
+      "name": "nflverse-data",
+      "handles": [],
+      "url": "https://github.com/nflverse/nflverse-data/releases",
+      "github_url": "https://github.com/nflverse/nflverse-data",
+      "sports": [
+        "NFL"
+      ],
+      "market_types": [],
+      "access": "free",
+      "output_format": [
+        "parquet",
+        "CSV",
+        "RDS"
+      ],
+      "methodology": "Nightly-ish automated dumps of nflfastR/nflverse tables, including historical closing lines on the schedules release.",
+      "unique_edge": "Best free source of NFL closing spreads/totals for walk-forward CLV tests.",
+      "track_record": {
+        "summary": "Data release, not a prediction model.",
+        "metrics": [],
+        "sample_size": null,
+        "source_url": "https://github.com/nflverse/nflverse-data/releases",
+        "date_seen": "2026-11-28",
+        "verification": "n/a (data/model platform)"
+      },
+      "scrapeability": "works (curl GitHub releases)",
+      "already_in_our_pipeline": false,
+      "priority_tier": "A",
+      "category": "data_platform",
+      "notes": ""
+    },
+    {
+      "id": "nflreadr",
+      "name": "nflreadr / nflreadpy",
+      "handles": [],
+      "url": "https://nflreadr.nflverse.com",
+      "github_url": "https://github.com/nflverse/nflreadr",
+      "sports": [
+        "NFL"
+      ],
+      "market_types": [],
+      "access": "free",
+      "output_format": [
+        "R package",
+        "Python package"
+      ],
+      "methodology": "Thin clients over nflverse-data releases (load_pbp, load_schedules, load_player_stats, etc.).",
+      "unique_edge": "The recommended way to consume nflverse without scraping.",
+      "track_record": {
+        "summary": "Client library, not a prediction model.",
+        "metrics": [],
+        "sample_size": null,
+        "source_url": "https://github.com/nflverse/nflreadr",
+        "date_seen": "2026-11-28",
+        "verification": "n/a (data/model platform)"
+      },
+      "scrapeability": "works",
+      "already_in_our_pipeline": false,
+      "priority_tier": "A",
+      "category": "data_platform",
+      "notes": ""
+    },
+    {
+      "id": "nfl4th",
+      "name": "nfl4th",
+      "handles": [],
+      "url": "https://www.nfl4th.com/",
+      "github_url": "https://github.com/nflverse/nfl4th",
+      "sports": [
+        "NFL"
+      ],
+      "market_types": [
+        "sides"
+      ],
+      "access": "free",
+      "output_format": [
+        "R package",
+        "site"
+      ],
+      "methodology": "Fourth-down and two-point decision model on nflfastR WP/EP, popularized by Ben Baldwin / open-source football.",
+      "unique_edge": "Best public demonstration of a well-specified WP model used for decisions, not spreads.",
+      "track_record": {
+        "summary": "Decision-quality model, not a sides ATS product. Record not applicable in the betting-CLV sense.",
+        "metrics": [],
+        "sample_size": null,
+        "source_url": "https://github.com/nflverse/nfl4th",
+        "date_seen": "2026-11-28",
+        "verification": "n/a (data/model platform)"
+      },
+      "scrapeability": "works (package)",
+      "already_in_our_pipeline": false,
+      "priority_tier": "B",
+      "category": "data_platform",
+      "notes": ""
+    },
+    {
+      "id": "nflseedR",
+      "name": "nflseedR",
+      "handles": [],
+      "url": "https://github.com/nflverse/nflseedR",
+      "github_url": "https://github.com/nflverse/nflseedR",
+      "sports": [
+        "NFL"
+      ],
+      "market_types": [
+        "futures"
+      ],
+      "access": "free",
+      "output_format": [
+        "R package"
+      ],
+      "methodology": "Season and playoff Monte Carlo given team-strength / game-probability inputs.",
+      "unique_edge": "How to turn a game model into playoff/Super Bowl odds without leaking future results.",
+      "track_record": {
+        "summary": "Simulator library; no published ATS/CLV.",
+        "metrics": [],
+        "sample_size": null,
+        "source_url": "https://github.com/nflverse/nflseedR",
+        "date_seen": "2026-11-28",
+        "verification": "n/a (data/model platform)"
+      },
+      "scrapeability": "works",
+      "already_in_our_pipeline": false,
+      "priority_tier": "B",
+      "category": "data_platform",
+      "notes": ""
+    },
+    {
+      "id": "cfbfastR",
+      "name": "cfbfastR / CollegeFootballData",
+      "handles": [],
+      "url": "https://collegefootballdata.com/",
+      "github_url": "https://github.com/sportsdataverse/cfbfastR",
+      "sports": [
+        "CFB"
+      ],
+      "market_types": [
+        "sides",
+        "totals"
+      ],
+      "access": "freemium (CFBD API free key; rate limits)",
+      "output_format": [
+        "R package",
+        "REST API",
+        "CSV/parquet dumps"
+      ],
+      "methodology": "Games, drives, PBP with EPA/PPA, team/player stats, recruiting, and a historical betting-lines endpoint. SP+ ratings also served via CFBD.",
+      "unique_edge": "The nflverse analogue for CFB, including historical lines for CLV backtests. Python wrapper: CFBD/cfbd-python.",
+      "track_record": {
+        "summary": "Data platform, not a single betting model. SP+ ratings hosted here are Bill Connelly's (see SP+ entry).",
+        "metrics": [],
+        "sample_size": null,
+        "source_url": "https://collegefootballdata.com/",
+        "date_seen": "2026-11-28",
+        "verification": "n/a (data/model platform)"
+      },
+      "scrapeability": "works (API key at collegefootballdata.com/key)",
+      "already_in_our_pipeline": false,
+      "priority_tier": "A",
+      "category": "data_platform",
+      "notes": ""
+    },
+    {
+      "id": "hoopr",
+      "name": "hoopR / sportsdataverse basketball",
+      "handles": [],
+      "url": "https://hoopr.sportsdataverse.org/",
+      "github_url": "https://github.com/sportsdataverse/hoopR",
+      "sports": [
+        "NBA",
+        "CBB"
+      ],
+      "market_types": [],
+      "access": "free",
+      "output_format": [
+        "R package",
+        "bulk PBP dumps"
+      ],
+      "methodology": "ESPN/NBA play-by-play and box dumps; companion to nba_api and ncaahoopR (lbenz730).",
+      "unique_edge": "Bulk NBA/NCAAB PBP without living on stats.nba.com rate limits.",
+      "track_record": {
+        "summary": "Data platform, not a prediction model.",
+        "metrics": [],
+        "sample_size": null,
+        "source_url": "https://github.com/sportsdataverse/hoopR",
+        "date_seen": "2026-11-28",
+        "verification": "n/a (data/model platform)"
+      },
+      "scrapeability": "works (package); nba_api itself is often blocked from cloud IPs",
+      "already_in_our_pipeline": false,
+      "priority_tier": "A",
+      "category": "data_platform",
+      "notes": ""
+    },
+    {
+      "id": "fastrhockey",
+      "name": "fastRhockey / hockeyR",
+      "handles": [],
+      "url": "https://fastrhockey.sportsdataverse.org/",
+      "github_url": "https://github.com/sportsdataverse/fastRhockey",
+      "sports": [
+        "NHL"
+      ],
+      "market_types": [],
+      "access": "free",
+      "output_format": [
+        "R package"
+      ],
+      "methodology": "Tidy hockey PBP and box data (NHL and other leagues). Related: danmorse314/hockeyR (xG models in hockeyR-models).",
+      "unique_edge": "Open NHL event data for rolling your own xG or win models.",
+      "track_record": {
+        "summary": "Data platform. hockeyR-models implements package xG; no betting CLV published.",
+        "metrics": [],
+        "sample_size": null,
+        "source_url": "https://github.com/sportsdataverse/fastRhockey",
+        "date_seen": "2026-11-28",
+        "verification": "n/a (data/model platform)"
+      },
+      "scrapeability": "works (package)",
+      "already_in_our_pipeline": false,
+      "priority_tier": "A",
+      "category": "data_platform",
+      "notes": ""
+    },
+    {
+      "id": "fivethirtyeight-data",
+      "name": "FiveThirtyEight sports models (historical)",
+      "handles": [
+        "538"
+      ],
+      "url": "https://github.com/fivethirtyeight/data",
+      "github_url": "https://github.com/fivethirtyeight/data",
+      "sports": [
+        "NFL",
+        "NBA",
+        "NHL",
+        "CFB",
+        "CBB"
+      ],
+      "market_types": [
+        "sides",
+        "futures"
+      ],
+      "access": "free (data only; 538 site closed)",
+      "output_format": [
+        "CSV in GitHub"
+      ],
+      "methodology": "Classic Elo (NFL/NBA/soccer), RAPTOR (NBA box + on/off blend), CARMELO-style career curves. Site is defunct; data repo remains. NFL Elo and NBA RAPTOR CSVs are the usable artifacts.",
+      "unique_edge": "The reference public Elo/RAPTOR implementations. Use as a historical benchmark, not a live board.",
+      "track_record": {
+        "summary": "Original forecast track records were published on FiveThirtyEight; the live site now redirects and was not re-audited on 2026-11-28. Treat historical accuracy claims as unverified unless pulled from archived pages or the data repo readme.",
+        "metrics": [],
+        "sample_size": null,
+        "source_url": "https://github.com/fivethirtyeight/data",
+        "date_seen": "2026-11-28",
+        "verification": "unverified"
+      },
+      "scrapeability": "works (GitHub data; original article URLs often redirect)",
+      "already_in_our_pipeline": false,
+      "priority_tier": "A",
+      "category": "data_platform",
+      "notes": ""
+    },
+    {
+      "id": "nflscrapR",
+      "name": "nflscrapR (legacy)",
+      "handles": [],
+      "url": "https://github.com/maksimhorowitz/nflscrapR",
+      "github_url": "https://github.com/maksimhorowitz/nflscrapR",
+      "sports": [
+        "NFL"
+      ],
+      "market_types": [],
+      "access": "free",
+      "output_format": [
+        "R package (unmaintained)"
+      ],
+      "methodology": "Predecessor to nflfastR. EPA/WP models described in the Yurko, Ventura, Horowitz paper; code also in ryurko/nflscrapR-models and ryurko/nflWAR.",
+      "unique_edge": "The original open EPA/WP paper and WAR attempt. Superseded for data, still worth reading for model design.",
+      "track_record": {
+        "summary": "Research package, last push 2020-04-03. Not a betting product.",
+        "metrics": [],
+        "sample_size": null,
+        "source_url": "https://github.com/maksimhorowitz/nflscrapR",
+        "date_seen": "2026-11-28",
+        "verification": "n/a (data/model platform)"
+      },
+      "scrapeability": "legacy; use nflverse instead",
+      "already_in_our_pipeline": false,
+      "priority_tier": "B",
+      "category": "data_platform",
+      "notes": ""
+    },
+    {
+      "id": "nfelo",
+      "name": "nfelo",
+      "handles": [],
+      "url": "https://www.nfeloapp.com/",
+      "github_url": null,
+      "sports": [
+        "NFL"
+      ],
+      "market_types": [
+        "sides",
+        "totals"
+      ],
+      "access": "free (site; betting card may be gated)",
+      "output_format": [
+        "site table",
+        "performance dashboard"
+      ],
+      "methodology": "Elo-style team ratings with QB, market-informed preseason priors (win totals), and explicit market regression toward the close. Public performance page reports ATS vs open and vs close, units, MAE, and average CLV per play, season by season from 2009.",
+      "unique_edge": "The most complete public NFL CLV/ATS-vs-close ledger we found. Learn: preseason market anchors, regressing toward the close, and treating CLV — not short-sample ATS — as the lead diagnostic.",
+      "track_record": {
+        "summary": "Self-published performance page, copied 2026-11-28. Headline: 66.79% SU accuracy; ATS vs opening line 56.93%; ATS vs closing line 54.86%; +200.5 units since 2009 (open-bet series in the header); mean CLV 5.84% per play; MAE 10.1 (essentially tied with the close, +0.01 vs close MAE). 2026 season-to-date in the table: 66 open bets 56.9% ATS +6.2u, CLV 3.64%; 59 close bets 54.4% ATS +2.4u. 2025 close ATS 52.4% (+0.1u) on 103 bets. 2024 was a down year (close ATS 48.1%, -9.6u). Not Action Network / BetStamp / Pikkit verified.",
+        "metrics": [
+          {
+            "label": "ATS vs close (header)",
+            "value": "54.86%"
+          },
+          {
+            "label": "ATS vs open (header)",
+            "value": "56.93%"
+          },
+          {
+            "label": "Avg CLV / play (header)",
+            "value": "5.84%"
+          },
+          {
+            "label": "Units since 2009 (header)",
+            "value": "+200.5"
+          },
+          {
+            "label": "MAE",
+            "value": "10.1"
+          },
+          {
+            "label": "2026 ATS vs close",
+            "value": "54.4% (59 bets, +2.4u)"
+          },
+          {
+            "label": "2026 ATS vs open",
+            "value": "56.9% (66 bets, +6.2u, CLV 3.64%)"
+          }
+        ],
+        "sample_size": "Season table 2009-2026; 2026 close n=59 as of the 2026-11-28 page",
+        "source_url": "https://www.nfeloapp.com/games/nfl-model-performance/",
+        "date_seen": "2026-11-28",
+        "verification": "self-reported"
+      },
+      "scrapeability": "partial (HTML performance page works; weekly game board has failed our nfl-models parse before)",
+      "already_in_our_pipeline": true,
+      "priority_tier": "A",
+      "notes": "",
+      "category": "model"
+    },
+    {
+      "id": "sasser",
+      "name": "David Sasser",
+      "handles": [
+        "davidsasser"
+      ],
+      "url": "https://davidsasser.com/nfl",
+      "github_url": null,
+      "sports": [
+        "NFL",
+        "NBA",
+        "CFB"
+      ],
+      "market_types": [
+        "sides",
+        "totals",
+        "props"
+      ],
+      "access": "free",
+      "output_format": [
+        "site table"
+      ],
+      "methodology": "No public methodology page (/about and /methodology 404 as of 2026-11-22). Board shows projected scores, win probability, model spread/total, 80% prediction ranges on props, and a model-edge ATS pick. Prop history includes hit counts vs the current line.",
+      "unique_edge": "Best free prop intervals we use (80% bands produce a usable SD). Game board is easy to consensus. Learn the habit of publishing uncertainty, not just a point.",
+      "track_record": {
+        "summary": "Sasser's own site does not publish a long-run ATS/CLV ledger. Independently, CFBPicker (Andrew Percival Tableau) through 2026 Wk 1-16, 500 FBS games: David Sasser ATS 52.1%, wATS 53.1%, pATS 53.2%, GRD 53.73 (3rd on the GRD sort, 6th on the ATS sort), MAE 11.78. Third-party tracked, not a betting-tracker verification. NFL/NBA records: not public on the site.",
+        "metrics": [
+          {
+            "label": "CFB ATS 2026 Wk 1-16",
+            "value": "52.1%"
+          },
+          {
+            "label": "CFB GRD",
+            "value": "53.73"
+          },
+          {
+            "label": "CFB MAE",
+            "value": "11.78"
+          }
+        ],
+        "sample_size": "CFB 500 games, 2026 Wk 1-16",
+        "source_url": "https://public.tableau.com/app/profile/andrew.percival/viz/CFBPicker/Standings",
+        "date_seen": "2026-11-25",
+        "verification": "third-party tracked (CFB only; NFL/NBA not public)"
+      },
+      "scrapeability": "works (davidsasser.com/nfl and /nfl/props, /nba)",
+      "already_in_our_pipeline": true,
+      "priority_tier": "A",
+      "notes": "",
+      "category": "model"
+    },
+    {
+      "id": "closingline",
+      "name": "ClosingLine",
+      "handles": [
+        "closinglineus"
+      ],
+      "url": "https://closingline.us/",
+      "github_url": null,
+      "sports": [
+        "NFL",
+        "NBA"
+      ],
+      "market_types": [
+        "sides",
+        "totals",
+        "props"
+      ],
+      "access": "free",
+      "output_format": [
+        "site table",
+        "player page"
+      ],
+      "methodology": "Each game simulated 10,000 times from current player ratings x projected minutes with the injury report removed. Early season leans on last year. Data: ESPN via sportsdataverse; lines: DraftKings via ESPN. Player page publishes means, p50s, and TD expectations. (A separately named NHL app at closingline.app is not the same board.)",
+      "unique_edge": "Honest pre-tip replay: on 2025-26 NBA they reported the market's probabilities were sharper than the sims. Learn player-minutes simulation and the discipline of scoring only with information known before tip. For NFL props, use published means (QB rush p50s can be unusable).",
+      "track_record": {
+        "summary": "On the NBA site, copied in our 2026-11-22 public-model audit: 'On every game of 2025-26, replayed with only what was known before tip-off, the sims picked the winner 70% of the time; the betting favorite, 69%. The market's percentages were sharper.' Self-reported. No multi-year ATS-vs-close ledger found. NFL record not separately published.",
+        "metrics": [
+          {
+            "label": "2025-26 NBA SU (pre-tip replay)",
+            "value": "70% vs market favorite 69%"
+          },
+          {
+            "label": "Calibration note",
+            "value": "market percentages sharper"
+          }
+        ],
+        "sample_size": "Every 2025-26 NBA game (site claim)",
+        "source_url": "https://closingline.us/nba",
+        "date_seen": "2026-11-22",
+        "verification": "self-reported"
+      },
+      "scrapeability": "works (closingline.us/nfl, /nba, /players)",
+      "already_in_our_pipeline": true,
+      "priority_tier": "A",
+      "notes": "",
+      "category": "model"
+    },
+    {
+      "id": "armchair-logan",
+      "name": "Armchair Logan",
+      "handles": [
+        "ArmChairLogan"
+      ],
+      "url": "https://football.armchairlogan.workers.dev/",
+      "github_url": null,
+      "sports": [
+        "NFL"
+      ],
+      "market_types": [
+        "sides",
+        "totals"
+      ],
+      "access": "free",
+      "output_format": [
+        "API",
+        "site board"
+      ],
+      "methodology": "GET /api/state returns games[].consensus (away/home score, margin, total, winner, pick vs provisional). Operator describes +/-0.1 score offsets as cosmetic. No player-level props in the state payload (confirmed 2026-11-26).",
+      "unique_edge": "Clean JSON consensus board. Learn a simple published-state API pattern. Public record starts Week 8 per the operator; figures were not recaptured on 2026-11-28.",
+      "track_record": {
+        "summary": "Site/API notes a public record starting Week 8 2026. Exact ATS/CLV numbers were not recaptured on 2026-11-28 — treat as not public in this catalog until re-copied from the board.",
+        "metrics": [],
+        "sample_size": null,
+        "source_url": "https://football.armchairlogan.workers.dev/",
+        "date_seen": "2026-11-28",
+        "verification": "not public"
+      },
+      "scrapeability": "works (API /api/state?check=<epoch-ms>)",
+      "already_in_our_pipeline": true,
+      "priority_tier": "B",
+      "notes": "",
+      "category": "model"
+    },
+    {
+      "id": "dratings",
+      "name": "DRatings (Jeff Donchess)",
+      "handles": [
+        "DRatings"
+      ],
+      "url": "https://www.dratings.com/predictor/nfl-football-predictions/",
+      "github_url": null,
+      "sports": [
+        "NFL",
+        "NBA",
+        "NHL",
+        "CFB",
+        "CBB"
+      ],
+      "market_types": [
+        "sides",
+        "totals"
+      ],
+      "access": "free",
+      "output_format": [
+        "site table"
+      ],
+      "methodology": "Documented as logistic / Bradley-Terry, games weighted, with sport-specific injury adjustments (methodology page).",
+      "unique_edge": "Simple, stable, multi-sport team-strength prior. In our NFL workflow it often inflates favorites — down-weight when stale at QB. Not a player-prop model.",
+      "track_record": {
+        "summary": "No long-run CLV ledger found on the methodology page (2026-11-22). CFBPicker 2026 Wk 1-16, 500 games: DRatings ATS 49.8%, wATS 48.5%, pATS 47.3%, GRD 52.08, MAE 12.05 — below the -110 break-even and below Line:MCS on that board.",
+        "metrics": [
+          {
+            "label": "CFB ATS 2026 Wk 1-16",
+            "value": "49.8%"
+          }
+        ],
+        "sample_size": "CFB 500 games, 2026 Wk 1-16",
+        "source_url": "https://public.tableau.com/app/profile/andrew.percival/viz/CFBPicker/Standings",
+        "date_seen": "2026-11-25",
+        "verification": "third-party tracked (CFB only)"
+      },
+      "scrapeability": "works (predictor pages)",
+      "already_in_our_pipeline": true,
+      "priority_tier": "B",
+      "notes": "",
+      "category": "model"
+    },
+    {
+      "id": "espn-fpi-bpi",
+      "name": "ESPN FPI / BPI / football and basketball projections",
+      "handles": [
+        "espn"
+      ],
+      "url": "https://www.espn.com/nfl/fpi",
+      "github_url": null,
+      "sports": [
+        "NFL",
+        "NBA",
+        "CFB",
+        "CBB"
+      ],
+      "market_types": [
+        "sides",
+        "totals",
+        "futures"
+      ],
+      "access": "free",
+      "output_format": [
+        "site",
+        "API (scoreboard/summary, fantasy projections)"
+      ],
+      "methodology": "Football Power Index / Basketball Power Index: expected margin vs an average opponent, opponent/pace/home/travel/rest, preseason expectations, player-based availability, season sims. NFL weekly player projections (Mike Clay shop / FFL API) are a separate product we already ingest.",
+      "unique_edge": "The default market-quality public power rating. FPI is often close to the close — useful as a prior, easy to overfit if you treat it as an edge. CFBPicker 2026: ESPN FPI ATS 49.3% (29th of 29 on the ATS screenshot).",
+      "track_record": {
+        "summary": "ESPN does not publish a betting ATS/CLV ledger. CFBPicker 2026 Wk 1-16, 500 games: ESPN FPI ATS 49.3%, wATS 45.4%, pATS 47.3%, GRD 51.12, MAE 11.94.",
+        "metrics": [
+          {
+            "label": "CFB ATS 2026 Wk 1-16",
+            "value": "49.3%"
+          }
+        ],
+        "sample_size": "CFB 500 games, 2026 Wk 1-16",
+        "source_url": "https://public.tableau.com/app/profile/andrew.percival/viz/CFBPicker/Standings",
+        "date_seen": "2026-11-25",
+        "verification": "third-party tracked (CFB only)"
+      },
+      "scrapeability": "works (site API + fantasy projection API with X-Fantasy-Filter)",
+      "already_in_our_pipeline": true,
+      "priority_tier": "B",
+      "notes": "",
+      "category": "model"
+    },
+    {
+      "id": "dimers",
+      "name": "Dimers",
+      "handles": [],
+      "url": "https://www.dimers.com/bet-hub/nfl/schedule",
+      "github_url": null,
+      "sports": [
+        "NFL",
+        "NBA",
+        "NHL",
+        "CFB",
+        "CBB"
+      ],
+      "market_types": [
+        "sides",
+        "totals",
+        "props"
+      ],
+      "access": "freemium",
+      "output_format": [
+        "site table"
+      ],
+      "methodology": "Widely described as large Monte Carlo sim boards (commonly 10,000 sims). No methodology page was verified (404 as of 2026-11-22).",
+      "unique_edge": "Convenient fair-line board. In our NFL workflow late numbers sometimes just track the market — say so when they do.",
+      "track_record": {
+        "summary": "No ATS/CLV ledger verified on a Dimers page in this pass or the 2026-11-22 audit.",
+        "metrics": [],
+        "sample_size": null,
+        "source_url": "https://www.dimers.com/nba/predictions",
+        "date_seen": "2026-11-28",
+        "verification": "not public"
+      },
+      "scrapeability": "works (schedule HTML; can be brittle)",
+      "already_in_our_pipeline": true,
+      "priority_tier": "B",
+      "notes": "",
+      "category": "model"
+    },
+    {
+      "id": "oddsshark-covers",
+      "name": "OddsShark / Covers computer picks",
+      "handles": [],
+      "url": "https://www.oddsshark.com/nfl/computer-picks",
+      "github_url": null,
+      "sports": [
+        "NFL",
+        "NBA",
+        "NHL",
+        "CFB",
+        "CBB"
+      ],
+      "market_types": [
+        "sides",
+        "totals"
+      ],
+      "access": "free",
+      "output_format": [
+        "site table"
+      ],
+      "methodology": "Computer predicted scores. OddsShark NFL/NBA computer pages now redirect to Covers. No methodology reviewed.",
+      "unique_edge": "Long-running predicted-score table. Treat as a weak additional vote, not a research model.",
+      "track_record": {
+        "summary": "No model methodology or CLV ledger reviewed. Covers also hosts tout/expert content — keep the computer table separate from expert picks.",
+        "metrics": [],
+        "sample_size": null,
+        "source_url": "https://www.covers.com/picks/nba",
+        "date_seen": "2026-11-28",
+        "verification": "unverified"
+      },
+      "scrapeability": "works (with redirects to Covers)",
+      "already_in_our_pipeline": true,
+      "priority_tier": "C",
+      "notes": "",
+      "category": "model"
+    },
+    {
+      "id": "massey",
+      "name": "Massey Ratings (Ken Massey)",
+      "handles": [
+        "masseyratings"
+      ],
+      "url": "https://masseyratings.com/",
+      "github_url": null,
+      "sports": [
+        "NFL",
+        "NBA",
+        "NHL",
+        "CFB",
+        "CBB"
+      ],
+      "market_types": [
+        "sides",
+        "totals"
+      ],
+      "access": "free",
+      "output_format": [
+        "site tables"
+      ],
+      "methodology": "Least-squares rating theory (documented on the theory page): solve a system so rating differences explain score margins, with home and opponent adjustments.",
+      "unique_edge": "The textbook linear-algebra rating. Learn how a global least-squares system differs from Elo (iterative, game-by-game).",
+      "track_record": {
+        "summary": "CFBPicker 2026 Wk 1-16, 500 games (GRD-sort screenshot): Massey ATS 48.9%, wATS 49.7%, pATS 45.9%, GRD 51.16, MAE 12.04. No CLV ledger found on masseyratings.com in this pass.",
+        "metrics": [
+          {
+            "label": "CFB ATS 2026 Wk 1-16",
+            "value": "48.9%"
+          }
+        ],
+        "sample_size": "CFB 500 games, 2026 Wk 1-16",
+        "source_url": "https://public.tableau.com/app/profile/andrew.percival/viz/CFBPicker/Standings",
+        "date_seen": "2026-11-25",
+        "verification": "third-party tracked (CFB only)"
+      },
+      "scrapeability": "works (HTML grids; nfl-nov19 had a parse)",
+      "already_in_our_pipeline": false,
+      "priority_tier": "B",
+      "notes": "",
+      "category": "model"
+    },
+    {
+      "id": "sam-the-model-man",
+      "name": "Sam the Model Man (Sam's Models)",
+      "handles": [
+        "TheModelManSam",
+        "sammodelmanhoop"
+      ],
+      "url": "https://samthemodelman.smmodel.workers.dev/index.html",
+      "github_url": null,
+      "sports": [
+        "NFL",
+        "NBA"
+      ],
+      "market_types": [
+        "sides",
+        "totals"
+      ],
+      "access": "free",
+      "output_format": [
+        "site table",
+        "public record pages"
+      ],
+      "methodology": "EPA-style play-by-play team ratings, opponent-adjusted, projected scores locked against the first line the model saw (never re-priced). Graded in public after the game. Site states every number is model output, not hand-entered.",
+      "unique_edge": "Best-in-class lock-then-grade hygiene among free sites. The NBA record is honestly below break-even; the NFL record is modestly above on a still-small sample. Learn the process even when the record is noise.",
+      "track_record": {
+        "summary": "Copied from the public record pages on 2026-11-28. NFL: 73-58-5 (55.7%), 22-16 (57.9%) on 3+ edges, 3-2 on 6+ edges, graded vs first-seen line; page itself says break-even at -110 is 52.4% and 'every line here is still noise.' NBA: 140-139-2 (50.2%), 45-53 (45.9%) on 3+ edges, 10-12 on 6+ — below break-even. Self-reported, locked, not third-party verified.",
+        "metrics": [
+          {
+            "label": "NFL ATS (first line seen)",
+            "value": "73-58-5 (55.7%)"
+          },
+          {
+            "label": "NFL 3+ edge",
+            "value": "22-16 (57.9%)"
+          },
+          {
+            "label": "NBA ATS (first line seen)",
+            "value": "140-139-2 (50.2%)"
+          },
+          {
+            "label": "NBA 3+ edge",
+            "value": "45-53 (45.9%)"
+          }
+        ],
+        "sample_size": "NFL 73-58-5 through 2026-11-27 slates; NBA 140-139-2 through 2026-11-27",
+        "source_url": "https://samthemodelman.smmodel.workers.dev/nfl/record.html",
+        "date_seen": "2026-11-28",
+        "verification": "self-reported"
+      },
+      "scrapeability": "works (workers.dev boards + /nfl/record.html + /nba/record.html)",
+      "already_in_our_pipeline": true,
+      "priority_tier": "A",
+      "notes": "On the trusted X list. Also listed on BetBoltWatch. NBA hoop account: @sammodelmanhoop.",
+      "category": "model"
+    },
+    {
+      "id": "prediction-engine",
+      "name": "Prediction Engine",
+      "handles": [
+        "Prediction_Eng"
+      ],
+      "url": "https://predictionengine.app/",
+      "github_url": null,
+      "sports": [
+        "NFL",
+        "NBA",
+        "NHL",
+        "CBB"
+      ],
+      "market_types": [
+        "sides",
+        "totals",
+        "props"
+      ],
+      "access": "freemium",
+      "output_format": [
+        "site tables",
+        "performance pages",
+        "app"
+      ],
+      "methodology": "Moneyline from Elo (results + preseason roster adjustment, no betting lines). Walk-forward XGBoost for other markets, retrained monthly, run 3x daily. Props: XGBoost mean + normal CDF. Live quarter-checkpoint regressors. Rebounds on NBA are graded vs a model-set line, not a book.",
+      "unique_edge": "Rare public prop hit-rate dashboard plus live in-game models. Hit rate is not EV or CLV — the page itself flags markets that do not clear -110 and warns that rebounds are not a market price.",
+      "track_record": {
+        "summary": "NBA 2026-27 performance page, copied 2026-11-28, 37 graded days (Oct 20-Nov 27, 2026): Moneyline Elo side >=70% 76-19 (80.0%); win @ projected margin >=5 108-35 (75.5%); Points model >=65% 413-366 (53.0%); Assists >=65% 540-364 (59.7%); Rebounds >=65% vs own line 166-61 (73.1%, not a market price); DD >=60% 78-32 (70.9%); TD >=30% 4-7 small sample. Self-reported hit rates, not CLV/ROI vs the close. NFL performance URL 404 on 2026-11-28.",
+        "metrics": [
+          {
+            "label": "NBA ML Elo >=70%",
+            "value": "76-19 (80.0%)"
+          },
+          {
+            "label": "NBA Points >=65%",
+            "value": "413-366 (53.0%)"
+          },
+          {
+            "label": "NBA Assists >=65%",
+            "value": "540-364 (59.7%)"
+          }
+        ],
+        "sample_size": "NBA 2026-27, 37 graded days ending 2026-11-27",
+        "source_url": "https://predictionengine.app/nba-performance",
+        "date_seen": "2026-11-28",
+        "verification": "self-reported"
+      },
+      "scrapeability": "partial (public pages exist; predictionengine.io was a 114-byte placeholder in our Nov 26 probe)",
+      "already_in_our_pipeline": true,
+      "priority_tier": "B",
+      "notes": "",
+      "category": "model"
+    },
+    {
+      "id": "the-power-rank",
+      "name": "The Power Rank (Ed Feng)",
+      "handles": [
+        "thepowerrank"
+      ],
+      "url": "https://thepowerrank.com/",
+      "github_url": null,
+      "sports": [
+        "NFL",
+        "CFB"
+      ],
+      "market_types": [
+        "sides",
+        "totals"
+      ],
+      "access": "freemium / paid newsletters",
+      "output_format": [
+        "site",
+        "daily videos",
+        "newsletter"
+      ],
+      "methodology": "Predictive analytics / power ratings (Stanford PhD founder). Public CFB projections are tracked on CFBPicker.",
+      "unique_edge": "On the 2026 CFBPicker board (500 games, Wk 1-16) Power Rank ranked 1st on GRD (54.45) and 4th on ATS (52.5%, wATS 54.5%). Strong candidate to study for CFB rating design — full methodology is not fully public.",
+      "track_record": {
+        "summary": "CFBPicker 2026 Wk 1-16, 500 games: ATS 52.5%, wATS 54.5%, pATS 51.9%, GRD 54.45 (best on the GRD screenshot), MAE 11.52 (best or near-best). Third-party tracked. NFL ATS/CLV not copied from thepowerrank.com in this pass (unverified).",
+        "metrics": [
+          {
+            "label": "CFB ATS",
+            "value": "52.5%"
+          },
+          {
+            "label": "CFB GRD",
+            "value": "54.45"
+          },
+          {
+            "label": "CFB MAE",
+            "value": "11.52"
+          }
+        ],
+        "sample_size": "CFB 500 games, 2026 Wk 1-16",
+        "source_url": "https://public.tableau.com/app/profile/andrew.percival/viz/CFBPicker/Standings",
+        "date_seen": "2026-11-25",
+        "verification": "third-party tracked (CFB only; NFL unverified)"
+      },
+      "scrapeability": "unknown (not in our NFL pipeline)",
+      "already_in_our_pipeline": false,
+      "priority_tier": "A",
+      "notes": "",
+      "category": "model"
+    },
+    {
+      "id": "teamrankings",
+      "name": "TeamRankings",
+      "handles": [
+        "TeamRankings"
+      ],
+      "url": "https://www.teamrankings.com/",
+      "github_url": null,
+      "sports": [
+        "NFL",
+        "NBA",
+        "CFB",
+        "CBB"
+      ],
+      "market_types": [
+        "sides",
+        "totals"
+      ],
+      "access": "freemium",
+      "output_format": [
+        "site tables",
+        "predictive ratings"
+      ],
+      "methodology": "Predictive ratings and extensive split/ATS databases. Line-movement ATS tables are market studies, not a single model claim.",
+      "unique_edge": "Excellent historical split library for research (ATS by rest, spread, movement). The computer ratings themselves were not methodology-reviewed in this pass.",
+      "track_record": {
+        "summary": "No single TeamRankings model ATS/CLV was copied from a results page on 2026-11-28. Do not treat site marketing as a record. CFBPicker did not list a TeamRankings row on the screenshots we have.",
+        "metrics": [],
+        "sample_size": null,
+        "source_url": "https://www.teamrankings.com/",
+        "date_seen": "2026-11-28",
+        "verification": "not public"
+      },
+      "scrapeability": "partial (HTML; used in older bets-nov8 pulls)",
+      "already_in_our_pipeline": false,
+      "priority_tier": "B",
+      "notes": "",
+      "category": "model"
+    },
+    {
+      "id": "inpredictable",
+      "name": "inpredictable",
+      "handles": [],
+      "url": "https://www.inpredictable.com/",
+      "github_url": null,
+      "sports": [
+        "NFL",
+        "NBA"
+      ],
+      "market_types": [
+        "sides",
+        "totals"
+      ],
+      "access": "free",
+      "output_format": [
+        "site tables",
+        "WP charts"
+      ],
+      "methodology": "In-game win probability and market-implied team ratings (stats.inpredictable.com). Often used as a market-derived prior rather than a pure fundamentals model.",
+      "unique_edge": "Learn how to back out team strength from the market and how live WP is calibrated.",
+      "track_record": {
+        "summary": "No ATS/CLV ledger copied in this pass. Unverified.",
+        "metrics": [],
+        "sample_size": null,
+        "source_url": "https://www.inpredictable.com/",
+        "date_seen": "2026-11-28",
+        "verification": "unverified"
+      },
+      "scrapeability": "unknown",
+      "already_in_our_pipeline": false,
+      "priority_tier": "B",
+      "notes": "",
+      "category": "model"
+    },
+    {
+      "id": "warren-sharp",
+      "name": "Warren Sharp / Sharp Football Analysis",
+      "handles": [
+        "SharpFootball"
+      ],
+      "url": "https://www.sharpfootballanalysis.com/",
+      "github_url": null,
+      "sports": [
+        "NFL"
+      ],
+      "market_types": [
+        "sides",
+        "totals",
+        "props"
+      ],
+      "access": "paid (analysis); some free charts",
+      "output_format": [
+        "site",
+        "newsletter",
+        "tweet"
+      ],
+      "methodology": "Situational NFL analysis, personnel/scheme splits, charting-driven. Not a single published probability model in the Sasser/nfelo sense.",
+      "unique_edge": "Scheme and situation context that a raw EPA average will miss.",
+      "track_record": {
+        "summary": "No public model ATS/CLV ledger copied in this pass. Paid product; treat claimed records as unverified unless locked on a third-party tracker.",
+        "metrics": [],
+        "sample_size": null,
+        "source_url": "https://www.sharpfootballanalysis.com/",
+        "date_seen": "2026-11-28",
+        "verification": "not public"
+      },
+      "scrapeability": "paywall",
+      "already_in_our_pipeline": true,
+      "priority_tier": "C",
+      "notes": "On the X watch list; numbers only when a public chart posts a projection.",
+      "category": "model"
+    },
+    {
+      "id": "waldman",
+      "name": "Matt Waldman / Footballguys (and Waldman sims)",
+      "handles": [
+        "MattWaldman"
+      ],
+      "url": "https://footballguys.com/",
+      "github_url": null,
+      "sports": [
+        "NFL"
+      ],
+      "market_types": [
+        "props",
+        "futures"
+      ],
+      "access": "paid / X posts",
+      "output_format": [
+        "tweet",
+        "site (Footballguys)"
+      ],
+      "methodology": "Occasional NFL sim or film/scouting-driven projections posted on X. No standalone public model site found in the 2026-11-22 audit. waldmanpublishing.com SSL-failed in our Nov 26 probe.",
+      "unique_edge": "Scouting voice, not a reproducible model. Only ingest when a numeric projection is posted.",
+      "track_record": {
+        "summary": "No public ATS/CLV ledger. Unverified.",
+        "metrics": [],
+        "sample_size": null,
+        "source_url": "https://footballguys.com/",
+        "date_seen": "2026-11-28",
+        "verification": "not public"
+      },
+      "scrapeability": "403/SSL/X-only",
+      "already_in_our_pipeline": true,
+      "priority_tier": "C",
+      "notes": "",
+      "category": "model"
+    },
+    {
+      "id": "football-gold",
+      "name": "Football Gold",
+      "handles": [],
+      "url": "https://www.footballgold.com/",
+      "github_url": null,
+      "sports": [
+        "NFL"
+      ],
+      "market_types": [
+        "sides",
+        "totals",
+        "props"
+      ],
+      "access": "unknown (403)",
+      "output_format": [
+        "site"
+      ],
+      "methodology": "Not reviewed — site returned 403 in the 2026-11-26 props catalog probe.",
+      "unique_edge": "On the historical X watch list only.",
+      "track_record": {
+        "summary": "No record copied; site blocked.",
+        "metrics": [],
+        "sample_size": null,
+        "source_url": "https://www.footballgold.com/",
+        "date_seen": "2026-11-28",
+        "verification": "not public"
+      },
+      "scrapeability": "403",
+      "already_in_our_pipeline": true,
+      "priority_tier": "C",
+      "notes": "",
+      "category": "model"
+    },
+    {
+      "id": "hedging-henry",
+      "name": "hedging_henry",
+      "handles": [
+        "hedging_henry"
+      ],
+      "url": "https://x.com/hedging_henry",
+      "github_url": null,
+      "sports": [
+        "NFL"
+      ],
+      "market_types": [
+        "sides",
+        "totals"
+      ],
+      "access": "free (X)",
+      "output_format": [
+        "tweet"
+      ],
+      "methodology": "X-only; ingest only when a number is posted.",
+      "unique_edge": "Watch-list handle. Not a documented model.",
+      "track_record": {
+        "summary": "No public ledger copied in this pass.",
+        "metrics": [],
+        "sample_size": null,
+        "source_url": "https://x.com/hedging_henry",
+        "date_seen": "2026-11-28",
+        "verification": "not public"
+      },
+      "scrapeability": "X only",
+      "already_in_our_pipeline": true,
+      "priority_tier": "C",
+      "notes": "",
+      "category": "model"
+    },
+    {
+      "id": "handle-report",
+      "name": "The Handle Report",
+      "handles": [
+        "TheHandleReport"
+      ],
+      "url": "https://x.com/TheHandleReport",
+      "github_url": null,
+      "sports": [
+        "NFL"
+      ],
+      "market_types": [
+        "sides",
+        "totals"
+      ],
+      "access": "free (X)",
+      "output_format": [
+        "tweet"
+      ],
+      "methodology": "Handle/ticket and line-move color. Market tape, not a fundamentals model.",
+      "unique_edge": "Use as a sharp-action flag, not as a projection.",
+      "track_record": {
+        "summary": "Not a model record.",
+        "metrics": [],
+        "sample_size": null,
+        "source_url": "https://x.com/TheHandleReport",
+        "date_seen": "2026-11-28",
+        "verification": "n/a (data/model platform)"
+      },
+      "scrapeability": "X only",
+      "already_in_our_pipeline": true,
+      "priority_tier": "C",
+      "category": "market_data",
+      "notes": ""
+    },
+    {
+      "id": "josh-silverman-nfl",
+      "name": "josh-silverman NFL win-probability model",
+      "handles": [],
+      "url": "https://josh-silverman.github.io/nfl-ats-predictor/",
+      "github_url": "https://github.com/josh-silverman/nfl-ats-predictor",
+      "sports": [
+        "NFL"
+      ],
+      "market_types": [
+        "sides"
+      ],
+      "access": "free",
+      "output_format": [
+        "GitHub",
+        "GitHub Pages ledger"
+      ],
+      "methodology": "Leakage-safe Elo + starting-QB adjustment, walk-forward 2019-2025, pre-registered criteria, live 2026 ledger locked before kickoff. pandas/scikit-learn. Explicitly reports trailing the betting market.",
+      "unique_edge": "A rare open repo that pre-registers success, locks a live ledger, and publishes the result that public team stats did not beat the spread. Learn how to be honest about the market gap (log loss, calibration).",
+      "track_record": {
+        "summary": "Copied from the repo README (live ledger auto-updated Nov 24, 2026): walk-forward 2019-2025, 1,865 games, Elo+QB 64.3% SU [62.1, 66.4], log loss 0.635 vs market 66.5% SU / 0.608 log loss. Live 2026 (84 decided games, Weeks 6-11): headline pick 66.7% winners vs market 71.4% at lock; log loss vs market +0.0191 (positive = market better). Self-reported in-repo, walk-forward, not a betting-service claim.",
+        "metrics": [
+          {
+            "label": "2019-2025 Elo+QB SU",
+            "value": "64.3%"
+          },
+          {
+            "label": "2019-2025 market SU",
+            "value": "66.5%"
+          },
+          {
+            "label": "2026 live SU vs market",
+            "value": "66.7% vs 71.4%"
+          }
+        ],
+        "sample_size": "1,865 games 2019-2025; 84 live 2026 games through Week 11",
+        "source_url": "https://github.com/josh-silverman/nfl-ats-predictor",
+        "date_seen": "2026-11-28",
+        "verification": "self-reported"
+      },
+      "scrapeability": "works (GitHub + Pages)",
+      "already_in_our_pipeline": false,
+      "priority_tier": "A",
+      "notes": "",
+      "category": "model"
+    },
+    {
+      "id": "cfbpicker",
+      "name": "CFBPicker (Andrew Percival)",
+      "handles": [
+        "PDawg206"
+      ],
+      "url": "https://public.tableau.com/app/profile/andrew.percival/viz/CFBPicker/Standings",
+      "github_url": null,
+      "sports": [
+        "CFB"
+      ],
+      "market_types": [
+        "sides"
+      ],
+      "access": "free",
+      "output_format": [
+        "Tableau dashboard"
+      ],
+      "methodology": "Third-party tracker of ~60 public CFB prediction models, not itself a projection model. Metrics: GRD (grading), SUP/wSUP/pSUP, ATS/wATS/pATS, MAE, RSE, DAE. Lines from consensus (Line:MCS is the market baseline). Last published Nov 19, 2026. Dashboard copied as screenshots 2026-11-25 covering 2026 Wk 1-16, 500 games.",
+      "unique_edge": "The only public, uniform, multi-model CFB report card we have. Use it to rank which CFB models deserve study; it is not a pick source. No CLV column.",
+      "track_record": {
+        "summary": "Tracker, not a model. Line:MCS (market) ATS 49.2% on 500 games. ATS-sort leaders (copied 2026-11-25): JP+ 53.1%, SP+ 52.8%, University Foot-Ball 52.5%, Power Rank 52.5%, SportsLine 52.2%, David Sasser 52.1%. GRD-sort leaders: Power Rank 54.45, Action Network 54.00, Sasser 53.73, JP+ 53.53. Not a betting-CLV ledger.",
+        "metrics": [
+          {
+            "label": "Line:MCS ATS (market)",
+            "value": "49.2%"
+          },
+          {
+            "label": "Top ATS (JP+)",
+            "value": "53.1%"
+          }
+        ],
+        "sample_size": "500 FBS games, 2026 Wk 1-16",
+        "source_url": "https://public.tableau.com/app/profile/andrew.percival/viz/CFBPicker/Standings",
+        "date_seen": "2026-11-25",
+        "verification": "third-party tracked (tracker itself)"
+      },
+      "scrapeability": "works (Tableau public; we have screenshots, no automated fetcher)",
+      "already_in_our_pipeline": false,
+      "priority_tier": "A",
+      "category": "tracker",
+      "notes": ""
+    },
+    {
+      "id": "sp-plus",
+      "name": "SP+ (Bill Connelly)",
+      "handles": [
+        "ESPN_BillC",
+        "bcfremeau"
+      ],
+      "url": "https://collegefootballdata.com/",
+      "github_url": null,
+      "sports": [
+        "CFB"
+      ],
+      "market_types": [
+        "sides",
+        "totals"
+      ],
+      "access": "free (ratings via CFBD / ESPN; commentary often paid)",
+      "output_format": [
+        "site tables",
+        "API"
+      ],
+      "methodology": "Tempo-free, opponent-adjusted offensive/defensive/special-teams efficiency plus garbage-time down-weighting. Successor to S&P+ / FEI-adjacent tradition. Ratings republished on CFBD.",
+      "unique_edge": "The best-known public CFB efficiency rating. CFBPicker 2026: 2nd in ATS (52.8%). Learn possession-level opponent adjustment rather than raw yards.",
+      "track_record": {
+        "summary": "CFBPicker 2026 Wk 1-16, 500 games: SP+ ATS 52.8%, wATS 53.1%, pATS 52.2%, GRD 53.26, MAE 11.63. Third-party tracked. No author-published CLV ledger found.",
+        "metrics": [
+          {
+            "label": "CFB ATS",
+            "value": "52.8%"
+          },
+          {
+            "label": "CFB GRD",
+            "value": "53.26"
+          },
+          {
+            "label": "CFB MAE",
+            "value": "11.63"
+          }
+        ],
+        "sample_size": "500 FBS games, 2026 Wk 1-16",
+        "source_url": "https://public.tableau.com/app/profile/andrew.percival/viz/CFBPicker/Standings",
+        "date_seen": "2026-11-25",
+        "verification": "third-party tracked"
+      },
+      "scrapeability": "works (CFBD API; also ESPN writeups)",
+      "already_in_our_pipeline": false,
+      "priority_tier": "A",
+      "notes": "",
+      "category": "model"
+    },
+    {
+      "id": "jp-plus",
+      "name": "JP+",
+      "handles": [
+        "JPPlusCFB"
+      ],
+      "url": "https://x.com/JPPlusCFB",
+      "github_url": null,
+      "sports": [
+        "CFB"
+      ],
+      "market_types": [
+        "sides",
+        "totals"
+      ],
+      "access": "free (X / public ratings; also on CFBPicker)",
+      "output_format": [
+        "tweet",
+        "tracker"
+      ],
+      "methodology": "Public CFB predictive rating tracked on CFBPicker. Full methodology not independently documented in this pass.",
+      "unique_edge": "Led the 2026 CFBPicker ATS sort (53.1%) on 500 games. Highest priority CFB model to study if a methods writeup can be found.",
+      "track_record": {
+        "summary": "CFBPicker 2026 Wk 1-16, 500 games: JP+ ATS 53.1% (1st on ATS sort), wATS 53.7%, pATS 52.2%, GRD 53.53 (4th on GRD sort), MAE 11.61. Third-party tracked. No CLV.",
+        "metrics": [
+          {
+            "label": "CFB ATS",
+            "value": "53.1%"
+          },
+          {
+            "label": "CFB GRD",
+            "value": "53.53"
+          }
+        ],
+        "sample_size": "500 FBS games, 2026 Wk 1-16",
+        "source_url": "https://public.tableau.com/app/profile/andrew.percival/viz/CFBPicker/Standings",
+        "date_seen": "2026-11-25",
+        "verification": "third-party tracked"
+      },
+      "scrapeability": "X / Tableau only (no dedicated site confirmed)",
+      "already_in_our_pipeline": false,
+      "priority_tier": "A",
+      "notes": "",
+      "category": "model"
+    },
+    {
+      "id": "university-football",
+      "name": "University Foot-Ball",
+      "handles": [
+        "Unive_FootBall"
+      ],
+      "url": "https://x.com/Unive_FootBall",
+      "github_url": null,
+      "sports": [
+        "CFB"
+      ],
+      "market_types": [
+        "sides"
+      ],
+      "access": "free (X)",
+      "output_format": [
+        "tweet"
+      ],
+      "methodology": "Public CFB model on BetBoltWatch / CFBPicker. Methods not independently documented in this pass.",
+      "unique_edge": "Tied for 3rd on the 2026 CFBPicker ATS sort (52.5%).",
+      "track_record": {
+        "summary": "CFBPicker 2026 Wk 1-16, 500 games: University Foot-Ball ATS 52.5%. Third-party tracked.",
+        "metrics": [
+          {
+            "label": "CFB ATS",
+            "value": "52.5%"
+          }
+        ],
+        "sample_size": "500 FBS games, 2026 Wk 1-16",
+        "source_url": "https://public.tableau.com/app/profile/andrew.percival/viz/CFBPicker/Standings",
+        "date_seen": "2026-11-25",
+        "verification": "third-party tracked"
+      },
+      "scrapeability": "X only",
+      "already_in_our_pipeline": false,
+      "priority_tier": "B",
+      "notes": "",
+      "category": "model"
+    },
+    {
+      "id": "sportsline",
+      "name": "SportsLine",
+      "handles": [
+        "SportsLine"
+      ],
+      "url": "https://www.sportsline.com/",
+      "github_url": null,
+      "sports": [
+        "NFL",
+        "NBA",
+        "NHL",
+        "CFB",
+        "CBB"
+      ],
+      "market_types": [
+        "sides",
+        "totals",
+        "props"
+      ],
+      "access": "paid (some free teases)",
+      "output_format": [
+        "site",
+        "video"
+      ],
+      "methodology": "CBS SportsLine simulation / computer projections (methods not independently audited here).",
+      "unique_edge": "CFBPicker 2026: ATS 52.2% — mid-pack among the leaders, behind JP+/SP+/Power Rank/University Foot-Ball.",
+      "track_record": {
+        "summary": "CFBPicker 2026 Wk 1-16, 500 games: SportsLine ATS 52.2%. NFL/NBA/NHL/CBB records not copied from sportsline.com (paywall). Third-party CFB only.",
+        "metrics": [
+          {
+            "label": "CFB ATS",
+            "value": "52.2%"
+          }
+        ],
+        "sample_size": "500 FBS games, 2026 Wk 1-16",
+        "source_url": "https://public.tableau.com/app/profile/andrew.percival/viz/CFBPicker/Standings",
+        "date_seen": "2026-11-25",
+        "verification": "third-party tracked (CFB only)"
+      },
+      "scrapeability": "paywall",
+      "already_in_our_pipeline": false,
+      "priority_tier": "B",
+      "notes": "",
+      "category": "model"
+    },
+    {
+      "id": "action-network-models",
+      "name": "Action Network (model / power ratings)",
+      "handles": [
+        "ActionNetworkHQ"
+      ],
+      "url": "https://www.actionnetwork.com/",
+      "github_url": null,
+      "sports": [
+        "NFL",
+        "NBA",
+        "NHL",
+        "CFB",
+        "CBB"
+      ],
+      "market_types": [
+        "sides",
+        "totals"
+      ],
+      "access": "freemium",
+      "output_format": [
+        "site",
+        "app"
+      ],
+      "methodology": "Action publishes power ratings and expert/computer content, plus a third-party pick-tracking product. The CFBPicker 'Action Network' row is a projection model tracked by Percival, distinct from Action's tout-tracking product.",
+      "unique_edge": "CFBPicker 2026 GRD 54.00 (2nd). Also the best-known third-party pick verifier (use it to verify others; do not confuse the two).",
+      "track_record": {
+        "summary": "CFBPicker 2026 Wk 1-16, 500 games: Action Network GRD 54.00 (2nd on GRD sort). Exact ATS % was not on the ATS-sort crop we have; do not invent it. No CLV copied from Action itself.",
+        "metrics": [
+          {
+            "label": "CFB GRD",
+            "value": "54.00"
+          }
+        ],
+        "sample_size": "500 FBS games, 2026 Wk 1-16",
+        "source_url": "https://public.tableau.com/app/profile/andrew.percival/viz/CFBPicker/Standings",
+        "date_seen": "2026-11-25",
+        "verification": "third-party tracked (CFB model row)"
+      },
+      "scrapeability": "partial / paywall",
+      "already_in_our_pipeline": false,
+      "priority_tier": "B",
+      "notes": "",
+      "category": "model"
+    },
+    {
+      "id": "tshoeindex",
+      "name": "TShoeIndex",
+      "handles": [
+        "TShoeIndex"
+      ],
+      "url": "https://x.com/TShoeIndex",
+      "github_url": null,
+      "sports": [
+        "CFB"
+      ],
+      "market_types": [
+        "sides"
+      ],
+      "access": "free (X)",
+      "output_format": [
+        "tweet"
+      ],
+      "methodology": "Public CFB rating on BetBoltWatch / CFBPicker. Methods not independently documented.",
+      "unique_edge": "Solid mid-pack public model on the 2026 CFBPicker board.",
+      "track_record": {
+        "summary": "CFBPicker 2026 Wk 1-16: TShoeIndex ATS 51.0%. Third-party tracked.",
+        "metrics": [
+          {
+            "label": "CFB ATS",
+            "value": "51.0%"
+          }
+        ],
+        "sample_size": "500 FBS games (row on 2026 board)",
+        "source_url": "https://public.tableau.com/app/profile/andrew.percival/viz/CFBPicker/Standings",
+        "date_seen": "2026-11-25",
+        "verification": "third-party tracked"
+      },
+      "scrapeability": "X only",
+      "already_in_our_pipeline": false,
+      "priority_tier": "C",
+      "notes": "",
+      "category": "model"
+    },
+    {
+      "id": "cfb-geek",
+      "name": "CFB Geek",
+      "handles": [
+        "CFB_Geek"
+      ],
+      "url": "https://x.com/CFB_Geek",
+      "github_url": null,
+      "sports": [
+        "CFB"
+      ],
+      "market_types": [
+        "sides"
+      ],
+      "access": "free (X)",
+      "output_format": [
+        "tweet"
+      ],
+      "methodology": "Public CFB model on BetBoltWatch / CFBPicker.",
+      "unique_edge": "Mid-pack 2026 CFBPicker ATS.",
+      "track_record": {
+        "summary": "CFBPicker 2026 Wk 1-16: CFB Geek ATS 51.2%. Third-party tracked.",
+        "metrics": [
+          {
+            "label": "CFB ATS",
+            "value": "51.2%"
+          }
+        ],
+        "sample_size": "500 FBS games",
+        "source_url": "https://public.tableau.com/app/profile/andrew.percival/viz/CFBPicker/Standings",
+        "date_seen": "2026-11-25",
+        "verification": "third-party tracked"
+      },
+      "scrapeability": "X only",
+      "already_in_our_pipeline": false,
+      "priority_tier": "C",
+      "notes": "",
+      "category": "model"
+    },
+    {
+      "id": "g3-cfb",
+      "name": "G3",
+      "handles": [],
+      "url": "https://public.tableau.com/app/profile/andrew.percival/viz/CFBPicker/Standings",
+      "github_url": null,
+      "sports": [
+        "CFB"
+      ],
+      "market_types": [
+        "sides"
+      ],
+      "access": "free (via CFBPicker)",
+      "output_format": [
+        "tracker"
+      ],
+      "methodology": "CFBPicker-tracked model. Methods and home URL not independently confirmed in this pass.",
+      "unique_edge": "Listed on the 2026 board.",
+      "track_record": {
+        "summary": "CFBPicker 2026 Wk 1-16: G3 ATS 50.8%. Third-party tracked.",
+        "metrics": [
+          {
+            "label": "CFB ATS",
+            "value": "50.8%"
+          }
+        ],
+        "sample_size": "500 FBS games",
+        "source_url": "https://public.tableau.com/app/profile/andrew.percival/viz/CFBPicker/Standings",
+        "date_seen": "2026-11-25",
+        "verification": "third-party tracked"
+      },
+      "scrapeability": "Tableau only",
+      "already_in_our_pipeline": false,
+      "priority_tier": "C",
+      "notes": "",
+      "category": "model"
+    },
+    {
+      "id": "beta-rank",
+      "name": "Beta_Rank",
+      "handles": [
+        "beta_rank_fb"
+      ],
+      "url": "https://x.com/beta_rank_fb",
+      "github_url": null,
+      "sports": [
+        "CFB"
+      ],
+      "market_types": [
+        "sides"
+      ],
+      "access": "free (X)",
+      "output_format": [
+        "tweet"
+      ],
+      "methodology": "Public CFB rating on BetBoltWatch / CFBPicker.",
+      "unique_edge": "Near market on 2026 board.",
+      "track_record": {
+        "summary": "CFBPicker 2026 Wk 1-16: Beta_Rank ATS 50.2% (495 results on the screenshot). Third-party tracked.",
+        "metrics": [
+          {
+            "label": "CFB ATS",
+            "value": "50.2% (495 results)"
+          }
+        ],
+        "sample_size": "495 results, 2026 Wk 1-16",
+        "source_url": "https://public.tableau.com/app/profile/andrew.percival/viz/CFBPicker/Standings",
+        "date_seen": "2026-11-25",
+        "verification": "third-party tracked"
+      },
+      "scrapeability": "X only",
+      "already_in_our_pipeline": false,
+      "priority_tier": "C",
+      "notes": "",
+      "category": "model"
+    },
+    {
+      "id": "ryder",
+      "name": "Ryder Analytics",
+      "handles": [
+        "RyderAnalytics"
+      ],
+      "url": "https://x.com/RyderAnalytics",
+      "github_url": null,
+      "sports": [
+        "CFB"
+      ],
+      "market_types": [
+        "sides"
+      ],
+      "access": "free (X)",
+      "output_format": [
+        "tweet"
+      ],
+      "methodology": "Public CFB model on BetBoltWatch / CFBPicker.",
+      "unique_edge": "Near market on 2026 board.",
+      "track_record": {
+        "summary": "CFBPicker 2026 Wk 1-16: Ryder ATS 50.2%. Third-party tracked.",
+        "metrics": [
+          {
+            "label": "CFB ATS",
+            "value": "50.2%"
+          }
+        ],
+        "sample_size": "500 FBS games",
+        "source_url": "https://public.tableau.com/app/profile/andrew.percival/viz/CFBPicker/Standings",
+        "date_seen": "2026-11-25",
+        "verification": "third-party tracked"
+      },
+      "scrapeability": "X only",
+      "already_in_our_pipeline": false,
+      "priority_tier": "C",
+      "notes": "",
+      "category": "model"
+    },
+    {
+      "id": "blue-chip",
+      "name": "Blue Chip Analytics",
+      "handles": [
+        "BlueChipAnalyt"
+      ],
+      "url": "https://x.com/BlueChipAnalyt",
+      "github_url": null,
+      "sports": [
+        "CFB"
+      ],
+      "market_types": [
+        "sides"
+      ],
+      "access": "free (X)",
+      "output_format": [
+        "tweet"
+      ],
+      "methodology": "Public CFB model on BetBoltWatch / CFBPicker.",
+      "unique_edge": "Near market on 2026 board.",
+      "track_record": {
+        "summary": "CFBPicker 2026 Wk 1-16: Blue Chip ATS 50.2%. Third-party tracked.",
+        "metrics": [
+          {
+            "label": "CFB ATS",
+            "value": "50.2%"
+          }
+        ],
+        "sample_size": "500 FBS games",
+        "source_url": "https://public.tableau.com/app/profile/andrew.percival/viz/CFBPicker/Standings",
+        "date_seen": "2026-11-25",
+        "verification": "third-party tracked"
+      },
+      "scrapeability": "X only",
+      "already_in_our_pipeline": false,
+      "priority_tier": "C",
+      "notes": "",
+      "category": "model"
+    },
+    {
+      "id": "mcillece",
+      "name": "McIllece Sports",
+      "handles": [
+        "mcillecesports"
+      ],
+      "url": "https://x.com/mcillecesports",
+      "github_url": null,
+      "sports": [
+        "CFB"
+      ],
+      "market_types": [
+        "sides"
+      ],
+      "access": "free (X)",
+      "output_format": [
+        "tweet"
+      ],
+      "methodology": "Public CFB model on BetBoltWatch / CFBPicker.",
+      "unique_edge": "Below break-even on the 2026 ATS board.",
+      "track_record": {
+        "summary": "CFBPicker 2026 Wk 1-16: McIllece ATS 49.8%. Third-party tracked.",
+        "metrics": [
+          {
+            "label": "CFB ATS",
+            "value": "49.8%"
+          }
+        ],
+        "sample_size": "500 FBS games",
+        "source_url": "https://public.tableau.com/app/profile/andrew.percival/viz/CFBPicker/Standings",
+        "date_seen": "2026-11-25",
+        "verification": "third-party tracked"
+      },
+      "scrapeability": "X only",
+      "already_in_our_pipeline": false,
+      "priority_tier": "C",
+      "notes": "",
+      "category": "model"
+    },
+    {
+      "id": "pearatings",
+      "name": "PEARatings",
+      "handles": [
+        "PEARatings"
+      ],
+      "url": "https://x.com/PEARatings",
+      "github_url": null,
+      "sports": [
+        "CFB"
+      ],
+      "market_types": [
+        "sides"
+      ],
+      "access": "free (X)",
+      "output_format": [
+        "tweet"
+      ],
+      "methodology": "Public CFB rating on BetBoltWatch / CFBPicker.",
+      "unique_edge": "One of the weaker 2026 CFBPicker rows — useful as a negative control, not a study target.",
+      "track_record": {
+        "summary": "CFBPicker 2026 Wk 1-16: PEARatings ATS 47.7%. Third-party tracked.",
+        "metrics": [
+          {
+            "label": "CFB ATS",
+            "value": "47.7%"
+          }
+        ],
+        "sample_size": "500 FBS games",
+        "source_url": "https://public.tableau.com/app/profile/andrew.percival/viz/CFBPicker/Standings",
+        "date_seen": "2026-11-25",
+        "verification": "third-party tracked"
+      },
+      "scrapeability": "X only",
+      "already_in_our_pipeline": false,
+      "priority_tier": "C",
+      "notes": "",
+      "category": "model"
+    },
+    {
+      "id": "sagarin",
+      "name": "Sagarin Ratings (Jeff Sagarin)",
+      "handles": [],
+      "url": "https://sagarin.com/",
+      "github_url": null,
+      "sports": [
+        "NFL",
+        "NBA",
+        "CFB",
+        "CBB"
+      ],
+      "market_types": [
+        "sides",
+        "totals"
+      ],
+      "access": "free",
+      "output_format": [
+        "site table (USA Today / sagarin.com)"
+      ],
+      "methodology": "Classic predictor + gold/pure points ratings (iterative / least-squares family). Long-running public ratings.",
+      "unique_edge": "Historical baseline. 2026 CFBPicker: Sagarin Golden ATS 49.3%, Predictor 48.7% — at or below market.",
+      "track_record": {
+        "summary": "CFBPicker 2026 Wk 1-16 (GRD sheet): Sagarin Golden ATS 49.3%, Sagarin Predictor ATS 48.7%. Third-party tracked. No CLV ledger found.",
+        "metrics": [
+          {
+            "label": "Sagarin Golden ATS",
+            "value": "49.3%"
+          },
+          {
+            "label": "Sagarin Predictor ATS",
+            "value": "48.7%"
+          }
+        ],
+        "sample_size": "500 FBS games, 2026 Wk 1-16",
+        "source_url": "https://public.tableau.com/app/profile/andrew.percival/viz/CFBPicker/Standings",
+        "date_seen": "2026-11-25",
+        "verification": "third-party tracked (CFB only)"
+      },
+      "scrapeability": "works (HTML; historically brittle)",
+      "already_in_our_pipeline": false,
+      "priority_tier": "B",
+      "notes": "",
+      "category": "model"
+    },
+    {
+      "id": "cfbpredictor",
+      "name": "cfbpredictor / SatAnalytics / related BetBoltWatch CFB models",
+      "handles": [
+        "cfbpredictor",
+        "SatAnalytics",
+        "TripsG11_",
+        "slate_fluker",
+        "Room44B",
+        "OddsTrader_",
+        "statsowar",
+        "CFPResumeRanks",
+        "jhnhrris",
+        "Collin1"
+      ],
+      "url": "https://x.com/i/lists/2117257666732884322",
+      "github_url": null,
+      "sports": [
+        "CFB"
+      ],
+      "market_types": [
+        "sides"
+      ],
+      "access": "free (X)",
+      "output_format": [
+        "tweet"
+      ],
+      "methodology": "Additional BetBoltWatch list members (list id 2117257666732884322, 31 members fetched 2026-11-28). Some may also appear as individual CFBPicker rows; methods were not independently documented in this pass. statsowar is Parker Fleming.",
+      "unique_edge": "Watch list for additional CFB model tweets. Do not treat list membership as a verified ATS record.",
+      "track_record": {
+        "summary": "Individual ATS figures were not copied for these leftover handles on 2026-11-28. Check CFBPicker before citing a record. Unverified here.",
+        "metrics": [],
+        "sample_size": null,
+        "source_url": "https://x.com/i/lists/2117257666732884322",
+        "date_seen": "2026-11-28",
+        "verification": "unverified"
+      },
+      "scrapeability": "X list only",
+      "already_in_our_pipeline": false,
+      "priority_tier": "C",
+      "notes": "BetBoltWatch members already given their own rows (Sasser, JP+, University Foot-Ball, Ryder, PEARatings, Blue Chip, TShoeIndex, CFB Geek, Beta_Rank, McIllece, DRatings, Power Rank, SportsLine, Massey, ESPN_BillC, TeamRankings, Action Network, TheModelManSam, jakevenomapp, PDawg206) are not duplicated here.",
+      "category": "model"
+    },
+    {
+      "id": "fei-billc",
+      "name": "FEI / other Connelly-adjacent CFB ratings",
+      "handles": [
+        "bcfremeau"
+      ],
+      "url": "https://www.bcfremeau.com/",
+      "github_url": null,
+      "sports": [
+        "CFB"
+      ],
+      "market_types": [
+        "sides"
+      ],
+      "access": "free / commentary",
+      "output_format": [
+        "site"
+      ],
+      "methodology": "FEI (Brian Fremeau) is a drive-efficiency / opponent-adjusted CFB rating in the same family as SP+. Confirm current publication venue before scraping.",
+      "unique_edge": "Drive-efficiency alternative to SP+ possession ratings.",
+      "track_record": {
+        "summary": "No 2026 CFBPicker ATS figure was isolated for a standalone FEI row in the screenshots we have. Unverified in this catalog.",
+        "metrics": [],
+        "sample_size": null,
+        "source_url": "https://www.bcfremeau.com/",
+        "date_seen": "2026-11-28",
+        "verification": "unverified"
+      },
+      "scrapeability": "unknown",
+      "already_in_our_pipeline": false,
+      "priority_tier": "B",
+      "notes": "",
+      "category": "model"
+    },
+    {
+      "id": "kenpom",
+      "name": "KenPom (Ken Pomeroy)",
+      "handles": [
+        "KenPom"
+      ],
+      "url": "https://kenpom.com/",
+      "github_url": null,
+      "sports": [
+        "CBB"
+      ],
+      "market_types": [
+        "sides",
+        "totals",
+        "futures"
+      ],
+      "access": "freemium (subscriber tables; some free)",
+      "output_format": [
+        "site table"
+      ],
+      "methodology": "Tempo-free, opponent-adjusted offensive/defensive efficiency (points per possession), tempo, luck, and game-level pythagorean win probabilities. The template for modern CBB ratings.",
+      "unique_edge": "The CBB rating almost everyone else is judged against. Learn possessions as the unit of analysis, opponent adjustment, and tempo. No author-published ATS/CLV ledger was found on 2026-11-28 — do not invent one from third-party team ATS tables.",
+      "track_record": {
+        "summary": "No author-published ATS, ROI, or CLV ledger found on kenpom.com in the 2026-11-28 pass. Third-party 'KenPom ATS' blog tables exist but were not independently audited and are not copied here. Record: not public.",
+        "metrics": [],
+        "sample_size": null,
+        "source_url": "https://kenpom.com/",
+        "date_seen": "2026-11-28",
+        "verification": "not public"
+      },
+      "scrapeability": "paywall (subscriber tables); some rankings are public",
+      "already_in_our_pipeline": false,
+      "priority_tier": "A",
+      "notes": "",
+      "category": "model"
+    },
+    {
+      "id": "torvik",
+      "name": "Bart Torvik (T-Rank / barttorvik.com)",
+      "handles": [
+        "barttorvik"
+      ],
+      "url": "https://barttorvik.com/",
+      "github_url": null,
+      "sports": [
+        "CBB"
+      ],
+      "market_types": [
+        "sides",
+        "totals",
+        "futures"
+      ],
+      "access": "free",
+      "output_format": [
+        "site table",
+        "CSV-ish exports"
+      ],
+      "methodology": "KenPom-style tempo-free ratings with rich game-probability, resume, and 'what if' tooling. Widely used as the free KenPom alternative.",
+      "unique_edge": "Best free public CBB efficiency board. Learn how a daily, open KenPom-style rating is presented and how game probs are derived from adjO/adjD/tempo.",
+      "track_record": {
+        "summary": "No author-published ATS/CLV ledger copied in this pass. Unverified as a betting record.",
+        "metrics": [],
+        "sample_size": null,
+        "source_url": "https://barttorvik.com/",
+        "date_seen": "2026-11-28",
+        "verification": "not public"
+      },
+      "scrapeability": "works (HTML; barttorvik is commonly scraped by researchers)",
+      "already_in_our_pipeline": false,
+      "priority_tier": "A",
+      "notes": "",
+      "category": "model"
+    },
+    {
+      "id": "evanmiya",
+      "name": "EvanMiya (Evan Miyakawa)",
+      "handles": [
+        "EvanMiya"
+      ],
+      "url": "https://evanmiya.com/",
+      "github_url": null,
+      "sports": [
+        "CBB"
+      ],
+      "market_types": [
+        "sides",
+        "totals",
+        "futures"
+      ],
+      "access": "freemium / paid tiers",
+      "output_format": [
+        "site table"
+      ],
+      "methodology": "Player-driven CBB ratings (roster-level RAPM / lineup style contributions) rather than team-only tempo-free. Transfers and lineup changes feed the rating faster than a team black box.",
+      "unique_edge": "The leading player-based public CBB rating. Learn how to bring transfers and minutes into a team projection mid-season.",
+      "track_record": {
+        "summary": "No author-published ATS/CLV ledger copied in this pass. Unverified as a betting record.",
+        "metrics": [],
+        "sample_size": null,
+        "source_url": "https://evanmiya.com/",
+        "date_seen": "2026-11-28",
+        "verification": "not public"
+      },
+      "scrapeability": "partial / possible paywall on some tables",
+      "already_in_our_pipeline": false,
+      "priority_tier": "A",
+      "notes": "",
+      "category": "model"
+    },
+    {
+      "id": "haslametrics",
+      "name": "Haslametrics (John H. Wetzel / related)",
+      "handles": [],
+      "url": "https://haslametrics.com/",
+      "github_url": null,
+      "sports": [
+        "CBB"
+      ],
+      "market_types": [
+        "sides"
+      ],
+      "access": "free",
+      "output_format": [
+        "site table"
+      ],
+      "methodology": "Long-running CBB predictive ratings / predicted scores. Methods not independently audited in this pass.",
+      "unique_edge": "Another public CBB computer to compare against KenPom/Torvik.",
+      "track_record": {
+        "summary": "No ATS/CLV ledger copied in this pass. Unverified.",
+        "metrics": [],
+        "sample_size": null,
+        "source_url": "https://haslametrics.com/",
+        "date_seen": "2026-11-28",
+        "verification": "unverified"
+      },
+      "scrapeability": "unknown",
+      "already_in_our_pipeline": false,
+      "priority_tier": "C",
+      "notes": "",
+      "category": "model"
+    },
+    {
+      "id": "ncaahoopr",
+      "name": "ncaahoopR",
+      "handles": [],
+      "url": "https://github.com/lbenz730/ncaahoopR",
+      "github_url": "https://github.com/lbenz730/ncaahoopR",
+      "sports": [
+        "CBB"
+      ],
+      "market_types": [],
+      "access": "free",
+      "output_format": [
+        "R package"
+      ],
+      "methodology": "ESPN NCAAB PBP, box, and schedule client (Luke Benz). Data, not a published betting model.",
+      "unique_edge": "Open CBB play-by-play for building KenPom-style ratings yourself.",
+      "track_record": {
+        "summary": "Data package (232 stars, pushed 2026-02-08). Not a betting model.",
+        "metrics": [],
+        "sample_size": null,
+        "source_url": "https://github.com/lbenz730/ncaahoopR",
+        "date_seen": "2026-11-28",
+        "verification": "n/a (data/model platform)"
+      },
+      "scrapeability": "works (package)",
+      "already_in_our_pipeline": false,
+      "priority_tier": "B",
+      "category": "data_platform",
+      "notes": ""
+    },
+    {
+      "id": "dunks-epm",
+      "name": "Dunks & Threes EPM",
+      "handles": [
+        "nbadunksandthrees"
+      ],
+      "url": "https://dunksandthrees.com/",
+      "github_url": null,
+      "sports": [
+        "NBA"
+      ],
+      "market_types": [
+        "sides",
+        "props",
+        "futures"
+      ],
+      "access": "freemium",
+      "output_format": [
+        "site table"
+      ],
+      "methodology": "EPM (Estimated Plus-Minus): RAPM-style plus-minus regularized with a box-score prior (SPM). Minutes model published with RMSE. Used as a building block for team ratings and player projections.",
+      "unique_edge": "The current public workhorse NBA impact metric. Learn RAPM + box prior, and why a minutes model (RMSE) matters as much as the plus-minus itself. Projection error is not betting CLV.",
+      "track_record": {
+        "summary": "About-page minutes RMSE, copied in the 2026-11-22 NBACapital audit: minutes RMSE 4.6 vs 5.4 previously (14.5% better) over 2023-24 to 2025-26. That is projection error, not ATS/CLV. No betting ledger found.",
+        "metrics": [
+          {
+            "label": "Minutes RMSE",
+            "value": "4.6 (was 5.4)"
+          }
+        ],
+        "sample_size": "2023-24 to 2025-26 minutes model",
+        "source_url": "https://dunksandthrees.com/",
+        "date_seen": "2026-11-22",
+        "verification": "self-reported (projection error only)"
+      },
+      "scrapeability": "partial (public tables; some exports may be gated)",
+      "already_in_our_pipeline": false,
+      "priority_tier": "A",
+      "notes": "",
+      "category": "model"
+    },
+    {
+      "id": "darko",
+      "name": "DARKO (Andrew Patton et al.)",
+      "handles": [
+        "apstats"
+      ],
+      "url": "https://apanalytics.shinyapps.io/DARKO/",
+      "github_url": null,
+      "sports": [
+        "NBA"
+      ],
+      "market_types": [
+        "sides",
+        "props",
+        "futures"
+      ],
+      "access": "free",
+      "output_format": [
+        "Shiny app",
+        "CSV exports (when posted)"
+      ],
+      "methodology": "Kalman-filter / per-stat decay rating that updates box and (historically) tracking-informed skill after every game. Separates skill components (scoring, playmaking, rebounding, defense) rather than a single plus-minus.",
+      "unique_edge": "The other public NBA building-block rating (alongside EPM/LEBRON). Learn Bayesian updating / Kalman decay and skill-component design. Official GitHub APanalytics/DARKO 404 as of 2026-11-28.",
+      "track_record": {
+        "summary": "No author-published ATS/CLV ledger found in this pass or the 2026-11-22 audit. Used widely as an input, not as a betting card. Record: not public.",
+        "metrics": [],
+        "sample_size": null,
+        "source_url": "https://apanalytics.shinyapps.io/DARKO/",
+        "date_seen": "2026-11-28",
+        "verification": "not public"
+      },
+      "scrapeability": "works (Shiny; CSVs when linked)",
+      "already_in_our_pipeline": false,
+      "priority_tier": "A",
+      "notes": "",
+      "category": "model"
+    },
+    {
+      "id": "lebron-bballindex",
+      "name": "LEBRON (BBall-Index / BBall-Index successors)",
+      "handles": [
+        "bball_index"
+      ],
+      "url": "https://www.bball-index.com/",
+      "github_url": null,
+      "sports": [
+        "NBA"
+      ],
+      "market_types": [
+        "sides",
+        "props",
+        "futures"
+      ],
+      "access": "freemium / paid",
+      "output_format": [
+        "site"
+      ],
+      "methodology": "LEBRON (Luck-adjusted player Estimate using Box prior Regularized ON-off) — RAPM family with a box prior, similar spirit to EPM. Tracking-augmented skill components on the product site.",
+      "unique_edge": "Another RAPM+prior implementation to compare with EPM. Learn luck-adjustment and on/off regularization.",
+      "track_record": {
+        "summary": "No ATS/CLV ledger copied in this pass. Unverified as a betting record.",
+        "metrics": [],
+        "sample_size": null,
+        "source_url": "https://www.bball-index.com/",
+        "date_seen": "2026-11-28",
+        "verification": "not public"
+      },
+      "scrapeability": "partial / paywall",
+      "already_in_our_pipeline": false,
+      "priority_tier": "B",
+      "notes": "",
+      "category": "model"
+    },
+    {
+      "id": "raptor-538",
+      "name": "RAPTOR (FiveThirtyEight, historical)",
+      "handles": [
+        "538"
+      ],
+      "url": "https://github.com/fivethirtyeight/data/tree/master/nba-raptor",
+      "github_url": "https://github.com/fivethirtyeight/data",
+      "sports": [
+        "NBA"
+      ],
+      "market_types": [
+        "sides",
+        "futures"
+      ],
+      "access": "free (archived data)",
+      "output_format": [
+        "CSV"
+      ],
+      "methodology": "Box RAPTOR + on/off RAPTOR blend, then team forecasts. Site is gone; CSVs remain in fivethirtyeight/data.",
+      "unique_edge": "Still the best-documented open NBA impact + forecast pipeline. Historical only.",
+      "track_record": {
+        "summary": "Live 538 forecast track record was not re-audited from archives on 2026-11-28. Treat as unverified unless pulled from the data repo or web archives.",
+        "metrics": [],
+        "sample_size": null,
+        "source_url": "https://github.com/fivethirtyeight/data/tree/master/nba-raptor",
+        "date_seen": "2026-11-28",
+        "verification": "unverified"
+      },
+      "scrapeability": "works (GitHub CSVs)",
+      "already_in_our_pipeline": false,
+      "priority_tier": "B",
+      "notes": "",
+      "category": "model"
+    },
+    {
+      "id": "nbacapital",
+      "name": "NBACapital (internal)",
+      "handles": [],
+      "url": null,
+      "github_url": "https://github.com/girnarholdings/NBACapital",
+      "sports": [
+        "NBA"
+      ],
+      "market_types": [
+        "props",
+        "sides"
+      ],
+      "access": "private (internal)",
+      "output_format": [
+        "repo / internal log"
+      ],
+      "methodology": "Internal NBA props / sides model (girnarholdings). The 2026-11-22 audit found v5 still losing to the Kalshi market on log-loss.",
+      "unique_edge": "Our own baseline. The honest result: it does not currently beat the market. Use as a calibration target, not a 'learn from the edge' source.",
+      "track_record": {
+        "summary": "Public-landscape audit dated 2026-11-22: v5 Kalshi log-loss 0.540 vs market 0.531 on 29,172 liquid 2026-27 props — does not beat the market. Internal/self-reported against a third-party market.",
+        "metrics": [
+          {
+            "label": "v5 log-loss",
+            "value": "0.540"
+          },
+          {
+            "label": "Kalshi market log-loss",
+            "value": "0.531"
+          }
+        ],
+        "sample_size": "29,172 liquid 2026-27 props",
+        "source_url": "/workspace/NBACapital_audit_handoff.md",
+        "date_seen": "2026-11-22",
+        "verification": "self-reported (vs Kalshi market)"
+      },
+      "scrapeability": "n/a (private repo)",
+      "already_in_our_pipeline": true,
+      "priority_tier": "B",
+      "notes": "Private repo; do not publish internals. Cited because it is already in our pipeline and has a documented market test.",
+      "category": "model"
+    },
+    {
+      "id": "nba-handle-watchlist",
+      "name": "NBA model / props X handles (watch list)",
+      "handles": [
+        "sammodelmanhoop"
+      ],
+      "url": "https://x.com/sammodelmanhoop",
+      "github_url": null,
+      "sports": [
+        "NBA"
+      ],
+      "market_types": [
+        "sides",
+        "props"
+      ],
+      "access": "free (X)",
+      "output_format": [
+        "tweet"
+      ],
+      "methodology": "NBA-side accounts already tied to models with their own rows (Sam, Sasser, ClosingLine, Prediction Engine, PropSims) plus any additional NBA handles collected in nov22 audits. Do not invent extra ATS from tweets.",
+      "unique_edge": "Use only when a numeric projection is posted.",
+      "track_record": {
+        "summary": "No additional standalone NBA ATS/CLV ledgers were copied for leftover handles on 2026-11-28. See Sam / PE / ClosingLine / Sasser rows.",
+        "metrics": [],
+        "sample_size": null,
+        "source_url": "https://x.com/sammodelmanhoop",
+        "date_seen": "2026-11-28",
+        "verification": "unverified"
+      },
+      "scrapeability": "X only",
+      "already_in_our_pipeline": true,
+      "priority_tier": "C",
+      "notes": "",
+      "category": "model"
+    },
+    {
+      "id": "moneypuck",
+      "name": "MoneyPuck",
+      "handles": [
+        "MoneyPuck"
+      ],
+      "url": "https://moneypuck.com/",
+      "github_url": null,
+      "sports": [
+        "NHL"
+      ],
+      "market_types": [
+        "sides",
+        "totals",
+        "props",
+        "futures"
+      ],
+      "access": "free",
+      "output_format": [
+        "site table",
+        "CSV downloads"
+      ],
+      "methodology": "Gradient-boosted expected-goals (shot-quality) models plus a pre-game win model rebuilt January 2025 (ability-to-win, scoring chances, goaltending ~29% of the model). New 2026-27 xG trained on >289k shots from 2023-24 to 2025-26. No official MoneyPuck GitHub found.",
+      "unique_edge": "The public NHL xG standard. Learn shot-based xG (GBM), goaltending split-out, and publishing AUC rather than a betting ATS. CSV dumps make research easy.",
+      "track_record": {
+        "summary": "About page, copied 2026-11-28: new 2026-27 xG AUC 0.807 vs old 0.784 overall; season AUCs 0.810 / 0.811 / 0.801. This is shot-classification quality, not ATS or CLV. No betting ledger found.",
+        "metrics": [
+          {
+            "label": "xG AUC 2026-27 model",
+            "value": "0.807 (was 0.784)"
+          },
+          {
+            "label": "Season AUCs",
+            "value": "0.810 / 0.811 / 0.801"
+          }
+        ],
+        "sample_size": ">289k shots, 2023-24 to 2025-26",
+        "source_url": "https://moneypuck.com/about.htm",
+        "date_seen": "2026-11-28",
+        "verification": "self-reported (model AUC, not betting)"
+      },
+      "scrapeability": "works (site + CSV)",
+      "already_in_our_pipeline": false,
+      "priority_tier": "A",
+      "notes": "",
+      "category": "model"
+    },
+    {
+      "id": "evolving-hockey",
+      "name": "Evolving-Hockey",
+      "handles": [
+        "EvolvingHockey"
+      ],
+      "url": "https://evolving-hockey.com/",
+      "github_url": null,
+      "sports": [
+        "NHL"
+      ],
+      "market_types": [
+        "sides",
+        "props",
+        "futures"
+      ],
+      "access": "freemium / paid tools",
+      "output_format": [
+        "site"
+      ],
+      "methodology": "Public RAPM / GAR (goals above replacement) and expected-goals family for skaters and goalies. Regularized on/off plus shot-quality models.",
+      "unique_edge": "The RAPM analogue in hockey. Learn GAR / WAR-style value and how on-ice regularized models work with linemates.",
+      "track_record": {
+        "summary": "No betting ATS/CLV ledger copied in this pass. Unverified as a betting record.",
+        "metrics": [],
+        "sample_size": null,
+        "source_url": "https://evolving-hockey.com/",
+        "date_seen": "2026-11-28",
+        "verification": "not public"
+      },
+      "scrapeability": "partial / possible paywall on some tools",
+      "already_in_our_pipeline": false,
+      "priority_tier": "A",
+      "notes": "",
+      "category": "model"
+    },
+    {
+      "id": "natural-stat-trick",
+      "name": "Natural Stat Trick",
+      "handles": [
+        "NatStatTrick"
+      ],
+      "url": "https://www.naturalstattrick.com/",
+      "github_url": null,
+      "sports": [
+        "NHL"
+      ],
+      "market_types": [],
+      "access": "free",
+      "output_format": [
+        "site tables"
+      ],
+      "methodology": "On-ice and on-ice-adjusted shot/Corsi/xG score-and-venue-adjusted tables. Data platform more than a game-prediction model.",
+      "unique_edge": "Best free public on-ice tabular source for rolling your own NHL ratings.",
+      "track_record": {
+        "summary": "Data site, not a published betting model.",
+        "metrics": [],
+        "sample_size": null,
+        "source_url": "https://www.naturalstattrick.com/",
+        "date_seen": "2026-11-28",
+        "verification": "n/a (data/model platform)"
+      },
+      "scrapeability": "works (HTML tables; be polite)",
+      "already_in_our_pipeline": false,
+      "priority_tier": "B",
+      "category": "data_platform",
+      "notes": ""
+    },
+    {
+      "id": "hockeyr-models",
+      "name": "hockeyR / expected-goals open models",
+      "handles": [],
+      "url": "https://github.com/danmorse314/hockeyR",
+      "github_url": "https://github.com/danmorse314/hockeyR",
+      "sports": [
+        "NHL"
+      ],
+      "market_types": [
+        "sides"
+      ],
+      "access": "free",
+      "output_format": [
+        "R package",
+        "GitHub"
+      ],
+      "methodology": "hockeyR packages NHL data; related repos (e.g. mcmacdonald/expected-goals-models) implement open xG. danmorse314/hockeyR pushed 2024-03-15 (54 stars).",
+      "unique_edge": "Open xG you can retrain. Complement to MoneyPuck (closed code, public CSVs).",
+      "track_record": {
+        "summary": "Research packages, not betting ledgers.",
+        "metrics": [],
+        "sample_size": null,
+        "source_url": "https://github.com/danmorse314/hockeyR",
+        "date_seen": "2026-11-28",
+        "verification": "n/a (data/model platform)"
+      },
+      "scrapeability": "works (GitHub)",
+      "already_in_our_pipeline": false,
+      "priority_tier": "B",
+      "category": "data_platform",
+      "notes": ""
+    },
+    {
+      "id": "propsims",
+      "name": "PropSims",
+      "handles": [
+        "PropSims"
+      ],
+      "url": "https://propsims.com/",
+      "github_url": null,
+      "sports": [
+        "NFL",
+        "NBA"
+      ],
+      "market_types": [
+        "props"
+      ],
+      "access": "free (articles + CSV); some app features may be gated",
+      "output_format": [
+        "CSV",
+        "article",
+        "site"
+      ],
+      "methodology": "Player-prop simulation / typical-box projections. CSV medians are the model output; article 'chances' (~50-52%) sometimes contradict the CSV — treat CSV medians as canonical (lesson from 2026-11-26). Typical-box is not always the median.",
+      "unique_edge": "Downloadable prop medians we already match to DK. Learn: trust the file, not the marketing sentence, and distinguish mean vs median vs typical box.",
+      "track_record": {
+        "summary": "No public ATS/CLV/hit-rate ledger copied in this pass. Unverified.",
+        "metrics": [],
+        "sample_size": null,
+        "source_url": "https://propsims.com/",
+        "date_seen": "2026-11-28",
+        "verification": "not public"
+      },
+      "scrapeability": "works (CSV when posted; fetcher in nfl-models)",
+      "already_in_our_pipeline": true,
+      "priority_tier": "B",
+      "notes": "",
+      "category": "model"
+    },
+    {
+      "id": "xep",
+      "name": "xEP (expected points / props handle)",
+      "handles": [
+        "xEP"
+      ],
+      "url": "https://x.com/xEP",
+      "github_url": null,
+      "sports": [
+        "NFL",
+        "NBA"
+      ],
+      "market_types": [
+        "props"
+      ],
+      "access": "free (X)",
+      "output_format": [
+        "tweet",
+        "images"
+      ],
+      "methodology": "Expected-points / prop graphics posted on X. An SGP image ingested on 2026-11-26 was not model output — do not treat graphics as projections unless a number is clearly a model mean/median.",
+      "unique_edge": "Watch-list prop voice. High caution on image posts.",
+      "track_record": {
+        "summary": "No public ledger copied in this pass.",
+        "metrics": [],
+        "sample_size": null,
+        "source_url": "https://x.com/xEP",
+        "date_seen": "2026-11-28",
+        "verification": "not public"
+      },
+      "scrapeability": "X only (images often not machine-readable)",
+      "already_in_our_pipeline": true,
+      "priority_tier": "C",
+      "notes": "",
+      "category": "model"
+    },
+    {
+      "id": "dfskitchen",
+      "name": "DFS Kitchen",
+      "handles": [
+        "dfskitchen"
+      ],
+      "url": "https://x.com/dfskitchen",
+      "github_url": null,
+      "sports": [
+        "NFL",
+        "NBA"
+      ],
+      "market_types": [
+        "props"
+      ],
+      "access": "free / X (site if any not confirmed)",
+      "output_format": [
+        "tweet"
+      ],
+      "methodology": "DFS / prop projections posted on X. Methods not independently documented.",
+      "unique_edge": "Watch-list projection account.",
+      "track_record": {
+        "summary": "No public ATS/CLV ledger copied in this pass.",
+        "metrics": [],
+        "sample_size": null,
+        "source_url": "https://x.com/dfskitchen",
+        "date_seen": "2026-11-28",
+        "verification": "not public"
+      },
+      "scrapeability": "X only",
+      "already_in_our_pipeline": false,
+      "priority_tier": "C",
+      "notes": "",
+      "category": "model"
+    },
+    {
+      "id": "myspariedge",
+      "name": "MySpariEdge",
+      "handles": [
+        "MySpariEdge"
+      ],
+      "url": "https://x.com/MySpariEdge",
+      "github_url": null,
+      "sports": [
+        "NFL",
+        "NBA"
+      ],
+      "market_types": [
+        "props",
+        "sides"
+      ],
+      "access": "free (X) / possible site",
+      "output_format": [
+        "tweet"
+      ],
+      "methodology": "On the nfl-models trusted X list. Methods and a dedicated model page were not independently documented in this pass.",
+      "unique_edge": "Watch-list only until a numeric board is captured.",
+      "track_record": {
+        "summary": "No public ledger copied in this pass.",
+        "metrics": [],
+        "sample_size": null,
+        "source_url": "https://x.com/MySpariEdge",
+        "date_seen": "2026-11-28",
+        "verification": "not public"
+      },
+      "scrapeability": "X only",
+      "already_in_our_pipeline": true,
+      "priority_tier": "C",
+      "notes": "",
+      "category": "model"
+    },
+    {
+      "id": "whizarddata",
+      "name": "WhizardData",
+      "handles": [
+        "WhizardData"
+      ],
+      "url": "https://x.com/WhizardData",
+      "github_url": null,
+      "sports": [
+        "NFL",
+        "NBA"
+      ],
+      "market_types": [
+        "props"
+      ],
+      "access": "free (X) / possible site",
+      "output_format": [
+        "tweet",
+        "site (if posted)"
+      ],
+      "methodology": "On the trusted X list. No methodology or ledger copied in this pass.",
+      "unique_edge": "Watch-list prop account.",
+      "track_record": {
+        "summary": "No public ledger copied in this pass.",
+        "metrics": [],
+        "sample_size": null,
+        "source_url": "https://x.com/WhizardData",
+        "date_seen": "2026-11-28",
+        "verification": "not public"
+      },
+      "scrapeability": "X only / unknown site",
+      "already_in_our_pipeline": true,
+      "priority_tier": "C",
+      "notes": "",
+      "category": "model"
+    },
+    {
+      "id": "props-made-easy",
+      "name": "Props Made Easy",
+      "handles": [],
+      "url": "https://www.propsmadeeasy.com/",
+      "github_url": null,
+      "sports": [
+        "NFL",
+        "NBA"
+      ],
+      "market_types": [
+        "props"
+      ],
+      "access": "freemium / paid",
+      "output_format": [
+        "site"
+      ],
+      "methodology": "Prop projection / tool site referenced in prior briefs. Methods and a public ledger were not independently audited on 2026-11-28.",
+      "unique_edge": "Named in the catalog brief as a props destination to track.",
+      "track_record": {
+        "summary": "No ATS/hit-rate/CLV ledger copied in this pass. Unverified.",
+        "metrics": [],
+        "sample_size": null,
+        "source_url": "https://www.propsmadeeasy.com/",
+        "date_seen": "2026-11-28",
+        "verification": "not public"
+      },
+      "scrapeability": "unknown / possible paywall",
+      "already_in_our_pipeline": false,
+      "priority_tier": "C",
+      "notes": "",
+      "category": "model"
+    },
+    {
+      "id": "jake-venom",
+      "name": "Jake Venom",
+      "handles": [
+        "jakevenomapp"
+      ],
+      "url": "https://x.com/jakevenomapp",
+      "github_url": null,
+      "sports": [
+        "NFL",
+        "NBA",
+        "CFB"
+      ],
+      "market_types": [
+        "sides",
+        "props"
+      ],
+      "access": "free (X / app)",
+      "output_format": [
+        "tweet",
+        "app"
+      ],
+      "methodology": "On BetBoltWatch and the trusted list. Methods and a citable ledger were not recaptured on 2026-11-28.",
+      "unique_edge": "Popular model/app account. Do not cite a win rate until a lock-then-grade page is copied.",
+      "track_record": {
+        "summary": "No citable ATS/CLV ledger copied on 2026-11-28. Not public in this catalog.",
+        "metrics": [],
+        "sample_size": null,
+        "source_url": "https://x.com/jakevenomapp",
+        "date_seen": "2026-11-28",
+        "verification": "not public"
+      },
+      "scrapeability": "X / app (not in fetchers)",
+      "already_in_our_pipeline": true,
+      "priority_tier": "C",
+      "notes": "",
+      "category": "model"
+    },
+    {
+      "id": "alex-monahan",
+      "name": "Alex Monahan",
+      "handles": [
+        "alexmonahan"
+      ],
+      "url": "https://x.com/alexmonahan",
+      "github_url": null,
+      "sports": [
+        "NFL",
+        "NBA",
+        "NHL",
+        "CFB",
+        "CBB"
+      ],
+      "market_types": [
+        "sides",
+        "totals",
+        "props"
+      ],
+      "access": "paid / OddsJam-adjacent writing",
+      "output_format": [
+        "tweet",
+        "newsletter",
+        "OddsJam tools"
+      ],
+      "methodology": "Market-comparison / +EV education and tooling, historically associated with OddsJam-style screens. The 2026-11-22 audit treated this as market comparison, not a proprietary projection model (OddsJam 403 from our IPs).",
+      "unique_edge": "Learn CLV as a concept and how +EV screens work — but the screen itself is an aggregator, not a model. See OddsJam exclusion row.",
+      "track_record": {
+        "summary": "No personal model ATS/CLV ledger copied independent of OddsJam-style products. Unverified as a modeler record.",
+        "metrics": [],
+        "sample_size": null,
+        "source_url": "https://x.com/alexmonahan",
+        "date_seen": "2026-11-28",
+        "verification": "unverified"
+      },
+      "scrapeability": "403 / paywall (OddsJam)",
+      "already_in_our_pipeline": false,
+      "priority_tier": "C",
+      "notes": "Do not ingest OddsJam ev screens into the model pipeline.",
+      "category": "model"
+    },
+    {
+      "id": "rotowire",
+      "name": "RotoWire projections",
+      "handles": [
+        "RotoWire"
+      ],
+      "url": "https://www.rotowire.com/",
+      "github_url": null,
+      "sports": [
+        "NFL",
+        "NBA",
+        "NHL",
+        "CFB",
+        "CBB"
+      ],
+      "market_types": [
+        "props"
+      ],
+      "access": "freemium",
+      "output_format": [
+        "site table"
+      ],
+      "methodology": "Editorial + projection tables (DFS/season-long). Not a published probabilistic betting model. We already scrape DK-facing NFL projections as a consensus input.",
+      "unique_edge": "Coverage and injury-aware point projections, not an edge model.",
+      "track_record": {
+        "summary": "Not a betting ATS/CLV product.",
+        "metrics": [],
+        "sample_size": null,
+        "source_url": "https://www.rotowire.com/",
+        "date_seen": "2026-11-28",
+        "verification": "n/a (data/model platform)"
+      },
+      "scrapeability": "works (NFL DK proj fetcher in nfl-models)",
+      "already_in_our_pipeline": true,
+      "priority_tier": "C",
+      "notes": "",
+      "category": "model"
+    },
+    {
+      "id": "fantasypros",
+      "name": "FantasyPros (ECR / projections)",
+      "handles": [
+        "FantasyPros"
+      ],
+      "url": "https://www.fantasypros.com/",
+      "github_url": null,
+      "sports": [
+        "NFL",
+        "NBA"
+      ],
+      "market_types": [
+        "props"
+      ],
+      "access": "freemium",
+      "output_format": [
+        "site table"
+      ],
+      "methodology": "Expert-consensus rankings and aggregated fantasy projections. Consensus of humans, not a single statistical model.",
+      "unique_edge": "A prior for injured/unclear roles. Not a CLV source.",
+      "track_record": {
+        "summary": "Consensus rankings, not a betting ledger.",
+        "metrics": [],
+        "sample_size": null,
+        "source_url": "https://www.fantasypros.com/",
+        "date_seen": "2026-11-28",
+        "verification": "n/a (data/model platform)"
+      },
+      "scrapeability": "works (fetcher in nfl-models)",
+      "already_in_our_pipeline": true,
+      "priority_tier": "C",
+      "notes": "",
+      "category": "model"
+    },
+    {
+      "id": "alphasportsinsights",
+      "name": "Alpha Sports Insights / similar prop tools",
+      "handles": [],
+      "url": null,
+      "github_url": null,
+      "sports": [
+        "NFL",
+        "NBA"
+      ],
+      "market_types": [
+        "props"
+      ],
+      "access": "unknown",
+      "output_format": [
+        "site"
+      ],
+      "methodology": "Named in prior briefs as a props destination (AlphaSI). A stable public model URL and ledger were not confirmed on 2026-11-28.",
+      "unique_edge": "Placeholder to avoid dropping a previously mentioned source; do not treat as verified.",
+      "track_record": {
+        "summary": "No ledger or stable methodology page copied. Unverified.",
+        "metrics": [],
+        "sample_size": null,
+        "source_url": null,
+        "date_seen": "2026-11-28",
+        "verification": "unverified"
+      },
+      "scrapeability": "unknown",
+      "already_in_our_pipeline": false,
+      "priority_tier": "C",
+      "notes": "",
+      "category": "model"
+    },
+    {
+      "id": "the-odds-api",
+      "name": "The Odds API",
+      "handles": [],
+      "url": "https://the-odds-api.com/",
+      "github_url": null,
+      "sports": [
+        "NFL",
+        "NBA",
+        "NHL",
+        "CFB",
+        "CBB"
+      ],
+      "market_types": [
+        "sides",
+        "totals",
+        "props"
+      ],
+      "access": "freemium (API key, rate limits)",
+      "output_format": [
+        "API"
+      ],
+      "methodology": "Multi-book odds snapshot API (spreads, totals, moneylines, some props). Not a prediction model. Needed for CLV and market-implied probabilities.",
+      "unique_edge": "The practical way to store opens/closes for a walk-forward CLV test.",
+      "track_record": {
+        "summary": "Market data, not a model.",
+        "metrics": [],
+        "sample_size": null,
+        "source_url": "https://the-odds-api.com/",
+        "date_seen": "2026-11-28",
+        "verification": "n/a (data/model platform)"
+      },
+      "scrapeability": "works (API key)",
+      "already_in_our_pipeline": false,
+      "priority_tier": "A",
+      "category": "market_data",
+      "notes": ""
+    },
+    {
+      "id": "odds-api-io-etc",
+      "name": "DraftKings / ESPN / public books (line sources)",
+      "handles": [],
+      "url": "https://sportsbook.draftkings.com/",
+      "github_url": null,
+      "sports": [
+        "NFL",
+        "NBA",
+        "NHL",
+        "CFB",
+        "CBB"
+      ],
+      "market_types": [
+        "sides",
+        "totals",
+        "props"
+      ],
+      "access": "free (public board)",
+      "output_format": [
+        "site",
+        "internal APIs"
+      ],
+      "methodology": "Sportsbook prices. We already pull DK NFL boards in nfl-models (rotowire_dk / DK endpoints). Lines are the target, not a model.",
+      "unique_edge": "The comparison price for every model pick.",
+      "track_record": {
+        "summary": "Market, not a model.",
+        "metrics": [],
+        "sample_size": null,
+        "source_url": "https://sportsbook.draftkings.com/",
+        "date_seen": "2026-11-28",
+        "verification": "n/a (data/model platform)"
+      },
+      "scrapeability": "works (DK board fetcher in nfl-models; other books vary)",
+      "already_in_our_pipeline": true,
+      "priority_tier": "A",
+      "category": "market_data",
+      "notes": ""
+    },
+    {
+      "id": "sebastian-nfl-engine",
+      "name": "sebastianBP26 nfl_probability_engine",
+      "handles": [],
+      "url": "https://github.com/sebastianBP26/nfl_probability_engine",
+      "github_url": "https://github.com/sebastianBP26/nfl_probability_engine",
+      "sports": [
+        "NFL"
+      ],
+      "market_types": [
+        "sides"
+      ],
+      "access": "free",
+      "output_format": [
+        "GitHub"
+      ],
+      "methodology": "Open NFL win-probability / engine repo (10 stars, pushed 2026-11-24). Inspect the repo for the exact technique before citing it as Elo vs ML.",
+      "unique_edge": "Recent public engine to read alongside josh-silverman. Small community project — not a published betting ledger.",
+      "track_record": {
+        "summary": "No betting ATS/CLV ledger in this pass. n/a as a public record.",
+        "metrics": [],
+        "sample_size": null,
+        "source_url": "https://github.com/sebastianBP26/nfl_probability_engine",
+        "date_seen": "2026-11-28",
+        "verification": "n/a (data/model platform)"
+      },
+      "scrapeability": "works (GitHub)",
+      "already_in_our_pipeline": false,
+      "priority_tier": "B",
+      "notes": "",
+      "category": "model"
+    },
+    {
+      "id": "mcmacdonald-xg",
+      "name": "mcmacdonald/expected-goals-models",
+      "handles": [],
+      "url": "https://github.com/mcmacdonald/expected-goals-models",
+      "github_url": "https://github.com/mcmacdonald/expected-goals-models",
+      "sports": [
+        "NHL"
+      ],
+      "market_types": [
+        "sides"
+      ],
+      "access": "free",
+      "output_format": [
+        "GitHub"
+      ],
+      "methodology": "Open expected-goals model implementations (0 stars, pushed 2026-03-10). Educational xG code.",
+      "unique_edge": "Readable xG code to compare with MoneyPuck's closed GBM.",
+      "track_record": {
+        "summary": "Research repo, not a betting ledger.",
+        "metrics": [],
+        "sample_size": null,
+        "source_url": "https://github.com/mcmacdonald/expected-goals-models",
+        "date_seen": "2026-11-28",
+        "verification": "n/a (data/model platform)"
+      },
+      "scrapeability": "works (GitHub)",
+      "already_in_our_pipeline": false,
+      "priority_tier": "C",
+      "category": "data_platform",
+      "notes": ""
+    },
+    {
+      "id": "oddsjam",
+      "name": "OddsJam",
+      "handles": [
+        "OddsJam"
+      ],
+      "url": "https://oddsjam.com/",
+      "github_url": null,
+      "sports": [
+        "NFL",
+        "NBA",
+        "NHL",
+        "CFB",
+        "CBB"
+      ],
+      "market_types": [
+        "sides",
+        "totals",
+        "props"
+      ],
+      "access": "paid",
+      "output_format": [
+        "site",
+        "API"
+      ],
+      "methodology": "Cross-book +EV / line-shopping and positive-EV screens. Market aggregation, not an independent projection model.",
+      "unique_edge": "Excluded from the model pipeline by standing workflow. Useful conceptually for CLV/line shopping, not as a 'model' to clone.",
+      "track_record": {
+        "summary": "Aggregator — excluded. Any marketing ROI is a function of line shopping and holds, not a proprietary forecast. Not copied.",
+        "metrics": [],
+        "sample_size": null,
+        "source_url": "https://oddsjam.com/",
+        "date_seen": "2026-11-28",
+        "verification": "aggregator - excluded"
+      },
+      "scrapeability": "403 / paywall",
+      "already_in_our_pipeline": false,
+      "priority_tier": "excluded",
+      "category": "aggregator_excluded",
+      "notes": ""
+    },
+    {
+      "id": "pba-style",
+      "name": "PBA-style / other +EV aggregator screens",
+      "handles": [],
+      "url": null,
+      "github_url": null,
+      "sports": [
+        "NFL",
+        "NBA",
+        "NHL",
+        "CFB",
+        "CBB"
+      ],
+      "market_types": [
+        "sides",
+        "totals",
+        "props"
+      ],
+      "access": "paid / various",
+      "output_format": [
+        "site",
+        "app"
+      ],
+      "methodology": "Positive-EV / middle / arbitrage scanners that compare books rather than project a fair line from sports data. Includes tools in the same class as OddsJam even when branded differently.",
+      "unique_edge": "Excluded. Do not ingest as model-backed projections.",
+      "track_record": {
+        "summary": "Aggregator — excluded. No model record.",
+        "metrics": [],
+        "sample_size": null,
+        "source_url": null,
+        "date_seen": "2026-11-28",
+        "verification": "aggregator - excluded"
+      },
+      "scrapeability": "n/a",
+      "already_in_our_pipeline": false,
+      "priority_tier": "excluded",
+      "category": "aggregator_excluded",
+      "notes": ""
+    },
+    {
+      "id": "nba-api",
+      "name": "nba_api (swar)",
+      "handles": [],
+      "url": "https://github.com/swar/nba_api",
+      "github_url": "https://github.com/swar/nba_api",
+      "sports": [
+        "NBA"
+      ],
+      "market_types": [],
+      "access": "free",
+      "output_format": [
+        "Python package"
+      ],
+      "methodology": "Community Python client for stats.nba.com and related NBA endpoints (box, PBP, tracking when available). Data client, not a prediction model.",
+      "unique_edge": "The usual Python path onto official NBA stats. Cloud IPs are often blocked; pair with hoopR dumps.",
+      "track_record": {
+        "summary": "Client library, not a betting model.",
+        "metrics": [],
+        "sample_size": null,
+        "source_url": "https://github.com/swar/nba_api",
+        "date_seen": "2026-11-28",
+        "verification": "n/a (data/model platform)"
+      },
+      "scrapeability": "works locally; often blocked from cloud IPs",
+      "already_in_our_pipeline": false,
+      "priority_tier": "A",
+      "category": "data_platform",
+      "notes": ""
+    },
+    {
+      "id": "nfldata",
+      "name": "nflverse/nfldata",
+      "handles": [],
+      "url": "https://github.com/nflverse/nfldata",
+      "github_url": "https://github.com/nflverse/nfldata",
+      "sports": [
+        "NFL"
+      ],
+      "market_types": [],
+      "access": "free",
+      "output_format": [
+        "GitHub data"
+      ],
+      "methodology": "Companion nflverse data/code repo (actively pushed). Related to the nflverse-data release pipeline.",
+      "unique_edge": "Supporting data/code next to nflverse-data releases.",
+      "track_record": {
+        "summary": "Data repo, not a prediction model.",
+        "metrics": [],
+        "sample_size": null,
+        "source_url": "https://github.com/nflverse/nfldata",
+        "date_seen": "2026-11-28",
+        "verification": "n/a (data/model platform)"
+      },
+      "scrapeability": "works (GitHub)",
+      "already_in_our_pipeline": false,
+      "priority_tier": "B",
+      "category": "data_platform",
+      "notes": ""
+    }
+  ],
+  "github_repos": [
+    {
+      "full_name": "fivethirtyeight/data",
+      "html_url": "https://github.com/fivethirtyeight/data",
+      "description": "Data and code behind the articles and graphics at FiveThirtyEight",
+      "stars": 17505,
+      "forks": 11038,
+      "language": "Jupyter Notebook",
+      "pushed_at": "2025-02-25T19:40:33Z",
+      "updated_at": "2026-11-28T23:36:23Z",
+      "archived": false,
+      "topics": [
+        "data"
+      ],
+      "license": "CC-BY-4.0",
+      "implements": "Historical 538 sports model outputs: NFL Elo, NBA RAPTOR, soccer SPI, etc. Site is defunct.",
+      "pushed_at_et": "2025-02-25 2:40 PM ET",
+      "updated_at_et": "2026-11-28 6:36 PM ET"
+    },
+    {
+      "full_name": "swar/nba_api",
+      "html_url": "https://github.com/swar/nba_api",
+      "description": "An API Client package to access the APIs for NBA.com",
+      "stars": 3907,
+      "forks": 729,
+      "language": "Python",
+      "pushed_at": "2026-11-25T04:14:49Z",
+      "updated_at": "2026-11-28T08:40:08Z",
+      "archived": false,
+      "topics": [
+        "analysis",
+        "api-client",
+        "basketball-stats",
+        "endpoint-analysis",
+        "http-client",
+        "jupyter-notebooks",
+        "nba",
+        "nba-api",
+        "nba-stats",
+        "nba-stats-api",
+        "python",
+        "python3",
+        "sports-stats",
+        "stats"
+      ],
+      "license": "MIT",
+      "implements": "Python client for stats.nba.com endpoints (box, PBP, tracking when available).",
+      "pushed_at_et": "2026-11-24 11:14 PM ET",
+      "updated_at_et": "2026-11-28 3:40 AM ET"
+    },
+    {
+      "full_name": "nflverse/nflfastR",
+      "html_url": "https://github.com/nflverse/nflfastR",
+      "description": "A Set of Functions to Efficiently Scrape NFL Play by Play Data",
+      "stars": 559,
+      "forks": 73,
+      "language": "R",
+      "pushed_at": "2026-11-28T19:07:57Z",
+      "updated_at": "2026-11-26T13:13:34Z",
+      "archived": false,
+      "topics": [
+        "american-football",
+        "cran",
+        "cran-r",
+        "football-data",
+        "nfl",
+        "nflstats",
+        "nflverse",
+        "r",
+        "r-package",
+        "sports-analytics"
+      ],
+      "license": "NOASSERTION",
+      "implements": "NFL play-by-play scrape plus EPA, win probability, completion probability, and expected YAC models.",
+      "pushed_at_et": "2026-11-28 2:07 PM ET",
+      "updated_at_et": "2026-11-26 8:13 AM ET"
+    },
+    {
+      "full_name": "maksimhorowitz/nflscrapR",
+      "html_url": "https://github.com/maksimhorowitz/nflscrapR",
+      "description": "R Package for Scraping and Aggregating NFL Data",
+      "stars": 558,
+      "forks": 138,
+      "language": "R",
+      "pushed_at": "2020-04-03T01:25:37Z",
+      "updated_at": "2026-11-20T01:17:48Z",
+      "archived": false,
+      "topics": [],
+      "license": null,
+      "implements": "Legacy NFL PBP scraper; predecessor to nflfastR (last push 2020).",
+      "pushed_at_et": "2020-04-02 9:25 PM ET",
+      "updated_at_et": "2026-11-19 8:17 PM ET"
+    },
+    {
+      "full_name": "nflverse/nflverse-data",
+      "html_url": "https://github.com/nflverse/nflverse-data",
+      "description": "Automated nflverse data repository",
+      "stars": 452,
+      "forks": 54,
+      "language": "R",
+      "pushed_at": "2026-11-28T11:12:36Z",
+      "updated_at": "2026-11-28T20:58:40Z",
+      "archived": false,
+      "topics": [],
+      "license": "CC-BY-4.0",
+      "implements": "Automated parquet/CSV/RDS releases of nflverse tables, including historical closing lines.",
+      "pushed_at_et": "2026-11-28 6:12 AM ET",
+      "updated_at_et": "2026-11-28 3:58 PM ET"
+    },
+    {
+      "full_name": "ryurko/nflscrapR-data",
+      "html_url": "https://github.com/ryurko/nflscrapR-data",
+      "description": "Data files (.csv) accessed with nflscrapR and summarized at the player-level",
+      "stars": 389,
+      "forks": 206,
+      "language": "HTML",
+      "pushed_at": "2020-03-02T23:41:43Z",
+      "updated_at": "2026-11-20T01:17:43Z",
+      "archived": false,
+      "topics": [],
+      "license": null,
+      "implements": "Legacy nflscrapR data dumps (superseded by nflverse-data).",
+      "pushed_at_et": "2020-03-02 6:41 PM ET",
+      "updated_at_et": "2026-11-19 8:17 PM ET"
+    },
+    {
+      "full_name": "nflverse/nfldata",
+      "html_url": "https://github.com/nflverse/nfldata",
+      "description": "NFL Data (by Lee Sharpe)",
+      "stars": 380,
+      "forks": 86,
+      "language": "R",
+      "pushed_at": "2026-11-28T23:45:20Z",
+      "updated_at": "2026-11-28T20:28:28Z",
+      "archived": false,
+      "topics": [],
+      "license": null,
+      "implements": "Companion nflverse data/code repository (actively maintained).",
+      "pushed_at_et": "2026-11-28 6:45 PM ET",
+      "updated_at_et": "2026-11-28 3:28 PM ET"
+    },
+    {
+      "full_name": "nflverse/nflreadpy",
+      "html_url": "https://github.com/nflverse/nflreadpy",
+      "description": "python port of nflreadr package for loading nflverse data",
+      "stars": 253,
+      "forks": 39,
+      "language": "Python",
+      "pushed_at": "2026-10-30T20:57:20Z",
+      "updated_at": "2026-11-24T05:10:08Z",
+      "archived": false,
+      "topics": [
+        "nfl",
+        "nfl-analytics",
+        "nflverse",
+        "python",
+        "sports-analytics"
+      ],
+      "license": "MIT",
+      "implements": "Python port of nflreadr — the usual Python path onto nflverse tables.",
+      "pushed_at_et": "2026-10-30 4:57 PM ET",
+      "updated_at_et": "2026-11-24 12:10 AM ET"
+    },
+    {
+      "full_name": "lbenz730/ncaahoopR",
+      "html_url": "https://github.com/lbenz730/ncaahoopR",
+      "description": "An R package for working with NCAA Basketball Play-by-Play Data",
+      "stars": 232,
+      "forks": 59,
+      "language": "R",
+      "pushed_at": "2026-02-08T18:27:21Z",
+      "updated_at": "2026-11-15T19:38:10Z",
+      "archived": false,
+      "topics": [
+        "basketball",
+        "college-basketball",
+        "espn",
+        "rstats",
+        "sports"
+      ],
+      "license": "MIT",
+      "implements": "ESPN NCAAB play-by-play and box client (Luke Benz).",
+      "pushed_at_et": "2026-02-08 1:27 PM ET",
+      "updated_at_et": "2026-11-15 2:38 PM ET"
+    },
+    {
+      "full_name": "CFBD/cfbd-python",
+      "html_url": "https://github.com/CFBD/cfbd-python",
+      "description": "Python wrapper for the CFBD API",
+      "stars": 222,
+      "forks": 41,
+      "language": "Python",
+      "pushed_at": "2026-11-14T15:16:36Z",
+      "updated_at": "2026-11-01T22:14:42Z",
+      "archived": false,
+      "topics": [
+        "cfb",
+        "cfb-analytics",
+        "college-football",
+        "sports-analytics",
+        "sports-data"
+      ],
+      "license": null,
+      "implements": "Official Python client for the CollegeFootballData API (games, PBP, lines, SP+).",
+      "pushed_at_et": "2026-11-14 10:16 AM ET",
+      "updated_at_et": "2026-11-01 5:14 PM ET"
+    },
+    {
+      "full_name": "sportsdataverse/hoopR",
+      "html_url": "https://github.com/sportsdataverse/hoopR",
+      "description": "An R package to quickly obtain clean and tidy men's basketball play by play data.",
+      "stars": 158,
+      "forks": 28,
+      "language": "R",
+      "pushed_at": "2026-11-28T15:34:58Z",
+      "updated_at": "2026-11-27T08:14:19Z",
+      "archived": false,
+      "topics": [
+        "basketball",
+        "college-basketball",
+        "espn",
+        "kenpom",
+        "nba",
+        "nba-analytics",
+        "nba-api",
+        "nba-data",
+        "nba-statistics",
+        "nba-stats",
+        "nba-stats-api",
+        "ncaa",
+        "ncaa-basketball",
+        "ncaa-bracket",
+        "ncaa-players",
+        "ncaa-ratings",
+        "ncaam",
+        "r",
+        "sportsdataverse"
+      ],
+      "license": "NOASSERTION",
+      "implements": "Men's basketball (NBA + NCAAB) PBP and box dumps in R.",
+      "pushed_at_et": "2026-11-28 10:34 AM ET",
+      "updated_at_et": "2026-11-27 3:14 AM ET"
+    },
+    {
+      "full_name": "nflverse/nflreadr",
+      "html_url": "https://github.com/nflverse/nflreadr",
+      "description": "Efficiently download nflverse data",
+      "stars": 117,
+      "forks": 20,
+      "language": "R",
+      "pushed_at": "2026-11-28T11:35:41Z",
+      "updated_at": "2026-11-12T21:25:42Z",
+      "archived": false,
+      "topics": [
+        "cran",
+        "nfl",
+        "nflfastr",
+        "nflverse",
+        "r",
+        "r-package",
+        "sports-data"
+      ],
+      "license": "NOASSERTION",
+      "implements": "R client for nflverse-data releases (PBP, schedules with closing lines, rosters, NGS).",
+      "pushed_at_et": "2026-11-28 6:35 AM ET",
+      "updated_at_et": "2026-11-12 4:25 PM ET"
+    },
+    {
+      "full_name": "sportsdataverse/cfbfastR",
+      "html_url": "https://github.com/sportsdataverse/cfbfastR",
+      "description": "An R package to quickly obtain clean and tidy college football play by play data",
+      "stars": 114,
+      "forks": 17,
+      "language": "R",
+      "pushed_at": "2026-11-28T15:35:15Z",
+      "updated_at": "2026-11-11T14:56:24Z",
+      "archived": false,
+      "topics": [
+        "cfb-data",
+        "college-football",
+        "college-football-players",
+        "collegefootballdata-api",
+        "espn",
+        "football",
+        "football-api",
+        "football-data",
+        "football-scores",
+        "footballdata",
+        "ncaaf",
+        "r",
+        "rstats",
+        "sports",
+        "sports-analytics",
+        "sports-betting",
+        "sports-data",
+        "sports-stats",
+        "sportsanalytics",
+        "sportsdataverse"
+      ],
+      "license": "NOASSERTION",
+      "implements": "College football PBP, EPA/PPA, and CFBD wrappers in R.",
+      "pushed_at_et": "2026-11-28 10:35 AM ET",
+      "updated_at_et": "2026-11-11 9:56 AM ET"
+    },
+    {
+      "full_name": "danmorse314/hockeyR",
+      "html_url": "https://github.com/danmorse314/hockeyR",
+      "description": "Collect and Clean Hockey Stats",
+      "stars": 54,
+      "forks": 9,
+      "language": "R",
+      "pushed_at": "2024-03-15T03:17:54Z",
+      "updated_at": "2026-07-13T16:25:07Z",
+      "archived": false,
+      "topics": [
+        "hockey",
+        "nhl",
+        "nhl-data",
+        "web-scraping"
+      ],
+      "license": "NOASSERTION",
+      "implements": "NHL data package plus package xG models (hockeyR-models).",
+      "pushed_at_et": "2024-03-14 11:17 PM ET",
+      "updated_at_et": "2026-07-13 12:25 PM ET"
+    },
+    {
+      "full_name": "sportsdataverse/wehoop",
+      "html_url": "https://github.com/sportsdataverse/wehoop",
+      "description": "An R package to quickly obtain clean and tidy women's basketball play by play data.",
+      "stars": 52,
+      "forks": 7,
+      "language": "R",
+      "pushed_at": "2026-11-28T15:28:12Z",
+      "updated_at": "2026-11-21T14:26:19Z",
+      "archived": false,
+      "topics": [
+        "college-basketball",
+        "espn",
+        "espn-stats",
+        "ncaa",
+        "ncaa-basketball",
+        "professional-basketball-data",
+        "r",
+        "rstats",
+        "sportsdataverse",
+        "wnba",
+        "wnba-players",
+        "wnba-stats",
+        "womens-basketball"
+      ],
+      "license": "NOASSERTION",
+      "implements": "Women's basketball PBP client in R (out of the five-sport focus but listed for completeness).",
+      "pushed_at_et": "2026-11-28 10:28 AM ET",
+      "updated_at_et": "2026-11-21 9:26 AM ET"
+    },
+    {
+      "full_name": "ryurko/nflscrapR-models",
+      "html_url": "https://github.com/ryurko/nflscrapR-models",
+      "description": "Code to build and test the expected points and win probability models in nflscrapR",
+      "stars": 40,
+      "forks": 10,
+      "language": "R",
+      "pushed_at": "2018-09-18T20:13:41Z",
+      "updated_at": "2026-11-15T19:38:04Z",
+      "archived": false,
+      "topics": [],
+      "license": null,
+      "implements": "Original EPA/WP model code accompanying the Yurko/Ventura/Horowitz work.",
+      "pushed_at_et": "2018-09-18 4:13 PM ET",
+      "updated_at_et": "2026-11-15 2:38 PM ET"
+    },
+    {
+      "full_name": "sportsdataverse/fastRhockey",
+      "html_url": "https://github.com/sportsdataverse/fastRhockey",
+      "description": "Tidy hockey data for R: NHL, PWHL, AHL and CHL, 13 European leagues and NCAA college hockey. Live scrapers, release loaders and xG.",
+      "stars": 39,
+      "forks": 2,
+      "language": "R",
+      "pushed_at": "2026-11-28T15:27:33Z",
+      "updated_at": "2026-11-22T23:28:10Z",
+      "archived": false,
+      "topics": [
+        "ahl",
+        "chl",
+        "espn",
+        "hockey",
+        "hockey-analytics",
+        "khl",
+        "ncaa",
+        "nhl",
+        "phf",
+        "pwhl",
+        "r",
+        "r-package",
+        "rstats",
+        "shl",
+        "sportsdataverse"
+      ],
+      "license": "NOASSERTION",
+      "implements": "Tidy hockey PBP/box for NHL and other leagues.",
+      "pushed_at_et": "2026-11-28 10:27 AM ET",
+      "updated_at_et": "2026-11-22 6:28 PM ET"
+    },
+    {
+      "full_name": "ryurko/nflWAR",
+      "html_url": "https://github.com/ryurko/nflWAR",
+      "description": "An R package to compute WAR for offensive players using nflscrapR",
+      "stars": 37,
+      "forks": 5,
+      "language": "R",
+      "pushed_at": "2018-09-18T20:14:54Z",
+      "updated_at": "2026-11-15T19:38:05Z",
+      "archived": false,
+      "topics": [],
+      "license": null,
+      "implements": "Offensive WAR attempt on nflscrapR (2018). Historical methods paper companion.",
+      "pushed_at_et": "2018-09-18 4:14 PM ET",
+      "updated_at_et": "2026-11-15 2:38 PM ET"
+    },
+    {
+      "full_name": "nflverse/nflseedR",
+      "html_url": "https://github.com/nflverse/nflseedR",
+      "description": "Functions to Efficiently Simulate and Evaluate NFL Seasons",
+      "stars": 36,
+      "forks": 8,
+      "language": "R",
+      "pushed_at": "2026-11-16T11:52:19Z",
+      "updated_at": "2026-11-24T03:02:16Z",
+      "archived": false,
+      "topics": [
+        "cran",
+        "football-simulation",
+        "nfl",
+        "season-simulations"
+      ],
+      "license": "NOASSERTION",
+      "implements": "Season and playoff Monte Carlo given team-strength / game-probability inputs.",
+      "pushed_at_et": "2026-11-16 6:52 AM ET",
+      "updated_at_et": "2026-11-23 10:02 PM ET"
+    },
+    {
+      "full_name": "nflverse/nflplotR",
+      "html_url": "https://github.com/nflverse/nflplotR",
+      "description": "A set of functions to visualize National Football League analysis in 'ggplot2'",
+      "stars": 26,
+      "forks": 5,
+      "language": "R",
+      "pushed_at": "2026-11-20T13:16:24Z",
+      "updated_at": "2026-11-09T22:10:32Z",
+      "archived": false,
+      "topics": [
+        "cran",
+        "cran-r",
+        "nfl",
+        "nflfastr",
+        "nflstats",
+        "nflverse",
+        "r-package",
+        "sports-analytics",
+        "sportsanalytics"
+      ],
+      "license": "NOASSERTION",
+      "implements": "ggplot2 helpers for NFL analysis plots. Not a prediction model.",
+      "pushed_at_et": "2026-11-20 8:16 AM ET",
+      "updated_at_et": "2026-11-09 5:10 PM ET"
+    },
+    {
+      "full_name": "nflverse/nfl4th",
+      "html_url": "https://github.com/nflverse/nfl4th",
+      "description": "NFL 4th down decision calculator",
+      "stars": 25,
+      "forks": 7,
+      "language": "R",
+      "pushed_at": "2026-11-28T13:48:46Z",
+      "updated_at": "2026-10-22T18:43:20Z",
+      "archived": false,
+      "topics": [
+        "cran",
+        "nfl",
+        "nfl-analytics",
+        "nflfastr"
+      ],
+      "license": "NOASSERTION",
+      "implements": "Fourth-down and two-point decision model on nflfastR WP/EP (Baldwin et al.).",
+      "pushed_at_et": "2026-11-28 8:48 AM ET",
+      "updated_at_et": "2026-10-22 2:43 PM ET"
+    },
+    {
+      "full_name": "sebastianBP26/nfl_probability_engine",
+      "html_url": "https://github.com/sebastianBP26/nfl_probability_engine",
+      "description": "This project focus in build a tool which helps you to forecast results of the NFL games in a regular season. ",
+      "stars": 10,
+      "forks": 2,
+      "language": "Jupyter Notebook",
+      "pushed_at": "2026-11-24T21:34:32Z",
+      "updated_at": "2026-11-26T05:43:47Z",
+      "archived": false,
+      "topics": [],
+      "license": null,
+      "implements": "Small open NFL result-forecasting engine (inspect before citing a technique).",
+      "pushed_at_et": "2026-11-24 4:34 PM ET",
+      "updated_at_et": "2026-11-26 12:43 AM ET"
+    },
+    {
+      "full_name": "guga31bb/nflfastR",
+      "html_url": "https://github.com/guga31bb/nflfastR",
+      "description": "A set of functions to efficiently scrape NFL play-by-play and roster data",
+      "stars": 3,
+      "forks": 0,
+      "language": null,
+      "pushed_at": "2020-04-28T12:32:36Z",
+      "updated_at": "2022-11-09T19:17:46Z",
+      "archived": false,
+      "topics": [],
+      "license": "NOASSERTION",
+      "implements": "Historical fork/early nflfastR (Ben Baldwin). Use nflverse/nflfastR.",
+      "pushed_at_et": "2020-04-28 8:32 AM ET",
+      "updated_at_et": "2022-11-09 2:17 PM ET"
+    },
+    {
+      "full_name": "nflverse/gsisdecoder",
+      "html_url": "https://github.com/nflverse/gsisdecoder",
+      "description": "High Efficient Functions to Decode NFL Player IDs",
+      "stars": 2,
+      "forks": 0,
+      "language": "C++",
+      "pushed_at": "2021-06-30T16:04:10Z",
+      "updated_at": "2026-06-30T19:57:15Z",
+      "archived": false,
+      "topics": [
+        "cran",
+        "nfl",
+        "nflfastr"
+      ],
+      "license": "NOASSERTION",
+      "implements": "Utility to decode NFL GSIS player IDs. Not a prediction model.",
+      "pushed_at_et": "2021-06-30 12:04 PM ET",
+      "updated_at_et": "2026-06-30 3:57 PM ET"
+    },
+    {
+      "full_name": "josh-silverman/nfl-ats-predictor",
+      "html_url": "https://github.com/josh-silverman/nfl-ats-predictor",
+      "description": "NFL win-probability model (Elo) with walk-forward validation and a locked live 2026 ledger. Started as an against-the-spread study.",
+      "stars": 0,
+      "forks": 0,
+      "language": "Python",
+      "pushed_at": "2026-11-28T21:08:08Z",
+      "updated_at": "2026-11-11T22:05:05Z",
+      "archived": false,
+      "topics": [],
+      "license": null,
+      "implements": "Leakage-safe Elo + starting-QB NFL win model, walk-forward 2019-2025, locked live 2026 ledger that trails the market.",
+      "pushed_at_et": "2026-11-28 4:08 PM ET",
+      "updated_at_et": "2026-11-11 5:05 PM ET"
+    },
+    {
+      "full_name": "mcmacdonald/expected-goals-models",
+      "html_url": "https://github.com/mcmacdonald/expected-goals-models",
+      "description": ".R code for replications of expected goals",
+      "stars": 0,
+      "forks": 0,
+      "language": "R",
+      "pushed_at": "2026-03-10T23:47:52Z",
+      "updated_at": "2026-03-10T23:47:55Z",
+      "archived": false,
+      "topics": [],
+      "license": null,
+      "implements": "Educational replications of hockey expected-goals models in R.",
+      "pushed_at_et": "2026-03-10 7:47 PM ET",
+      "updated_at_et": "2026-03-10 7:47 PM ET"
+    }
+  ]
+}

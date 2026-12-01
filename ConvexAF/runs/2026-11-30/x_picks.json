@@ -1,0 +1,252 @@
+[
+ {
+  "pick": "CAR +3.5",
+  "account": "GetMispriced*",
+  "url": "https://x.com/GetMispriced/status/2127496609143619909",
+  "posted_et": "3:14 PM",
+  "stated_edge": "model spread under 3; +3.5 & ML",
+  "matches_models": "YES: 7/10 models CAR +3.5 (nfelo 62.0% cover, Sam CAR +3)",
+  "tier": "uncatalogued",
+  "under_5h": true
+ },
+ {
+  "pick": "CAR +3.5",
+  "account": "CGSEDGEMODEL*",
+  "url": "https://x.com/CGSEDGEMODEL/status/2127470501337719275",
+  "posted_et": "1:31 PM",
+  "stated_edge": "59.9% cover; CAR 22-TB 22",
+  "matches_models": "YES: 7/10 models CAR +3.5 (nfelo 62.0% cover, Sam CAR +3)",
+  "tier": "uncatalogued",
+  "under_5h": true
+ },
+ {
+  "pick": "CAR +3.5",
+  "account": "betkings24com*",
+  "url": "https://x.com/betkings24com/status/2127445904529457477",
+  "posted_et": "11:53 AM",
+  "stated_edge": "model CAR -2.0, edge 1.5",
+  "matches_models": "YES: 7/10 models CAR +3.5 (nfelo 62.0% cover, Sam CAR +3)",
+  "tier": "uncatalogued",
+  "under_5h": true
+ },
+ {
+  "pick": "CAR +3.5",
+  "account": "grokbotats*",
+  "url": "https://x.com/grokbotats/status/2127445713151725864",
+  "posted_et": "11:52 AM",
+  "stated_edge": "50.6% cover (thin); 49-34 ATS claimed",
+  "matches_models": "YES: 7/10 models CAR +3.5 (nfelo 62.0% cover, Sam CAR +3)",
+  "tier": "uncatalogued",
+  "under_5h": true
+ },
+ {
+  "pick": "TB -3 / -3.5",
+  "account": "ActionNetworkHQ",
+  "url": "https://x.com/ActionNetworkHQ/status/2127489521357123924",
+  "posted_et": "2:46 PM",
+  "stated_edge": "analyst best bet TB -3 (no model)",
+  "matches_models": "NO: 3/10 models TB (FPI, ClosingLine, Dimers)",
+  "tier": "catalog",
+  "under_5h": true
+ },
+ {
+  "pick": "TB -3 / -3.5",
+  "account": "SportsLine",
+  "url": "https://x.com/SportsLine/status/2127471710379057393",
+  "posted_et": "1:35 PM",
+  "stated_edge": "'model thinks Bucs cover -3.5' (paywalled number)",
+  "matches_models": "NO: 3/10 models TB (FPI, ClosingLine, Dimers)",
+  "tier": "catalog",
+  "under_5h": true
+ },
+ {
+  "pick": "TB -3 / -3.5",
+  "account": "PropSims",
+  "url": "https://x.com/PropSims/status/2127489188756934859",
+  "posted_et": "2:45 PM",
+  "stated_edge": "TB by 4.1, TB 62% (contradicts own 1:02/2:20 posts: 50/50)",
+  "matches_models": "NO: 3/10 models TB (FPI, ClosingLine, Dimers)",
+  "tier": "catalog",
+  "under_5h": true
+ },
+ {
+  "pick": "TB -3 / -3.5",
+  "account": "mykezaa*",
+  "url": "https://x.com/mykezaa/status/2127491433644867872",
+  "posted_et": "2:54 PM",
+  "stated_edge": "model: TB ML, TB -3.5, Under",
+  "matches_models": "NO: 3/10 models TB (FPI, ClosingLine, Dimers)",
+  "tier": "uncatalogued",
+  "under_5h": true
+ },
+ {
+  "pick": "Over 43.5",
+  "account": "PropSims",
+  "url": "https://x.com/PropSims/status/2127489188756934859",
+  "posted_et": "2:45 PM",
+  "stated_edge": "total 45.7 vs 43.5 (earlier posts 50/50)",
+  "matches_models": "LEAN: 4 over/1 under but avg P(over) .514 < .533 implied -> pass",
+  "tier": "catalog",
+  "under_5h": true
+ },
+ {
+  "pick": "Under 43.5",
+  "account": "mykezaa*",
+  "url": "https://x.com/mykezaa/status/2127491433644867872",
+  "posted_et": "2:54 PM",
+  "stated_edge": "model under",
+  "matches_models": "minority -> pass",
+  "tier": "uncatalogued",
+  "under_5h": true
+ },
+ {
+  "pick": "Hubbard ATD",
+  "account": "MySpariEdge",
+  "url": "https://x.com/MySpariEdge/status/2127477767461642748",
+  "posted_et": "2:00 PM",
+  "stated_edge": "58.3% model",
+  "matches_models": "YES: 5 models avg .540 vs .500 (+100)",
+  "tier": "catalog",
+  "under_5h": true
+ },
+ {
+  "pick": "Hubbard ATD",
+  "account": "Prediction_Eng",
+  "url": "https://x.com/Prediction_Eng/status/2127422224030154893",
+  "posted_et": "10:19 AM",
+  "stated_edge": "53.6% model",
+  "matches_models": "YES",
+  "tier": "catalog",
+  "under_5h": false
+ },
+ {
+  "pick": "Irving ATD / 2+ TD",
+  "account": "ActionNetworkHQ",
+  "url": "https://x.com/ActionNetworkHQ/status/2127460565912297915",
+  "posted_et": "12:51 PM",
+  "stated_edge": "analyst: Irving 2+ TDs",
+  "matches_models": "NO edge: ATD avg .578 vs .600 implied (-150) -> pass",
+  "tier": "catalog",
+  "under_5h": true
+ },
+ {
+  "pick": "Irving ATD / 2+ TD",
+  "account": "MySpariEdge",
+  "url": "https://x.com/MySpariEdge/status/2127477767461642748",
+  "posted_et": "2:00 PM",
+  "stated_edge": "56.5% model",
+  "matches_models": "NO edge vs -150",
+  "tier": "catalog",
+  "under_5h": true
+ },
+ {
+  "pick": "T. McMillan ATD",
+  "account": "ActionNetworkHQ",
+  "url": "https://x.com/ActionNetworkHQ/status/2127459443168231883",
+  "posted_et": "12:47 PM",
+  "stated_edge": "analyst pick; 10 RZ targets",
+  "matches_models": "NO: avg .295 vs .351 implied (+185) -> fade",
+  "tier": "catalog",
+  "under_5h": true
+ },
+ {
+  "pick": "T. McMillan ATD",
+  "account": "MySpariEdge",
+  "url": "https://x.com/MySpariEdge/status/2127477767461642748",
+  "posted_et": "2:00 PM",
+  "stated_edge": "36.4% model (only model above implied)",
+  "matches_models": "NO (PE .289)",
+  "tier": "catalog",
+  "under_5h": true
+ },
+ {
+  "pick": "Godwin rec yds over (23+/24.5)",
+  "account": "xEP_Network",
+  "url": "https://x.com/xEP_Network/status/2127471729777996030",
+  "posted_et": "1:36 PM",
+  "stated_edge": "'top graded WR prop' 23+",
+  "matches_models": "YES: 3/3 models (32.6/34.1/26); Kalshi 25+ .465 -> pending IR activation",
+  "tier": "catalog",
+  "under_5h": true
+ },
+ {
+  "pick": "Godwin rec yds over (23+/24.5)",
+  "account": "MySpariEdge",
+  "url": "https://x.com/MySpariEdge/status/2127455114667639245",
+  "posted_et": "12:30 PM",
+  "stated_edge": "15+ rec yds 11/14 vs CAR (trend)",
+  "matches_models": "YES",
+  "tier": "catalog",
+  "under_5h": true
+ },
+ {
+  "pick": "Godwin O2.5 receptions",
+  "account": "MySpariEdge",
+  "url": "https://x.com/MySpariEdge/status/2127485316529582322",
+  "posted_et": "2:30 PM",
+  "stated_edge": "8/10 games (trend); 2+ 9/10",
+  "matches_models": "YES: 3/3 models .633 vs .569",
+  "tier": "catalog",
+  "under_5h": true
+ },
+ {
+  "pick": "Metchie O7.5 rec yds",
+  "account": "MySpariEdge",
+  "url": "https://x.com/MySpariEdge/status/2127485316529582322",
+  "posted_et": "2:30 PM",
+  "stated_edge": "7/9 games (trend)",
+  "matches_models": "YES: Sasser 13.9, CL 18; .643 vs .537",
+  "tier": "catalog",
+  "under_5h": true
+ },
+ {
+  "pick": "T. McMillan O24.5 rec yds (alt; main line 55.5)",
+  "account": "MySpariEdge",
+  "url": "https://x.com/MySpariEdge/status/2127485316529582322",
+  "posted_et": "2:30 PM",
+  "stated_edge": "7/10 games (trend)",
+  "matches_models": "n/a: main line 55.5; PropSims median 54 -> no edge",
+  "tier": "catalog",
+  "under_5h": true
+ },
+ {
+  "pick": "Egbuka O35.5 rec yds",
+  "account": "xEP_Network",
+  "url": "https://x.com/xEP_Network/status/2127410327843475622",
+  "posted_et": "9:32 AM",
+  "stated_edge": "xEP likes O35.5",
+  "matches_models": "NO: PE 35.5 = line",
+  "tier": "catalog",
+  "under_5h": false
+ },
+ {
+  "pick": "Bryce Young U13.5 rush yds",
+  "account": "MySpariEdge",
+  "url": "https://x.com/MySpariEdge/status/2127433432397381673",
+  "posted_et": "11:03 AM",
+  "stated_edge": "10/10 games (trend)",
+  "matches_models": "no model number -> not used",
+  "tier": "catalog",
+  "under_5h": true
+ },
+ {
+  "pick": "Irving 19+ rush attempts",
+  "account": "MySpariEdge",
+  "url": "https://x.com/MySpariEdge/status/2127455114667639245",
+  "posted_et": "12:30 PM",
+  "stated_edge": "5/5 vs CAR (trend)",
+  "matches_models": "supports Irving volume; conflicts mildly with Irving U83.5 rush yds",
+  "tier": "catalog",
+  "under_5h": true
+ },
+ {
+  "pick": "Hubbard rush: median 73 vs 66.5 (over)",
+  "account": "PropSims",
+  "url": "https://x.com/PropSims/status/2127463308588425400",
+  "posted_et": "1:02 PM",
+  "stated_edge": "median 73, typical sim 59",
+  "matches_models": "models 5/5 over but LEG CUT (Kalshi .489, TB #1 run D)",
+  "tier": "catalog",
+  "under_5h": true
+ }
+]

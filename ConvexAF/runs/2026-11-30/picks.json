@@ -1,0 +1,289 @@
+{
+ "game_id": "CAR@TB",
+ "title": "Carolina Panthers @ Tampa Bay Buccaneers",
+ "subtitle": "Monday Night Football · Week 12 · Raymond James Stadium · ESPN",
+ "kickoff_et": "Mon Nov 30, 2026 · 8:15 PM ET",
+ "line_note": "Final-state line (7:20 PM ET): TB -3.5 / total 43.5. Sportsbook prices are the 3:16 PM ET snapshot; Kalshi/Polymarket are re-priced live at render time (see LIVE stamp).",
+ "final_state_at": "7:20 PM ET",
+ "top_slip": "B",
+ "legs": {
+  "irving_u": {
+   "kind": "prop",
+   "player": "Bucky Irving",
+   "market": "rush_yds",
+   "side": "under",
+   "label": "Bucky Irving U83.5 rush yds",
+   "kalshi": {
+    "series": "KXNFLRSHYDS",
+    "player": "Bucky Irving",
+    "strikes": [
+     80,
+     90
+    ]
+   },
+   "bear": "Irving needs 107 for 1,000; 19+ att in 5/5 vs CAR; CAR allows 4.4/carry. Kept: TB 31st in pace."
+  },
+  "mayfield_u": {
+   "kind": "prop",
+   "player": "Baker Mayfield",
+   "market": "pass_yds",
+   "side": "under",
+   "label": "Baker Mayfield U206.5 pass yds",
+   "kalshi": {
+    "series": "KXNFLPASSYDS",
+    "player": "Baker Mayfield",
+    "strikes": [
+     200,
+     225
+    ]
+   },
+   "bear": "CL projects 219 and the PropSims typical sim has 270. Run-first TB + showers; ESPN analysts also on U207.5."
+  },
+  "hubbard_atd": {
+   "kind": "prop",
+   "player": "Chuba Hubbard",
+   "market": "atd",
+   "side": "yes",
+   "label": "Chuba Hubbard anytime TD",
+   "kalshi": {
+    "series": "KXNFLTD",
+    "player": "Chuba Hubbard"
+   },
+   "bear": "TB is #1 vs the run and Kalshi (.485) sits under the book. Support: CAR allows the most RB TDs; 9 rush TDs."
+  },
+  "metchie_o": {
+   "kind": "prop",
+   "player": "John Metchie III",
+   "market": "rec_yds",
+   "side": "over",
+   "label": "John Metchie III O7.5 rec yds",
+   "kalshi": {
+    "series": "KXNFLRECYDS",
+    "player": "John Metchie III",
+    "strikes": [
+     10
+    ],
+    "proxy": "10+ ladder rung (no 8+ rung)"
+   },
+   "bear": "WR3 on low snaps; one catch decides it. Hit 7/9."
+  },
+  "car_spread": {
+   "kind": "game",
+   "label": "Panthers +3.5",
+   "price": -114,
+   "kalshi": {
+    "series": "KXNFLSPREAD",
+    "ticker": "KXNFLSPREAD-26NOV30CARTB-TB4",
+    "invert": true,
+    "desc": "1 − 'Tampa Bay wins by over 3.5'"
+   },
+   "poly": {
+    "question": "Spread: Buccaneers (-3.5)",
+    "outcome": "Panthers"
+   },
+   "bear": "Young is 1-6 vs TB with 20 sacks, and TB blitzes 43%. Thin edge."
+  },
+  "evans_o": {
+   "kind": "prop",
+   "player": "Mitchell Evans",
+   "market": "rec_yds",
+   "side": "over",
+   "label": "Mitchell Evans O9.5 rec yds",
+   "kalshi": {
+    "series": "KXNFLRECYDS",
+    "player": "Mitchell Evans",
+    "strikes": [
+     10
+    ]
+   },
+   "bear": "Final state: CAR dressed 5 TEs (Franks, Waller, Tremble active), which softens this. TB allows the 4th-most TE rec yds."
+  },
+  "gainwell_atd": {
+   "kind": "prop",
+   "player": "Kenny Gainwell",
+   "market": "atd",
+   "side": "yes",
+   "label": "Kenny Gainwell anytime TD",
+   "kalshi": {
+    "series": "KXNFLTD",
+    "player": "Kenny Gainwell"
+   },
+   "bear": "RB2; Irving gets the goal line. PE sim #2667 had a Gainwell 1-yd TD."
+  },
+  "godwin_rec": {
+   "kind": "prop",
+   "player": "Chris Godwin",
+   "market": "receptions",
+   "side": "over",
+   "label": "Chris Godwin O2.5 receptions",
+   "kalshi": {
+    "series": "KXNFLREC",
+    "player": "Chris Godwin",
+    "strikes": [
+     3
+    ]
+   },
+   "bear": "Cleared: Jalen McMillan stayed on IR (Rozeboom activated instead). Tez Johnson is active and could cut slot targets."
+  },
+  "tmcmillan_ftd": {
+   "kind": "first_td",
+   "player": "Tetairoa McMillan",
+   "label": "Tetairoa McMillan first TD",
+   "price": 1100,
+   "model": {
+    "p": 0.096,
+    "source": "dfskitchen (X, 11:17 AM ET)"
+   },
+   "kalshi": {
+    "series": "KXNFLFIRSTTD",
+    "player": "Tetairoa McMillan"
+   },
+   "bear": "Longshot. Leads CAR with 10 RZ targets."
+  }
+ },
+ "slips": [
+  {
+   "id": "A",
+   "name": "Bucs ground stall",
+   "legs": [
+    "irving_u",
+    "mayfield_u"
+   ],
+   "corr": "Both unders feed a slow, low-total script (positive correlation), so an SGP will trim the price."
+  },
+  {
+   "id": "B",
+   "name": "Chuba scores + Metchie floor",
+   "legs": [
+    "hubbard_atd",
+    "metchie_o"
+   ],
+   "corr": "Both CAR offense, mildly positive."
+  },
+  {
+   "id": "C",
+   "name": "Panthers cover + TE3",
+   "legs": [
+    "car_spread",
+    "evans_o"
+   ],
+   "corr": "Mildly positive. 5 TEs dressed softens the Evans leg."
+  },
+  {
+   "id": "D",
+   "name": "Bucs RB2 TD + Godwin floor",
+   "legs": [
+    "gainwell_atd",
+    "godwin_rec"
+   ],
+   "corr": "Mostly independent. McMillan stayed on IR, so D stands as a 2-leg slip."
+  },
+  {
+   "id": "E",
+   "name": "Hail mary",
+   "legs": [
+    "tmcmillan_ftd"
+   ],
+   "corr": "Single."
+  }
+ ],
+ "cuts": [
+  {
+   "leg": "Chuba Hubbard O65.5 rush yds",
+   "why": "Kalshi .489 vs .535 book-implied (4.6 points under), and TB's run defense is #1 (3.6 per designed run). He ran for 33 in the first meeting."
+  },
+  {
+   "leg": "Emeka Egbuka O3.5 receptions",
+   "why": "Hit only 4/8, Kalshi .495 disagrees, and target competition."
+  }
+ ],
+ "fades": [
+  {
+   "leg": "Tetairoa McMillan anytime TD (+185)",
+   "why": "Model average .295 vs .351 implied"
+  },
+  {
+   "leg": "Emeka Egbuka anytime TD (+200)",
+   "why": "Model average .277 vs .333 implied"
+  },
+  {
+   "leg": "Bucky Irving anytime TD (−150)",
+   "why": "Pass: .578 vs .600 implied"
+  },
+  {
+   "leg": "Darren Waller O28.5 rec yds",
+   "why": "Pass: thin (.529 vs Kalshi .491); dfskitchen has him at ≤8 fantasy points in 64% of sims"
+  },
+  {
+   "leg": "Game total 43.5",
+   "why": "Pass: 4 over / 1 under, but average P(over) .514 < .533 implied"
+  }
+ ],
+ "inactives": {
+  "TB": [
+   "Antoine Winfield Jr.",
+   "SirVocea Dennis",
+   "Keegan",
+   "Schrauth",
+   "Capehart",
+   "Stick"
+  ],
+  "CAR": [
+   "Bobby Okereke",
+   "Patrick Jones II",
+   "King",
+   "Wilson",
+   "Hecht",
+   "Edwards"
+  ]
+ },
+ "news": [
+  "Official inactives (7:20 PM ET final state). TB: Tez Johnson is ACTIVE. Jalen McMillan stays on IR; Rozeboom was activated instead, which clears the Godwin legs.",
+  "CAR active: Tetairoa McMillan, Feleipe Franks, Darren Waller, Mitchell Evans, Jonathon Brooks. 5 TEs dressed softens Evans O9.5.",
+  "Greg Auman (2:57 PM ET): Irving needs 107 rushing yards for 1,000.",
+  "Young is 1-6 vs the Bucs with 20 sacks (Action Network, 3:12 PM ET).",
+  "Weather: 70°F, 48% showers."
+ ],
+ "sources_used": [
+  "Armchair Logan",
+  "David Sasser",
+  "ClosingLine",
+  "DRatings",
+  "ESPN FPI + projections",
+  "Dimers",
+  "OddsShark",
+  "nfelo (game page)",
+  "Sam the Model Man (game page)",
+  "Prediction_Eng (X)",
+  "MySpariEdge (X)",
+  "dfskitchen (X)",
+  "xEP (X)",
+  "PropSims (receptions; game lines conflicted)",
+  "Sportsbook prices via RotoWire",
+  "Kalshi public API",
+  "Polymarket gamma API",
+  "Polymarket US gateway",
+  "ESPN injuries/depth/news",
+  "Greg Auman / Joe Person (X)"
+ ],
+ "sources_failed": [
+  "xEP site (404)",
+  "WhizardData (SSL)",
+  "MySpariEdge site (JS only)",
+  "PropsMadeEasy (Wix shell)",
+  "numberFire / 4for4 / FantasyLabs / FanDuel Research (no tables)",
+  "Prediction Engine site (placeholder)",
+  "Football Gold (403)",
+  "Waldman (SSL)",
+  "AlphaSI (404)",
+  "Sam's props/first-TD pages (members-only)",
+  "ESPN team-injury endpoints (404/empty)"
+ ],
+ "caveats": [
+  "Sportsbook prices are a 3:16 PM ET snapshot. Kalshi/Polymarket prices are fetched live each time this dashboard renders; 'Kalshi @ pick' shows the 3:16 PM value. In-game prices reflect the score, not pre-game edge.",
+  "Kalshi and Polymarket sit at roughly the no-vig number. On every slip, Kalshi's joint probability is at or below break-even, so prediction markets do NOT confirm the model edge.",
+  "All legs come from one game. Same-game parlay pricing will differ from the straight-multiplied odds shown.",
+  "Model % is the simple average of the listed models' probabilities, with no calibration adjustment.",
+  "Analysis only. No bets placed, nothing posted."
+ ]
+}

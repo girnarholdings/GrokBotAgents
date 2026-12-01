@@ -1,0 +1,2538 @@
+{
+ "date": "2026-11-30",
+ "game": "CAR@TB",
+ "dk_props_fetched": "3:16 PM ET",
+ "pm_fetched": "3:16 PM ET",
+ "props": [
+  {
+   "player": "Darren Waller",
+   "team": "CAR",
+   "market": "rec_yds",
+   "line": 28.5,
+   "over_odds": -110,
+   "under_odds": -111,
+   "n_models": 4,
+   "n_over": 3,
+   "n_under": 1,
+   "avg_p_over": 0.528545568438072,
+   "avg_p_yes": null,
+   "implied_over": 0.5238095238095238,
+   "implied_under": 0.5260663507109005,
+   "hit_rate": "7/10",
+   "models": [
+    {
+     "source": "sasser",
+     "value": 29.789661,
+     "p": 0.5236732845061081
+    },
+    {
+     "source": "closingline",
+     "value": 28.995001,
+     "p": 0.5082276178241343
+    },
+    {
+     "source": "espn_proj",
+     "value": 34.74958893,
+     "p": 0.6027222006454374
+    },
+    {
+     "source": "propsims",
+     "value": 27.0,
+     "p": 0.47955917077660826
+    }
+   ],
+   "kalshi_over": 0.491,
+   "kalshi_note": "interp Darren Waller: 25+ (0.555) / Darren Waller: 30+ (0.475)",
+   "novig_over": 0.49892519346517633
+  },
+  {
+   "player": "Darren Waller",
+   "team": "CAR",
+   "market": "receptions",
+   "line": 2.5,
+   "over_odds": -103,
+   "under_odds": -121,
+   "n_models": 4,
+   "n_over": 2,
+   "n_under": 2,
+   "avg_p_over": 0.49089912957510157,
+   "avg_p_yes": null,
+   "implied_over": 0.5073891625615764,
+   "implied_under": 0.5475113122171946,
+   "hit_rate": "5/10",
+   "models": [
+    {
+     "source": "sasser",
+     "value": 2.216679,
+     "p": 0.44226450419223284
+    },
+    {
+     "source": "closingline",
+     "value": 2.7055,
+     "p": 0.5510986219057894
+    },
+    {
+     "source": "espn_proj",
+     "value": 2.720466378,
+     "p": 0.5547973934183765
+    },
+    {
+     "source": "propsims",
+     "value": 2.0,
+     "p": 0.4154359987840075
+    }
+   ],
+   "kalshi_over": 0.46499999999999997,
+   "kalshi_note": "exact",
+   "novig_over": 0.4809829691924101
+  },
+  {
+   "player": "Chris Godwin",
+   "team": "TB",
+   "market": "rec_yds",
+   "line": 24.5,
+   "over_odds": -110,
+   "under_odds": -115,
+   "n_models": 3,
+   "n_over": 3,
+   "n_under": 0,
+   "avg_p_over": 0.6080550404808727,
+   "avg_p_yes": null,
+   "implied_over": 0.5238095238095238,
+   "implied_under": 0.5348837209302325,
+   "hit_rate": "7/10",
+   "models": [
+    {
+     "source": "sasser",
+     "value": 32.60243,
+     "p": 0.6454367887900667
+    },
+    {
+     "source": "closingline",
+     "value": 34.105301,
+     "p": 0.6555030796837399
+    },
+    {
+     "source": "propsims",
+     "value": 26.0,
+     "p": 0.5232252529688115
+    }
+   ],
+   "kalshi_over": 0.46499999999999997,
+   "kalshi_note": "exact",
+   "novig_over": 0.4947698744769875
+  },
+  {
+   "player": "Chris Godwin",
+   "team": "TB",
+   "market": "receptions",
+   "line": 2.5,
+   "over_odds": -132,
+   "under_odds": 104,
+   "n_models": 3,
+   "n_over": 3,
+   "n_under": 0,
+   "avg_p_over": 0.633436389956769,
+   "avg_p_yes": null,
+   "implied_over": 0.5689655172413793,
+   "implied_under": 0.49019607843137253,
+   "hit_rate": "8/10",
+   "models": [
+    {
+     "source": "sasser",
+     "value": 3.378668,
+     "p": 0.6737908579712126
+    },
+    {
+     "source": "closingline",
+     "value": 3.0819,
+     "p": 0.6419543106831018
+    },
+    {
+     "source": "propsims",
+     "value": 3.0,
+     "p": 0.5845640012159925
+    }
+   ],
+   "kalshi_over": 0.535,
+   "kalshi_note": "exact",
+   "novig_over": 0.5371848068943506
+  },
+  {
+   "player": "Baker Mayfield",
+   "team": "TB",
+   "market": "pass_att",
+   "line": 29.5,
+   "over_odds": -107,
+   "under_odds": -119,
+   "n_models": 3,
+   "n_over": 1,
+   "n_under": 2,
+   "avg_p_over": 0.5421696054571986,
+   "avg_p_yes": null,
+   "implied_over": 0.5169082125603864,
+   "implied_under": 0.54337899543379,
+   "hit_rate": "4/7",
+   "models": [
+    {
+     "source": "sasser",
+     "value": 23.618197,
+     "p": 0.3015911409853106
+    },
+    {
+     "source": "closingline",
+     "value": 33.702702,
+     "p": 0.8532961739413297
+    },
+    {
+     "source": "propsims",
+     "value": 29.0,
+     "p": 0.4716215014449555
+    }
+   ],
+   "kalshi_over": null,
+   "kalshi_note": "no market",
+   "novig_over": 0.487517163899638
+  },
+  {
+   "player": "Baker Mayfield",
+   "team": "TB",
+   "market": "pass_yds",
+   "line": 206.5,
+   "over_odds": -112,
+   "under_odds": -112,
+   "n_models": 3,
+   "n_over": 1,
+   "n_under": 2,
+   "avg_p_over": 0.4631916641867934,
+   "avg_p_yes": null,
+   "implied_over": 0.5283018867924528,
+   "implied_under": 0.5283018867924528,
+   "hit_rate": "3/7",
+   "models": [
+    {
+     "source": "sasser",
+     "value": 160.544073,
+     "p": 0.29244987376351794
+    },
+    {
+     "source": "closingline",
+     "value": 218.670105,
+     "p": 0.6065917215560893
+    },
+    {
+     "source": "propsims",
+     "value": 205.0,
+     "p": 0.49053339724077283
+    }
+   ],
+   "kalshi_over": 0.473,
+   "kalshi_note": "interp Baker Mayfield: 200+ (0.515) / Baker Mayfield: 225+ (0.365)",
+   "novig_over": 0.5
+  },
+  {
+   "player": "Baker Mayfield",
+   "team": "TB",
+   "market": "rush_att",
+   "line": 3.5,
+   "over_odds": null,
+   "under_odds": null,
+   "n_models": 1,
+   "n_over": 0,
+   "n_under": 1,
+   "avg_p_over": 0.42809765324286764,
+   "avg_p_yes": null,
+   "implied_over": null,
+   "implied_under": null,
+   "hit_rate": "4/7",
+   "models": [
+    {
+     "source": "sasser",
+     "value": 2.934352,
+     "p": 0.42809765324286764
+    }
+   ],
+   "kalshi_over": null,
+   "kalshi_note": "no market"
+  },
+  {
+   "player": "Baker Mayfield",
+   "team": "TB",
+   "market": "rush_yds",
+   "line": 16.5,
+   "over_odds": -108,
+   "under_odds": -117,
+   "n_models": 3,
+   "n_over": 0,
+   "n_under": 3,
+   "avg_p_over": 0.4433829327385039,
+   "avg_p_yes": null,
+   "implied_over": 0.5192307692307693,
+   "implied_under": 0.5391705069124424,
+   "hit_rate": "3/7",
+   "models": [
+    {
+     "source": "sasser",
+     "value": 11.330595,
+     "p": 0.4058857005533334
+    },
+    {
+     "source": "closingline",
+     "value": 13.8675,
+     "p": 0.46254748580962957
+    },
+    {
+     "source": "propsims",
+     "value": 15.0,
+     "p": 0.4617156118525486
+    }
+   ],
+   "kalshi_over": 0.47000000000000003,
+   "kalshi_note": "interp Baker Mayfield: 15+ (0.520) / Baker Mayfield: 20+ (0.395)",
+   "novig_over": 0.4905802562170309
+  },
+  {
+   "player": "Chuba Hubbard",
+   "team": "CAR",
+   "market": "rec_yds",
+   "line": 18.5,
+   "over_odds": -115,
+   "under_odds": -107,
+   "n_models": 4,
+   "n_over": 3,
+   "n_under": 1,
+   "avg_p_over": 0.5658144990154477,
+   "avg_p_yes": null,
+   "implied_over": 0.5348837209302325,
+   "implied_under": 0.5169082125603864,
+   "hit_rate": "5/10",
+   "models": [
+    {
+     "source": "sasser",
+     "value": 20.285489,
+     "p": 0.5327571688812609
+    },
+    {
+     "source": "closingline",
+     "value": 28.7855,
+     "p": 0.665879179661143
+    },
+    {
+     "source": "espn_proj",
+     "value": 22.99394752,
+     "p": 0.5742668309417378
+    },
+    {
+     "source": "propsims",
+     "value": 18.0,
+     "p": 0.4903548165776488
+    }
+   ],
+   "kalshi_over": 0.487,
+   "kalshi_note": "interp Chuba Hubbard: 15+ (0.575) / Chuba Hubbard: 20+ (0.465)",
+   "novig_over": 0.5085451826532792
+  },
+  {
+   "player": "Chuba Hubbard",
+   "team": "CAR",
+   "market": "receptions",
+   "line": 2.5,
+   "over_odds": -149,
+   "under_odds": 117,
+   "n_models": 4,
+   "n_over": 4,
+   "n_under": 0,
+   "avg_p_over": 0.5827790359670773,
+   "avg_p_yes": null,
+   "implied_over": 0.5983935742971888,
+   "implied_under": 0.4608294930875576,
+   "hit_rate": "6/10",
+   "models": [
+    {
+     "source": "sasser",
+     "value": 2.784165,
+     "p": 0.5483072744362399
+    },
+    {
+     "source": "closingline",
+     "value": 2.7171,
+     "p": 0.5539658350605462
+    },
+    {
+     "source": "espn_proj",
+     "value": 3.091872355,
+     "p": 0.6442790331555306
+    },
+    {
+     "source": "propsims",
+     "value": 3.0,
+     "p": 0.5845640012159925
+    }
+   ],
+   "kalshi_over": 0.565,
+   "kalshi_note": "exact",
+   "novig_over": 0.5649363129662957
+  },
+  {
+   "player": "Chuba Hubbard",
+   "team": "CAR",
+   "market": "rush_att",
+   "line": 16.5,
+   "over_odds": null,
+   "under_odds": null,
+   "n_models": 3,
+   "n_over": 3,
+   "n_under": 0,
+   "avg_p_over": 0.6604852315392765,
+   "avg_p_yes": null,
+   "implied_over": null,
+   "implied_under": null,
+   "hit_rate": "6/10",
+   "models": [
+    {
+     "source": "sasser",
+     "value": 17.307443,
+     "p": 0.5746142814335702
+    },
+    {
+     "source": "espn_proj",
+     "value": 19.15473128,
+     "p": 0.8118975279941437
+    },
+    {
+     "source": "propsims",
+     "value": 18.0,
+     "p": 0.5949438851901158
+    }
+   ],
+   "kalshi_over": null,
+   "kalshi_note": "no market"
+  },
+  {
+   "player": "Chuba Hubbard",
+   "team": "CAR",
+   "market": "rush_yds",
+   "line": 65.5,
+   "over_odds": -115,
+   "under_odds": -110,
+   "n_models": 5,
+   "n_over": 5,
+   "n_under": 0,
+   "avg_p_over": 0.6288991204430382,
+   "avg_p_yes": null,
+   "implied_over": 0.5348837209302325,
+   "implied_under": 0.5238095238095238,
+   "hit_rate": "7/10",
+   "models": [
+    {
+     "source": "sasser",
+     "value": 71.538534,
+     "p": 0.6095629102032906
+    },
+    {
+     "source": "closingline",
+     "value": 77.391403,
+     "p": 0.6644697433080049
+    },
+    {
+     "source": "espn_proj",
+     "value": 76.21575516,
+     "p": 0.6490309473762631
+    },
+    {
+     "source": "propsims",
+     "value": 73.0,
+     "p": 0.5712861421193838
+    },
+    {
+     "source": "x:Prediction_Eng",
+     "value": 76.3,
+     "p": 0.6501458592082489
+    }
+   ],
+   "kalshi_over": 0.489,
+   "kalshi_note": "interp Chuba Hubbard: 65+ (0.500) / Chuba Hubbard: 70+ (0.445)",
+   "novig_over": 0.5052301255230125
+  },
+  {
+   "player": "Kenneth Gainwell",
+   "team": "TB",
+   "market": "rec_yds",
+   "line": 16.5,
+   "over_odds": -114,
+   "under_odds": -110,
+   "n_models": 3,
+   "n_over": 3,
+   "n_under": 0,
+   "avg_p_over": 0.545839767101222,
+   "avg_p_yes": null,
+   "implied_over": 0.5327102803738317,
+   "implied_under": 0.5238095238095238,
+   "hit_rate": "3/10",
+   "models": [
+    {
+     "source": "sasser",
+     "value": 17.312152,
+     "p": 0.5149133152517293
+    },
+    {
+     "source": "closingline",
+     "value": 23.3528,
+     "p": 0.61238221474478
+    },
+    {
+     "source": "propsims",
+     "value": 17.0,
+     "p": 0.5102237713071565
+    }
+   ],
+   "kalshi_over": 0.47100000000000003,
+   "kalshi_note": "interp Kenny Gainwell: 15+ (0.515) / Kenny Gainwell: 20+ (0.405)",
+   "novig_over": 0.5042122999157539
+  },
+  {
+   "player": "Kenneth Gainwell",
+   "team": "TB",
+   "market": "receptions",
+   "line": 2.5,
+   "over_odds": 110,
+   "under_odds": -140,
+   "n_models": 3,
+   "n_over": 0,
+   "n_under": 3,
+   "avg_p_over": 0.40547289720869967,
+   "avg_p_yes": null,
+   "implied_over": 0.47619047619047616,
+   "implied_under": 0.5833333333333334,
+   "hit_rate": "4/10",
+   "models": [
+    {
+     "source": "sasser",
+     "value": 2.092743,
+     "p": 0.41731782345416324
+    },
+    {
+     "source": "closingline",
+     "value": 2.0876,
+     "p": 0.39829992752377563
+    },
+    {
+     "source": "propsims",
+     "value": 2.0,
+     "p": 0.4008009406481603
+    }
+   ],
+   "kalshi_over": 0.435,
+   "kalshi_note": "exact",
+   "novig_over": 0.449438202247191
+  },
+  {
+   "player": "Kenneth Gainwell",
+   "team": "TB",
+   "market": "rush_att",
+   "line": 5.5,
+   "over_odds": null,
+   "under_odds": null,
+   "n_models": 2,
+   "n_over": 1,
+   "n_under": 1,
+   "avg_p_over": 0.49535530625972723,
+   "avg_p_yes": null,
+   "implied_over": null,
+   "implied_under": null,
+   "hit_rate": "2/10",
+   "models": [
+    {
+     "source": "sasser",
+     "value": 7.067665,
+     "p": 0.6560816434217414
+    },
+    {
+     "source": "propsims",
+     "value": 4.0,
+     "p": 0.3346289690977131
+    }
+   ],
+   "kalshi_over": null,
+   "kalshi_note": "no market"
+  },
+  {
+   "player": "Kenneth Gainwell",
+   "team": "TB",
+   "market": "rush_yds",
+   "line": 22.5,
+   "over_odds": -109,
+   "under_odds": -115,
+   "n_models": 4,
+   "n_over": 2,
+   "n_under": 2,
+   "avg_p_over": 0.5626463451387589,
+   "avg_p_yes": null,
+   "implied_over": 0.5215311004784688,
+   "implied_under": 0.5348837209302325,
+   "hit_rate": "2/10",
+   "models": [
+    {
+     "source": "sasser",
+     "value": 34.70008,
+     "p": 0.7129511443707708
+    },
+    {
+     "source": "closingline",
+     "value": 35.1866,
+     "p": 0.6747590607259437
+    },
+    {
+     "source": "propsims",
+     "value": 17.0,
+     "p": 0.3970284026749351
+    },
+    {
+     "source": "x:Prediction_Eng",
+     "value": 20.1,
+     "p": 0.4658467727833858
+    }
+   ],
+   "kalshi_over": 0.47500000000000003,
+   "kalshi_note": "interp Kenny Gainwell: 20+ (0.535) / Kenny Gainwell: 25+ (0.435)",
+   "novig_over": 0.4936802190857384
+  },
+  {
+   "player": "Tommy Tremble",
+   "team": "CAR",
+   "market": "rec_yds",
+   "line": 21.5,
+   "over_odds": -111,
+   "under_odds": -113,
+   "n_models": 3,
+   "n_over": 2,
+   "n_under": 1,
+   "avg_p_over": 0.5492097114403308,
+   "avg_p_yes": null,
+   "implied_over": 0.5260663507109005,
+   "implied_under": 0.5305164319248826,
+   "hit_rate": "5/10",
+   "models": [
+    {
+     "source": "sasser",
+     "value": 27.091859,
+     "p": 0.6015823072895599
+    },
+    {
+     "source": "closingline",
+     "value": 24.792999,
+     "p": 0.5545669214515714
+    },
+    {
+     "source": "propsims",
+     "value": 21.0,
+     "p": 0.4914799055798612
+    }
+   ],
+   "kalshi_over": 0.479,
+   "kalshi_note": "interp Tommy Tremble: 20+ (0.515) / Tommy Tremble: 25+ (0.425)",
+   "novig_over": 0.4978941161605526
+  },
+  {
+   "player": "Tommy Tremble",
+   "team": "CAR",
+   "market": "receptions",
+   "line": 2.5,
+   "over_odds": 115,
+   "under_odds": -146,
+   "n_models": 3,
+   "n_over": 2,
+   "n_under": 1,
+   "avg_p_over": 0.5296035304398146,
+   "avg_p_yes": null,
+   "implied_over": 0.46511627906976744,
+   "implied_under": 0.5934959349593496,
+   "hit_rate": "6/10",
+   "models": [
+    {
+     "source": "sasser",
+     "value": 2.650623,
+     "p": 0.5307714981063698
+    },
+    {
+     "source": "closingline",
+     "value": 2.3268,
+     "p": 0.45689869183982745
+    },
+    {
+     "source": "propsims",
+     "value": 3.0,
+     "p": 0.6011404013732465
+    }
+   ],
+   "kalshi_over": 0.425,
+   "kalshi_note": "exact",
+   "novig_over": 0.43936417217360246
+  },
+  {
+   "player": "John Metchie III",
+   "team": "CAR",
+   "market": "rec_yds",
+   "line": 7.5,
+   "over_odds": -116,
+   "under_odds": -109,
+   "n_models": 2,
+   "n_over": 2,
+   "n_under": 0,
+   "avg_p_over": 0.6427336011076563,
+   "avg_p_yes": null,
+   "implied_over": 0.5370370370370371,
+   "implied_under": 0.5215311004784688,
+   "hit_rate": "7/9",
+   "models": [
+    {
+     "source": "sasser",
+     "value": 13.935255,
+     "p": 0.6164896375051545
+    },
+    {
+     "source": "closingline",
+     "value": 17.9902,
+     "p": 0.6689775647101582
+    }
+   ],
+   "kalshi_over": null,
+   "kalshi_note": "outside ladder",
+   "novig_over": 0.5073240143969199
+  },
+  {
+   "player": "John Metchie III",
+   "team": "CAR",
+   "market": "receptions",
+   "line": 1.5,
+   "over_odds": 156,
+   "under_odds": -201,
+   "n_models": 2,
+   "n_over": 1,
+   "n_under": 1,
+   "avg_p_over": 0.5022424403608203,
+   "avg_p_yes": null,
+   "implied_over": 0.390625,
+   "implied_under": 0.6677740863787376,
+   "hit_rate": "6/9",
+   "models": [
+    {
+     "source": "sasser",
+     "value": 1.309729,
+     "p": 0.4514827152677908
+    },
+    {
+     "source": "closingline",
+     "value": 1.7132,
+     "p": 0.55300216545385
+    }
+   ],
+   "kalshi_over": 0.355,
+   "kalshi_note": "exact",
+   "novig_over": 0.36907155819314336
+  },
+  {
+   "player": "Cade Otton",
+   "team": "TB",
+   "market": "rec_yds",
+   "line": 25.5,
+   "over_odds": -113,
+   "under_odds": -109,
+   "n_models": 3,
+   "n_over": 3,
+   "n_under": 0,
+   "avg_p_over": 0.6051804201080397,
+   "avg_p_yes": null,
+   "implied_over": 0.5305164319248826,
+   "implied_under": 0.5215311004784688,
+   "hit_rate": "3/10",
+   "models": [
+    {
+     "source": "sasser",
+     "value": 39.203725,
+     "p": 0.735949941696808
+    },
+    {
+     "source": "closingline",
+     "value": 28.9636,
+     "p": 0.5573747910105373
+    },
+    {
+     "source": "propsims",
+     "value": 27.0,
+     "p": 0.5222165276167737
+    }
+   ],
+   "kalshi_over": 0.489,
+   "kalshi_note": "interp Cade Otton: 25+ (0.505) / Cade Otton: 30+ (0.425)",
+   "novig_over": 0.5042704018448135
+  },
+  {
+   "player": "Cade Otton",
+   "team": "TB",
+   "market": "receptions",
+   "line": 2.5,
+   "over_odds": -130,
+   "under_odds": 102,
+   "n_models": 3,
+   "n_over": 3,
+   "n_under": 0,
+   "avg_p_over": 0.5669164077167105,
+   "avg_p_yes": null,
+   "implied_over": 0.5652173913043478,
+   "implied_under": 0.49504950495049505,
+   "hit_rate": "6/10",
+   "models": [
+    {
+     "source": "sasser",
+     "value": 2.905869,
+     "p": 0.5688211548777571
+    },
+    {
+     "source": "closingline",
+     "value": 2.6236,
+     "p": 0.5307876668991276
+    },
+    {
+     "source": "propsims",
+     "value": 3.0,
+     "p": 0.6011404013732465
+    }
+   ],
+   "kalshi_over": 0.545,
+   "kalshi_note": "exact",
+   "novig_over": 0.5330897279740154
+  },
+  {
+   "player": "Bryce Young",
+   "team": "CAR",
+   "market": "pass_att",
+   "line": 33.5,
+   "over_odds": -114,
+   "under_odds": -111,
+   "n_models": 4,
+   "n_over": 2,
+   "n_under": 2,
+   "avg_p_over": 0.6262869178426861,
+   "avg_p_yes": null,
+   "implied_over": 0.5327102803738317,
+   "implied_under": 0.5260663507109005,
+   "hit_rate": "7/10",
+   "models": [
+    {
+     "source": "sasser",
+     "value": 33.209267,
+     "p": 0.48975039290886824
+    },
+    {
+     "source": "closingline",
+     "value": 38.287399,
+     "p": 0.8843174384446836
+    },
+    {
+     "source": "espn_proj",
+     "value": 35.14394115,
+     "p": 0.6594583385722371
+    },
+    {
+     "source": "propsims",
+     "value": 33.0,
+     "p": 0.4716215014449555
+    }
+   ],
+   "kalshi_over": null,
+   "kalshi_note": "no market",
+   "novig_over": 0.5031375502008032
+  },
+  {
+   "player": "Bryce Young",
+   "team": "CAR",
+   "market": "pass_yds",
+   "line": 233.5,
+   "over_odds": -112,
+   "under_odds": -111,
+   "n_models": 4,
+   "n_over": 2,
+   "n_under": 2,
+   "avg_p_over": 0.49140769972909615,
+   "avg_p_yes": null,
+   "implied_over": 0.5283018867924528,
+   "implied_under": 0.5260663507109005,
+   "hit_rate": "7/10",
+   "models": [
+    {
+     "source": "sasser",
+     "value": 215.494338,
+     "p": 0.4152660911102499
+    },
+    {
+     "source": "closingline",
+     "value": 227.954498,
+     "p": 0.4509611476778682
+    },
+    {
+     "source": "espn_proj",
+     "value": 241.0202532,
+     "p": 0.5663609018138795
+    },
+    {
+     "source": "propsims",
+     "value": 239.0,
+     "p": 0.5330426583143868
+    }
+   ],
+   "kalshi_over": 0.5074,
+   "kalshi_note": "interp Bryce Young: 225+ (0.565) / Bryce Young: 250+ (0.405)",
+   "novig_over": 0.501060130608091
+  },
+  {
+   "player": "Bryce Young",
+   "team": "CAR",
+   "market": "rush_yds",
+   "line": 5.5,
+   "over_odds": -119,
+   "under_odds": -105,
+   "n_models": 4,
+   "n_over": 3,
+   "n_under": 1,
+   "avg_p_over": 0.560727648728105,
+   "avg_p_yes": null,
+   "implied_over": 0.54337899543379,
+   "implied_under": 0.5121951219512195,
+   "hit_rate": "5/10",
+   "models": [
+    {
+     "source": "sasser",
+     "value": 3.160611,
+     "p": 0.45708917253192105
+    },
+    {
+     "source": "closingline",
+     "value": 14.8105,
+     "p": 0.630250870984963
+    },
+    {
+     "source": "espn_proj",
+     "value": 7.601403776,
+     "p": 0.5299125887560852
+    },
+    {
+     "source": "propsims",
+     "value": 9.0,
+     "p": 0.6256579626394505
+    }
+   ],
+   "kalshi_over": null,
+   "kalshi_note": "outside ladder",
+   "novig_over": 0.5147710487444609
+  },
+  {
+   "player": "Bucky Irving",
+   "team": "TB",
+   "market": "rec_yds",
+   "line": 16.5,
+   "over_odds": -115,
+   "under_odds": -109,
+   "n_models": 3,
+   "n_over": 3,
+   "n_under": 0,
+   "avg_p_over": 0.5765266219740687,
+   "avg_p_yes": null,
+   "implied_over": 0.5348837209302325,
+   "implied_under": 0.5215311004784688,
+   "hit_rate": "3/10",
+   "models": [
+    {
+     "source": "sasser",
+     "value": 19.30512,
+     "p": 0.5513787589990056
+    },
+    {
+     "source": "closingline",
+     "value": 26.962299,
+     "p": 0.6685559235008494
+    },
+    {
+     "source": "propsims",
+     "value": 17.0,
+     "p": 0.5096451834223512
+    }
+   ],
+   "kalshi_over": 0.504,
+   "kalshi_note": "interp Bucky Irving: 15+ (0.550) / Bucky Irving: 20+ (0.435)",
+   "novig_over": 0.5063197809142617
+  },
+  {
+   "player": "Bucky Irving",
+   "team": "TB",
+   "market": "receptions",
+   "line": 2.5,
+   "over_odds": -136,
+   "under_odds": 107,
+   "n_models": 3,
+   "n_over": 0,
+   "n_under": 3,
+   "avg_p_over": 0.44597851662396143,
+   "avg_p_yes": null,
+   "implied_over": 0.576271186440678,
+   "implied_under": 0.4830917874396135,
+   "hit_rate": "4/10",
+   "models": [
+    {
+     "source": "sasser",
+     "value": 2.264903,
+     "p": 0.4520392932296857
+    },
+    {
+     "source": "closingline",
+     "value": 2.448,
+     "p": 0.48703665801544516
+    },
+    {
+     "source": "propsims",
+     "value": 2.0,
+     "p": 0.39885959862675346
+    }
+   ],
+   "kalshi_over": 0.555,
+   "kalshi_note": "exact",
+   "novig_over": 0.543978976657907
+  },
+  {
+   "player": "Bucky Irving",
+   "team": "TB",
+   "market": "rush_att",
+   "line": 18.5,
+   "over_odds": null,
+   "under_odds": null,
+   "n_models": 2,
+   "n_over": 1,
+   "n_under": 1,
+   "avg_p_over": 0.510544869620317,
+   "avg_p_yes": null,
+   "implied_over": null,
+   "implied_under": null,
+   "hit_rate": "5/10",
+   "models": [
+    {
+     "source": "sasser",
+     "value": 19.01996,
+     "p": 0.5530083924621536
+    },
+    {
+     "source": "propsims",
+     "value": 18.0,
+     "p": 0.46808134677848023
+    }
+   ],
+   "kalshi_over": null,
+   "kalshi_note": "no market"
+  },
+  {
+   "player": "Bucky Irving",
+   "team": "TB",
+   "market": "rush_yds",
+   "line": 83.5,
+   "over_odds": -111,
+   "under_odds": -113,
+   "n_models": 4,
+   "n_over": 0,
+   "n_under": 4,
+   "avg_p_over": 0.42851288676489363,
+   "avg_p_yes": null,
+   "implied_over": 0.5260663507109005,
+   "implied_under": 0.5305164319248826,
+   "hit_rate": "5/10",
+   "models": [
+    {
+     "source": "sasser",
+     "value": 83.124702,
+     "p": 0.493103018166945
+    },
+    {
+     "source": "closingline",
+     "value": 81.392197,
+     "p": 0.4699964926873993
+    },
+    {
+     "source": "propsims",
+     "value": 74.0,
+     "p": 0.41161959880100285
+    },
+    {
+     "source": "x:Prediction_Eng",
+     "value": 71.9,
+     "p": 0.33933243740422747
+    }
+   ],
+   "kalshi_over": 0.47100000000000003,
+   "kalshi_note": "interp Bucky Irving: 80+ (0.515) / Bucky Irving: 90+ (0.405)",
+   "novig_over": 0.4978941161605526
+  },
+  {
+   "player": "Jalen Coker",
+   "team": "CAR",
+   "market": "rec_yds",
+   "line": 44.5,
+   "over_odds": -114,
+   "under_odds": -110,
+   "n_models": 5,
+   "n_over": 0,
+   "n_under": 5,
+   "avg_p_over": 0.44146061494676936,
+   "avg_p_yes": null,
+   "implied_over": 0.5327102803738317,
+   "implied_under": 0.5238095238095238,
+   "hit_rate": "4/9",
+   "models": [
+    {
+     "source": "sasser",
+     "value": 37.954218,
+     "p": 0.38156895836292903
+    },
+    {
+     "source": "closingline",
+     "value": 43.062401,
+     "p": 0.4761176565411148
+    },
+    {
+     "source": "espn_proj",
+     "value": 44.18005416,
+     "p": 0.49468182739700994
+    },
+    {
+     "source": "propsims",
+     "value": 44.0,
+     "p": 0.49488769460443716
+    },
+    {
+     "source": "x:Prediction_Eng",
+     "value": 35.9,
+     "p": 0.3600469378283556
+    }
+   ],
+   "kalshi_over": 0.47750000000000004,
+   "kalshi_note": "interp Jalen Coker: 40+ (0.535) / Jalen Coker: 50+ (0.420)",
+   "novig_over": 0.5042122999157539
+  },
+  {
+   "player": "Jalen Coker",
+   "team": "CAR",
+   "market": "receptions",
+   "line": 3.5,
+   "over_odds": -119,
+   "under_odds": -107,
+   "n_models": 4,
+   "n_over": 1,
+   "n_under": 3,
+   "avg_p_over": 0.46590752708622385,
+   "avg_p_yes": null,
+   "implied_over": 0.54337899543379,
+   "implied_under": 0.5169082125603864,
+   "hit_rate": "5/9",
+   "models": [
+    {
+     "source": "sasser",
+     "value": 2.955229,
+     "p": 0.40799407359814477
+    },
+    {
+     "source": "closingline",
+     "value": 4.0623,
+     "p": 0.6373699233165391
+    },
+    {
+     "source": "espn_proj",
+     "value": 3.106354513,
+     "p": 0.40283011264620416
+    },
+    {
+     "source": "propsims",
+     "value": 3.0,
+     "p": 0.4154359987840075
+    }
+   ],
+   "kalshi_over": 0.525,
+   "kalshi_note": "exact",
+   "novig_over": 0.512482836100362
+  },
+  {
+   "player": "Tetairoa McMillan",
+   "team": "CAR",
+   "market": "rec_yds",
+   "line": 56.5,
+   "over_odds": -110,
+   "under_odds": -114,
+   "n_models": 5,
+   "n_over": 3,
+   "n_under": 2,
+   "avg_p_over": 0.5510564689391927,
+   "avg_p_yes": null,
+   "implied_over": 0.5238095238095238,
+   "implied_under": 0.5327102803738317,
+   "hit_rate": "7/10",
+   "models": [
+    {
+     "source": "sasser",
+     "value": 57.31661,
+     "p": 0.5149951377759652
+    },
+    {
+     "source": "closingline",
+     "value": 56.4646,
+     "p": 0.4994115603497785
+    },
+    {
+     "source": "espn_proj",
+     "value": 66.80977866,
+     "p": 0.6662472635424375
+    },
+    {
+     "source": "propsims",
+     "value": 54.0,
+     "p": 0.4759220573448586
+    },
+    {
+     "source": "x:Prediction_Eng",
+     "value": 62.5,
+     "p": 0.5987063256829237
+    }
+   ],
+   "kalshi_over": 0.495,
+   "kalshi_note": "interp Tetairoa McMillan: 55+ (0.515) / Tetairoa McMillan: 60+ (0.465)",
+   "novig_over": 0.495787700084246
+  },
+  {
+   "player": "Tetairoa McMillan",
+   "team": "CAR",
+   "market": "receptions",
+   "line": 4.5,
+   "over_odds": -137,
+   "under_odds": 107,
+   "n_models": 4,
+   "n_over": 2,
+   "n_under": 2,
+   "avg_p_over": 0.5376804384276651,
+   "avg_p_yes": null,
+   "implied_over": 0.5780590717299579,
+   "implied_under": 0.4830917874396135,
+   "hit_rate": "6/10",
+   "models": [
+    {
+     "source": "sasser",
+     "value": 4.444121,
+     "p": 0.48857442909244264
+    },
+    {
+     "source": "closingline",
+     "value": 5.3381,
+     "p": 0.6997955208117563
+    },
+    {
+     "source": "espn_proj",
+     "value": 4.640474508,
+     "p": 0.5349808170151646
+    },
+    {
+     "source": "propsims",
+     "value": 4.0,
+     "p": 0.4273709867912967
+    }
+   ],
+   "kalshi_over": 0.535,
+   "kalshi_note": "exact",
+   "novig_over": 0.5447473059413358
+  },
+  {
+   "player": "Emeka Egbuka",
+   "team": "TB",
+   "market": "rec_yds",
+   "line": 40.5,
+   "over_odds": -114,
+   "under_odds": -110,
+   "n_models": 4,
+   "n_over": 2,
+   "n_under": 2,
+   "avg_p_over": 0.5128228154618012,
+   "avg_p_yes": null,
+   "implied_over": 0.5327102803738317,
+   "implied_under": 0.5238095238095238,
+   "hit_rate": "3/8",
+   "models": [
+    {
+     "source": "sasser",
+     "value": 39.45,
+     "p": 0.4807221656523175
+    },
+    {
+     "source": "closingline",
+     "value": 48.885101,
+     "p": 0.6365976798014652
+    },
+    {
+     "source": "propsims",
+     "value": 42.0,
+     "p": 0.5164870632139446
+    },
+    {
+     "source": "x:Prediction_Eng",
+     "value": 35.5,
+     "p": 0.4174843531794775
+    }
+   ],
+   "kalshi_over": 0.46299999999999997,
+   "kalshi_note": "interp Emeka Egbuka: 40+ (0.475) / Emeka Egbuka: 50+ (0.355)",
+   "novig_over": 0.5042122999157539
+  },
+  {
+   "player": "Emeka Egbuka",
+   "team": "TB",
+   "market": "receptions",
+   "line": 3.5,
+   "over_odds": -110,
+   "under_odds": -116,
+   "n_models": 3,
+   "n_over": 3,
+   "n_under": 0,
+   "avg_p_over": 0.6188769092464756,
+   "avg_p_yes": null,
+   "implied_over": 0.5238095238095238,
+   "implied_under": 0.5370370370370371,
+   "hit_rate": "4/8",
+   "models": [
+    {
+     "source": "sasser",
+     "value": 3.815814,
+     "p": 0.5536565913360653
+    },
+    {
+     "source": "closingline",
+     "value": 4.425,
+     "p": 0.7184101351873692
+    },
+    {
+     "source": "propsims",
+     "value": 4.0,
+     "p": 0.5845640012159925
+    }
+   ],
+   "kalshi_over": 0.495,
+   "kalshi_note": "exact",
+   "novig_over": 0.4937655860349127
+  },
+  {
+   "player": "Mitchell Evans",
+   "team": "CAR",
+   "market": "rec_yds",
+   "line": 9.5,
+   "over_odds": -114,
+   "under_odds": -110,
+   "n_models": 2,
+   "n_over": 2,
+   "n_under": 0,
+   "avg_p_over": 0.6252688463486662,
+   "avg_p_yes": null,
+   "implied_over": 0.5327102803738317,
+   "implied_under": 0.5238095238095238,
+   "hit_rate": "6/10",
+   "models": [
+    {
+     "source": "sasser",
+     "value": 16.947579,
+     "p": 0.6341559154218623
+    },
+    {
+     "source": "closingline",
+     "value": 16.6038,
+     "p": 0.6163817772754702
+    }
+   ],
+   "kalshi_over": 0.505,
+   "kalshi_note": "exact",
+   "novig_over": 0.5042122999157539
+  },
+  {
+   "player": "Mitchell Evans",
+   "team": "CAR",
+   "market": "receptions",
+   "line": 1.5,
+   "over_odds": 124,
+   "under_odds": -159,
+   "n_models": 2,
+   "n_over": 2,
+   "n_under": 0,
+   "avg_p_over": 0.5367570873025085,
+   "avg_p_yes": null,
+   "implied_over": 0.44642857142857145,
+   "implied_under": 0.6138996138996139,
+   "hit_rate": "5/10",
+   "models": [
+    {
+     "source": "sasser",
+     "value": 1.709239,
+     "p": 0.5533263452275611
+    },
+    {
+     "source": "closingline",
+     "value": 1.581,
+     "p": 0.520187829377456
+    }
+   ],
+   "kalshi_over": 0.395,
+   "kalshi_note": "exact",
+   "novig_over": 0.42102867546654527
+  },
+  {
+   "player": "Tez Johnson",
+   "team": "TB",
+   "market": "rec_yds",
+   "line": 11.5,
+   "over_odds": -108,
+   "under_odds": -117,
+   "n_models": 2,
+   "n_over": 2,
+   "n_under": 0,
+   "avg_p_over": 0.6707727249055084,
+   "avg_p_yes": null,
+   "implied_over": 0.5192307692307693,
+   "implied_under": 0.5391705069124424,
+   "hit_rate": "6/10",
+   "models": [
+    {
+     "source": "sasser",
+     "value": 19.962693,
+     "p": 0.6515896729173797
+    },
+    {
+     "source": "closingline",
+     "value": 23.3974,
+     "p": 0.6899557768936372
+    }
+   ],
+   "kalshi_over": 0.478,
+   "kalshi_note": "interp Tez Johnson: 10+ (0.520) / Tez Johnson: 15+ (0.415)",
+   "novig_over": 0.4905802562170309
+  },
+  {
+   "player": "Tez Johnson",
+   "team": "TB",
+   "market": "receptions",
+   "line": 1.5,
+   "over_odds": 181,
+   "under_odds": -235,
+   "n_models": 2,
+   "n_over": 2,
+   "n_under": 0,
+   "avg_p_over": 0.5795611520297697,
+   "avg_p_yes": null,
+   "implied_over": 0.35587188612099646,
+   "implied_under": 0.7014925373134329,
+   "hit_rate": "5/10",
+   "models": [
+    {
+     "source": "sasser",
+     "value": 1.539508,
+     "p": 0.5100980459472811
+    },
+    {
+     "source": "closingline",
+     "value": 2.1123,
+     "p": 0.6490242581122581
+    }
+   ],
+   "kalshi_over": null,
+   "kalshi_note": "no market",
+   "novig_over": 0.3365650273773045
+  },
+  {
+   "player": "Ted Hurst",
+   "team": "TB",
+   "market": "rec_yds",
+   "line": 22.5,
+   "over_odds": -109,
+   "under_odds": -115,
+   "n_models": 3,
+   "n_over": 2,
+   "n_under": 1,
+   "avg_p_over": 0.5248853727946287,
+   "avg_p_yes": null,
+   "implied_over": 0.5215311004784688,
+   "implied_under": 0.5348837209302325,
+   "hit_rate": "5/10",
+   "models": [
+    {
+     "source": "sasser",
+     "value": 21.818306,
+     "p": 0.4874813860526481
+    },
+    {
+     "source": "closingline",
+     "value": 27.361799,
+     "p": 0.5802663677375086
+    },
+    {
+     "source": "propsims",
+     "value": 23.0,
+     "p": 0.5069083645937293
+    }
+   ],
+   "kalshi_over": 0.511,
+   "kalshi_note": "interp Ted Hurst III: 20+ (0.565) / Ted Hurst III: 25+ (0.475)",
+   "novig_over": 0.4936802190857384
+  },
+  {
+   "player": "Ted Hurst",
+   "team": "TB",
+   "market": "receptions",
+   "line": 1.5,
+   "over_odds": -158,
+   "under_odds": 123,
+   "n_models": 3,
+   "n_over": 3,
+   "n_under": 0,
+   "avg_p_over": 0.6475260338355651,
+   "avg_p_yes": null,
+   "implied_over": 0.6124031007751938,
+   "implied_under": 0.4484304932735426,
+   "hit_rate": "3/10",
+   "models": [
+    {
+     "source": "sasser",
+     "value": 1.953038,
+     "p": 0.591819254294769
+    },
+    {
+     "source": "closingline",
+     "value": 2.4569,
+     "p": 0.7251008845724757
+    },
+    {
+     "source": "propsims",
+     "value": 2.0,
+     "p": 0.6256579626394505
+    }
+   ],
+   "kalshi_over": 0.585,
+   "kalshi_note": "exact",
+   "novig_over": 0.5772847920831012
+  },
+  {
+   "player": "Baker Mayfield",
+   "team": "TB",
+   "market": "pass_td",
+   "line": 1.5,
+   "over_odds": 106,
+   "under_odds": -136,
+   "n_models": 2,
+   "n_over": 0,
+   "n_under": 2,
+   "avg_p_over": 0.389545325637826,
+   "avg_p_yes": null,
+   "implied_over": 0.4854368932038835,
+   "implied_under": 0.576271186440678,
+   "hit_rate": null,
+   "models": [
+    {
+     "source": "closingline",
+     "value": 1.3743,
+     "p": 0.4444616821779389
+    },
+    {
+     "source": "propsims",
+     "value": 1.0,
+     "p": 0.3346289690977131
+    }
+   ],
+   "kalshi_over": null,
+   "kalshi_note": "no market",
+   "novig_over": 0.45722256664600125
+  },
+  {
+   "player": "Emeka Egbuka",
+   "team": "TB",
+   "market": "atd",
+   "line": null,
+   "over_odds": 200,
+   "under_odds": null,
+   "n_models": 3,
+   "n_over": 0,
+   "n_under": 0,
+   "avg_p_over": null,
+   "avg_p_yes": 0.2768632318677748,
+   "implied_over": 0.3333333333333333,
+   "implied_under": null,
+   "hit_rate": null,
+   "models": [
+    {
+     "source": "closingline",
+     "value": 0.26940791628504224,
+     "p": 0.26940791628504224
+    },
+    {
+     "source": "propsims",
+     "value": 0.2591817793182821,
+     "p": 0.2591817793182821
+    },
+    {
+     "source": "x:MySpariEdge",
+     "value": 0.302,
+     "p": 0.302
+    }
+   ],
+   "kalshi_yes": 0.315,
+   "kalshi_note": "exact"
+  },
+  {
+   "player": "Chris Godwin Jr.",
+   "team": "TB",
+   "market": "atd",
+   "line": null,
+   "over_odds": 390,
+   "under_odds": null,
+   "n_models": 2,
+   "n_over": 0,
+   "n_under": 0,
+   "avg_p_over": null,
+   "avg_p_yes": 0.22466336549065619,
+   "implied_over": 0.20408163265306123,
+   "implied_under": null,
+   "hit_rate": null,
+   "models": [
+    {
+     "source": "closingline",
+     "value": 0.19014495166303025,
+     "p": 0.19014495166303025
+    },
+    {
+     "source": "propsims",
+     "value": 0.2591817793182821,
+     "p": 0.2591817793182821
+    }
+   ],
+   "kalshi_yes": 0.185,
+   "kalshi_note": "exact"
+  },
+  {
+   "player": "Cade Otton",
+   "team": "TB",
+   "market": "atd",
+   "line": null,
+   "over_odds": 360,
+   "under_odds": null,
+   "n_models": 2,
+   "n_over": 0,
+   "n_under": 0,
+   "avg_p_over": null,
+   "avg_p_yes": 0.21378934163357494,
+   "implied_over": 0.21739130434782608,
+   "implied_under": null,
+   "hit_rate": null,
+   "models": [
+    {
+     "source": "closingline",
+     "value": 0.16839690394886775,
+     "p": 0.16839690394886775
+    },
+    {
+     "source": "propsims",
+     "value": 0.2591817793182821,
+     "p": 0.2591817793182821
+    }
+   ],
+   "kalshi_yes": 0.20500000000000002,
+   "kalshi_note": "exact"
+  },
+  {
+   "player": "Bucky Irving",
+   "team": "TB",
+   "market": "atd",
+   "line": null,
+   "over_odds": -150,
+   "under_odds": null,
+   "n_models": 4,
+   "n_over": 0,
+   "n_under": 0,
+   "avg_p_over": null,
+   "avg_p_yes": 0.5779419174486182,
+   "implied_over": 0.6,
+   "implied_under": null,
+   "hit_rate": null,
+   "models": [
+    {
+     "source": "closingline",
+     "value": 0.5426471109659152,
+     "p": 0.5426471109659152
+    },
+    {
+     "source": "propsims",
+     "value": 0.6321205588285577,
+     "p": 0.6321205588285577
+    },
+    {
+     "source": "x:Prediction_Eng",
+     "value": 0.572,
+     "p": 0.572
+    },
+    {
+     "source": "x:MySpariEdge",
+     "value": 0.565,
+     "p": 0.565
+    }
+   ],
+   "kalshi_yes": 0.575,
+   "kalshi_note": "exact"
+  },
+  {
+   "player": "Ted Hurst III",
+   "team": "TB",
+   "market": "atd",
+   "line": null,
+   "over_odds": 425,
+   "under_odds": null,
+   "n_models": 2,
+   "n_over": 0,
+   "n_under": 0,
+   "avg_p_over": null,
+   "avg_p_yes": 0.17031808163590373,
+   "implied_over": 0.19047619047619047,
+   "implied_under": null,
+   "hit_rate": null,
+   "models": [
+    {
+     "source": "closingline",
+     "value": 0.15936691634978928,
+     "p": 0.15936691634978928
+    },
+    {
+     "source": "propsims",
+     "value": 0.18126924692201818,
+     "p": 0.18126924692201818
+    }
+   ],
+   "kalshi_yes": 0.175,
+   "kalshi_note": "exact"
+  },
+  {
+   "player": "Tez Johnson",
+   "team": "TB",
+   "market": "atd",
+   "line": null,
+   "over_odds": 550,
+   "under_odds": null,
+   "n_models": 1,
+   "n_over": 0,
+   "n_under": 0,
+   "avg_p_over": null,
+   "avg_p_yes": 0.13229197705018647,
+   "implied_over": 0.15384615384615385,
+   "implied_under": null,
+   "hit_rate": null,
+   "models": [
+    {
+     "source": "closingline",
+     "value": 0.13229197705018647,
+     "p": 0.13229197705018647
+    }
+   ],
+   "kalshi_yes": 0.135,
+   "kalshi_note": "exact"
+  },
+  {
+   "player": "Kenny Gainwell",
+   "team": "TB",
+   "market": "atd",
+   "line": null,
+   "over_odds": 310,
+   "under_odds": null,
+   "n_models": 3,
+   "n_over": 0,
+   "n_under": 0,
+   "avg_p_over": null,
+   "avg_p_yes": 0.3288781913096905,
+   "implied_over": 0.24390243902439024,
+   "implied_under": null,
+   "hit_rate": null,
+   "models": [
+    {
+     "source": "closingline",
+     "value": 0.33495461996471065,
+     "p": 0.33495461996471065
+    },
+    {
+     "source": "propsims",
+     "value": 0.3296799539643607,
+     "p": 0.3296799539643607
+    },
+    {
+     "source": "x:Prediction_Eng",
+     "value": 0.322,
+     "p": 0.322
+    }
+   ],
+   "kalshi_yes": 0.235,
+   "kalshi_note": "exact"
+  },
+  {
+   "player": "Sean Tucker",
+   "team": "TB",
+   "market": "rush_yds",
+   "line": null,
+   "over_odds": null,
+   "under_odds": null,
+   "n_models": 1,
+   "n_over": 0,
+   "n_under": 0,
+   "avg_p_over": null,
+   "avg_p_yes": null,
+   "implied_over": null,
+   "implied_under": null,
+   "hit_rate": null,
+   "models": [
+    {
+     "source": "closingline",
+     "value": 6.248,
+     "p": null
+    }
+   ]
+  },
+  {
+   "player": "Sean Tucker",
+   "team": "TB",
+   "market": "atd",
+   "line": null,
+   "over_odds": 1700,
+   "under_odds": null,
+   "n_models": 1,
+   "n_over": 0,
+   "n_under": 0,
+   "avg_p_over": null,
+   "avg_p_yes": 0.046484883146793554,
+   "implied_over": 0.05555555555555555,
+   "implied_under": null,
+   "hit_rate": null,
+   "models": [
+    {
+     "source": "closingline",
+     "value": 0.046484883146793554,
+     "p": 0.046484883146793554
+    }
+   ],
+   "kalshi_yes": null,
+   "kalshi_note": "no market"
+  },
+  {
+   "player": "Bryce Young",
+   "team": "CAR",
+   "market": "pass_td",
+   "line": 1.5,
+   "over_odds": 112,
+   "under_odds": -143,
+   "n_models": 3,
+   "n_over": 0,
+   "n_under": 3,
+   "avg_p_over": 0.3730369788672727,
+   "avg_p_yes": null,
+   "implied_over": 0.4716981132075472,
+   "implied_under": 0.588477366255144,
+   "hit_rate": null,
+   "models": [
+    {
+     "source": "closingline",
+     "value": 1.2392,
+     "p": 0.3859931247774002
+    },
+    {
+     "source": "espn_proj",
+     "value": 1.268465553,
+     "p": 0.3984888427267048
+    },
+    {
+     "source": "propsims",
+     "value": 1.0,
+     "p": 0.3346289690977131
+    }
+   ],
+   "kalshi_over": null,
+   "kalshi_note": "no market",
+   "novig_over": 0.4449245642302622
+  },
+  {
+   "player": "Tetairoa McMillan",
+   "team": "CAR",
+   "market": "atd",
+   "line": null,
+   "over_odds": 185,
+   "under_odds": null,
+   "n_models": 5,
+   "n_over": 0,
+   "n_under": 0,
+   "avg_p_over": null,
+   "avg_p_yes": 0.2947490517268352,
+   "implied_over": 0.3508771929824561,
+   "implied_under": null,
+   "hit_rate": null,
+   "models": [
+    {
+     "source": "closingline",
+     "value": 0.26398148182063996,
+     "p": 0.26398148182063996
+    },
+    {
+     "source": "espn_proj",
+     "value": 0.29758199749525394,
+     "p": 0.29758199749525394
+    },
+    {
+     "source": "propsims",
+     "value": 0.2591817793182821,
+     "p": 0.2591817793182821
+    },
+    {
+     "source": "x:Prediction_Eng",
+     "value": 0.289,
+     "p": 0.289
+    },
+    {
+     "source": "x:MySpariEdge",
+     "value": 0.364,
+     "p": 0.364
+    }
+   ],
+   "kalshi_yes": 0.325,
+   "kalshi_note": "exact"
+  },
+  {
+   "player": "Jalen Coker",
+   "team": "CAR",
+   "market": "atd",
+   "line": null,
+   "over_odds": 310,
+   "under_odds": null,
+   "n_models": 4,
+   "n_over": 0,
+   "n_under": 0,
+   "avg_p_over": null,
+   "avg_p_yes": 0.24429848010157607,
+   "implied_over": 0.24390243902439024,
+   "implied_under": null,
+   "hit_rate": null,
+   "models": [
+    {
+     "source": "closingline",
+     "value": 0.20721245006011235,
+     "p": 0.20721245006011235
+    },
+    {
+     "source": "espn_proj",
+     "value": 0.20979969102790974,
+     "p": 0.20979969102790974
+    },
+    {
+     "source": "propsims",
+     "value": 0.2591817793182821,
+     "p": 0.2591817793182821
+    },
+    {
+     "source": "x:MySpariEdge",
+     "value": 0.301,
+     "p": 0.301
+    }
+   ],
+   "kalshi_yes": 0.235,
+   "kalshi_note": "exact"
+  },
+  {
+   "player": "Darren Waller",
+   "team": "CAR",
+   "market": "atd",
+   "line": null,
+   "over_odds": 380,
+   "under_odds": null,
+   "n_models": 4,
+   "n_over": 0,
+   "n_under": 0,
+   "avg_p_over": null,
+   "avg_p_yes": 0.1786815125379314,
+   "implied_over": 0.20833333333333334,
+   "implied_under": null,
+   "hit_rate": null,
+   "models": [
+    {
+     "source": "closingline",
+     "value": 0.14469743888977904,
+     "p": 0.14469743888977904
+    },
+    {
+     "source": "espn_proj",
+     "value": 0.15775936433992843,
+     "p": 0.15775936433992843
+    },
+    {
+     "source": "propsims",
+     "value": 0.18126924692201818,
+     "p": 0.18126924692201818
+    },
+    {
+     "source": "x:Prediction_Eng",
+     "value": 0.231,
+     "p": 0.231
+    }
+   ],
+   "kalshi_yes": 0.185,
+   "kalshi_note": "exact"
+  },
+  {
+   "player": "Chuba Hubbard",
+   "team": "CAR",
+   "market": "atd",
+   "line": null,
+   "over_odds": 100,
+   "under_odds": null,
+   "n_models": 5,
+   "n_over": 0,
+   "n_under": 0,
+   "avg_p_over": null,
+   "avg_p_yes": 0.5400328237099388,
+   "implied_over": 0.5,
+   "implied_under": null,
+   "hit_rate": null,
+   "models": [
+    {
+     "source": "closingline",
+     "value": 0.4949510885295849,
+     "p": 0.4949510885295849
+    },
+    {
+     "source": "espn_proj",
+     "value": 0.5355419941373305,
+     "p": 0.5355419941373305
+    },
+    {
+     "source": "propsims",
+     "value": 0.5506710358827784,
+     "p": 0.5506710358827784
+    },
+    {
+     "source": "x:Prediction_Eng",
+     "value": 0.536,
+     "p": 0.536
+    },
+    {
+     "source": "x:MySpariEdge",
+     "value": 0.583,
+     "p": 0.583
+    }
+   ],
+   "kalshi_yes": 0.485,
+   "kalshi_note": "exact"
+  },
+  {
+   "player": "Tommy Tremble",
+   "team": "CAR",
+   "market": "atd",
+   "line": null,
+   "over_odds": 425,
+   "under_odds": null,
+   "n_models": 2,
+   "n_over": 0,
+   "n_under": 0,
+   "avg_p_over": null,
+   "avg_p_yes": 0.15355818402272303,
+   "implied_over": 0.19047619047619047,
+   "implied_under": null,
+   "hit_rate": null,
+   "models": [
+    {
+     "source": "closingline",
+     "value": 0.12584712112342789,
+     "p": 0.12584712112342789
+    },
+    {
+     "source": "propsims",
+     "value": 0.18126924692201818,
+     "p": 0.18126924692201818
+    }
+   ],
+   "kalshi_yes": 0.165,
+   "kalshi_note": "exact"
+  },
+  {
+   "player": "John Metchie III",
+   "team": "CAR",
+   "market": "atd",
+   "line": null,
+   "over_odds": 850,
+   "under_odds": null,
+   "n_models": 1,
+   "n_over": 0,
+   "n_under": 0,
+   "avg_p_over": null,
+   "avg_p_yes": 0.09253474492971192,
+   "implied_over": 0.10526315789473684,
+   "implied_under": null,
+   "hit_rate": null,
+   "models": [
+    {
+     "source": "closingline",
+     "value": 0.09253474492971192,
+     "p": 0.09253474492971192
+    }
+   ],
+   "kalshi_yes": 0.08499999999999999,
+   "kalshi_note": "exact"
+  },
+  {
+   "player": "Mitchell Evans",
+   "team": "CAR",
+   "market": "atd",
+   "line": null,
+   "over_odds": 850,
+   "under_odds": null,
+   "n_models": 1,
+   "n_over": 0,
+   "n_under": 0,
+   "avg_p_over": null,
+   "avg_p_yes": 0.08944411196373991,
+   "implied_over": 0.10526315789473684,
+   "implied_under": null,
+   "hit_rate": null,
+   "models": [
+    {
+     "source": "closingline",
+     "value": 0.08944411196373991,
+     "p": 0.08944411196373991
+    }
+   ],
+   "kalshi_yes": 0.095,
+   "kalshi_note": "exact"
+  },
+  {
+   "player": "Trevor Etienne",
+   "team": "CAR",
+   "market": "rush_yds",
+   "line": null,
+   "over_odds": null,
+   "under_odds": null,
+   "n_models": 1,
+   "n_over": 0,
+   "n_under": 0,
+   "avg_p_over": null,
+   "avg_p_yes": null,
+   "implied_over": null,
+   "implied_under": null,
+   "hit_rate": null,
+   "models": [
+    {
+     "source": "closingline",
+     "value": 12.0397,
+     "p": null
+    }
+   ]
+  },
+  {
+   "player": "Trevor Etienne",
+   "team": "CAR",
+   "market": "atd",
+   "line": null,
+   "over_odds": 850,
+   "under_odds": null,
+   "n_models": 1,
+   "n_over": 0,
+   "n_under": 0,
+   "avg_p_over": null,
+   "avg_p_yes": 0.0788201638933147,
+   "implied_over": 0.10526315789473684,
+   "implied_under": null,
+   "hit_rate": null,
+   "models": [
+    {
+     "source": "closingline",
+     "value": 0.0788201638933147,
+     "p": 0.0788201638933147
+    }
+   ],
+   "kalshi_yes": 0.07500000000000001,
+   "kalshi_note": "exact"
+  },
+  {
+   "player": "Bucky Irving",
+   "team": "TB",
+   "market": "first_td",
+   "line": null,
+   "over_odds": 400,
+   "under_odds": null,
+   "n_models": 1,
+   "n_over": 0,
+   "n_under": 0,
+   "avg_p_over": null,
+   "avg_p_yes": 0.151,
+   "implied_over": 0.2,
+   "implied_under": null,
+   "hit_rate": null,
+   "models": [
+    {
+     "source": "x:dfskitchen",
+     "value": 0.151,
+     "p": 0.151
+    }
+   ],
+   "kalshi_yes": 0.175,
+   "kalshi_note": "exact"
+  },
+  {
+   "player": "Bucky Irving",
+   "team": "TB",
+   "market": "rush_rec_yds",
+   "line": 104.5,
+   "over_odds": -113,
+   "under_odds": -113,
+   "n_models": 1,
+   "n_over": 0,
+   "n_under": 1,
+   "avg_p_over": 0.4461307787755008,
+   "avg_p_yes": null,
+   "implied_over": 0.5305164319248826,
+   "implied_under": 0.5305164319248826,
+   "hit_rate": null,
+   "models": [
+    {
+     "source": "propsims",
+     "value": 98.0,
+     "p": 0.4461307787755008
+    }
+   ],
+   "kalshi_over": null,
+   "kalshi_note": "no market",
+   "novig_over": 0.5
+  },
+  {
+   "player": "Chuba Hubbard",
+   "team": "CAR",
+   "market": "first_td",
+   "line": null,
+   "over_odds": 550,
+   "under_odds": null,
+   "n_models": 1,
+   "n_over": 0,
+   "n_under": 0,
+   "avg_p_over": null,
+   "avg_p_yes": 0.126,
+   "implied_over": 0.15384615384615385,
+   "implied_under": null,
+   "hit_rate": null,
+   "models": [
+    {
+     "source": "x:dfskitchen",
+     "value": 0.126,
+     "p": 0.126
+    }
+   ],
+   "kalshi_yes": 0.135,
+   "kalshi_note": "exact"
+  },
+  {
+   "player": "Chuba Hubbard",
+   "team": "CAR",
+   "market": "rush_rec_yds",
+   "line": 90.5,
+   "over_odds": -111,
+   "under_odds": -115,
+   "n_models": 1,
+   "n_over": 1,
+   "n_under": 0,
+   "avg_p_over": 0.5547540552377818,
+   "avg_p_yes": null,
+   "implied_over": 0.5260663507109005,
+   "implied_under": 0.5348837209302325,
+   "hit_rate": null,
+   "models": [
+    {
+     "source": "propsims",
+     "value": 97.0,
+     "p": 0.5547540552377818
+    }
+   ],
+   "kalshi_over": null,
+   "kalshi_note": "no market",
+   "novig_over": 0.4958445875753168
+  },
+  {
+   "player": "Emeka Egbuka",
+   "team": "TB",
+   "market": "first_td",
+   "line": null,
+   "over_odds": 1000,
+   "under_odds": null,
+   "n_models": 1,
+   "n_over": 0,
+   "n_under": 0,
+   "avg_p_over": null,
+   "avg_p_yes": 0.095,
+   "implied_over": 0.09090909090909091,
+   "implied_under": null,
+   "hit_rate": null,
+   "models": [
+    {
+     "source": "x:dfskitchen",
+     "value": 0.095,
+     "p": 0.095
+    }
+   ],
+   "kalshi_yes": 0.08499999999999999,
+   "kalshi_note": "exact"
+  },
+  {
+   "player": "Tetairoa McMillan",
+   "team": "CAR",
+   "market": "first_td",
+   "line": null,
+   "over_odds": 1100,
+   "under_odds": null,
+   "n_models": 1,
+   "n_over": 0,
+   "n_under": 0,
+   "avg_p_over": null,
+   "avg_p_yes": 0.096,
+   "implied_over": 0.08333333333333333,
+   "implied_under": null,
+   "hit_rate": null,
+   "models": [
+    {
+     "source": "x:dfskitchen",
+     "value": 0.096,
+     "p": 0.096
+    }
+   ],
+   "kalshi_yes": 0.07500000000000001,
+   "kalshi_note": "exact"
+  },
+  {
+   "player": "Kenny Gainwell",
+   "team": "TB",
+   "market": "rush_rec_yds",
+   "line": 42.5,
+   "over_odds": -116,
+   "under_odds": -110,
+   "n_models": 1,
+   "n_over": 0,
+   "n_under": 1,
+   "avg_p_over": 0.4530207969113571,
+   "avg_p_yes": null,
+   "implied_over": 0.5370370370370371,
+   "implied_under": 0.5238095238095238,
+   "hit_rate": null,
+   "models": [
+    {
+     "source": "propsims",
+     "value": 39.0,
+     "p": 0.4530207969113571
+    }
+   ],
+   "kalshi_over": null,
+   "kalshi_note": "no market",
+   "novig_over": 0.5062344139650873
+  },
+  {
+   "player": "Jalen Coker",
+   "team": "CAR",
+   "market": "first_td",
+   "line": null,
+   "over_odds": 1700,
+   "under_odds": null,
+   "n_models": 1,
+   "n_over": 0,
+   "n_under": 0,
+   "avg_p_over": null,
+   "avg_p_yes": 0.063,
+   "implied_over": 0.05555555555555555,
+   "implied_under": null,
+   "hit_rate": null,
+   "models": [
+    {
+     "source": "x:dfskitchen",
+     "value": 0.063,
+     "p": 0.063
+    }
+   ],
+   "kalshi_yes": 0.055,
+   "kalshi_note": "exact"
+  },
+  {
+   "player": "Baker Mayfield",
+   "team": "TB",
+   "market": "pass_int",
+   "line": 0.5,
+   "over_odds": 102,
+   "under_odds": -131,
+   "n_models": 1,
+   "n_over": 0,
+   "n_under": 1,
+   "avg_p_over": 0.26084256151949314,
+   "avg_p_yes": null,
+   "implied_over": 0.49504950495049505,
+   "implied_under": 0.5670995670995671,
+   "hit_rate": null,
+   "models": [
+    {
+     "source": "propsims",
+     "value": 0.0,
+     "p": 0.26084256151949314
+    }
+   ],
+   "kalshi_over": null,
+   "kalshi_note": "no market",
+   "novig_over": 0.466082886082079
+  },
+  {
+   "player": "Bryce Young",
+   "team": "CAR",
+   "market": "atd",
+   "line": null,
+   "over_odds": 800,
+   "under_odds": null,
+   "n_models": 1,
+   "n_over": 0,
+   "n_under": 0,
+   "avg_p_over": null,
+   "avg_p_yes": 0.07187905869003641,
+   "implied_over": 0.1111111111111111,
+   "implied_under": null,
+   "hit_rate": null,
+   "models": [
+    {
+     "source": "espn_proj",
+     "value": 0.07187905869003641,
+     "p": 0.07187905869003641
+    }
+   ],
+   "kalshi_yes": 0.10500000000000001,
+   "kalshi_note": "exact"
+  },
+  {
+   "player": "Bryce Young",
+   "team": "CAR",
+   "market": "pass_cmp",
+   "line": 20.5,
+   "over_odds": -117,
+   "under_odds": -109,
+   "n_models": 1,
+   "n_over": 1,
+   "n_under": 0,
+   "avg_p_over": 0.5154401471729806,
+   "avg_p_yes": null,
+   "implied_over": 0.5391705069124424,
+   "implied_under": 0.5215311004784688,
+   "hit_rate": null,
+   "models": [
+    {
+     "source": "espn_proj",
+     "value": 20.61613713,
+     "p": 0.5154401471729806
+    }
+   ],
+   "kalshi_over": null,
+   "kalshi_note": "no market",
+   "novig_over": 0.5083149711054754
+  },
+  {
+   "player": "Bryce Young",
+   "team": "CAR",
+   "market": "pass_int",
+   "line": 0.5,
+   "over_odds": -122,
+   "under_odds": -103,
+   "n_models": 2,
+   "n_over": 2,
+   "n_under": 0,
+   "avg_p_over": 0.7022337103853127,
+   "avg_p_yes": null,
+   "implied_over": 0.5495495495495496,
+   "implied_under": 0.5073891625615764,
+   "hit_rate": null,
+   "models": [
+    {
+     "source": "espn_proj",
+     "value": 0.756199417,
+     "p": 0.6653099822901186
+    },
+    {
+     "source": "propsims",
+     "value": 1.0,
+     "p": 0.7391574384805069
+    }
+   ],
+   "kalshi_over": null,
+   "kalshi_note": "no market",
+   "novig_over": 0.5199445750755795
+  },
+  {
+   "player": "Jalen Coker",
+   "team": "CAR",
+   "market": "rush_att",
+   "line": null,
+   "over_odds": null,
+   "under_odds": null,
+   "n_models": 1,
+   "n_over": 0,
+   "n_under": 0,
+   "avg_p_over": null,
+   "avg_p_yes": null,
+   "implied_over": null,
+   "implied_under": null,
+   "hit_rate": null,
+   "models": [
+    {
+     "source": "espn_proj",
+     "value": 0.245573478,
+     "p": null
+    }
+   ]
+  },
+  {
+   "player": "Jalen Coker",
+   "team": "CAR",
+   "market": "rush_yds",
+   "line": null,
+   "over_odds": null,
+   "under_odds": null,
+   "n_models": 1,
+   "n_over": 0,
+   "n_under": 0,
+   "avg_p_over": null,
+   "avg_p_yes": null,
+   "implied_over": null,
+   "implied_under": null,
+   "hit_rate": null,
+   "models": [
+    {
+     "source": "espn_proj",
+     "value": 1.215485702,
+     "p": null
+    }
+   ]
+  },
+  {
+   "player": "Bryce Young",
+   "team": "CAR",
+   "market": "rush_att",
+   "line": null,
+   "over_odds": null,
+   "under_odds": null,
+   "n_models": 1,
+   "n_over": 0,
+   "n_under": 0,
+   "avg_p_over": null,
+   "avg_p_yes": null,
+   "implied_over": null,
+   "implied_under": null,
+   "hit_rate": null,
+   "models": [
+    {
+     "source": "espn_proj",
+     "value": 1.673533092,
+     "p": null
+    }
+   ]
+  }
+ ]
+}

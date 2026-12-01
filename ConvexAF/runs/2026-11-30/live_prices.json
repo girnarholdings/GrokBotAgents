@@ -1,0 +1,123 @@
+{
+ "fetched_at": "2026-12-01T02:22:30.350346Z",
+ "summary": {
+  "kalshi_live": 390,
+  "kalshi_total": 390,
+  "poly_live": 306,
+  "poly_total": 306,
+  "errors": [],
+  "seconds": 2.15,
+  "kalshi_events": 9,
+  "poly_events": 1
+ },
+ "legs": [
+  {
+   "leg": "irving_u",
+   "label": "Bucky Irving U83.5 rush yds",
+   "ticker": "KXNFLRSHYDS-26NOV30CARTB-TBBIRVING7-80",
+   "event": "KXNFLRSHYDS-26NOV30CARTB",
+   "url": "https://kalshi.com/markets/kxnflrshyds/pro-football-rushing-yards/kxnflrshyds-26nov30cartb",
+   "kalshi_live": 0.501,
+   "kalshi_snapshot": 0.5289999999999999,
+   "poly_live": null,
+   "poly_snapshot": null,
+   "note": "interp 80+ (0.555) / 90+ (0.415)"
+  },
+  {
+   "leg": "mayfield_u",
+   "label": "Baker Mayfield U206.5 pass yds",
+   "ticker": "KXNFLPASSYDS-26NOV30CARTB-TBBMAYFIELD6-200",
+   "event": "KXNFLPASSYDS-26NOV30CARTB",
+   "url": "https://kalshi.com/markets/kxnflpassyds/pro-football-passing-yards/kxnflpassyds-26nov30cartb",
+   "kalshi_live": 0.3638,
+   "kalshi_snapshot": 0.527,
+   "poly_live": null,
+   "poly_snapshot": null,
+   "note": "interp 200+ (0.695) / 225+ (0.485)"
+  },
+  {
+   "leg": "hubbard_atd",
+   "label": "Chuba Hubbard anytime TD",
+   "ticker": "KXNFLTD-26NOV30CARTB-CARCHUBBARD30-1",
+   "event": "KXNFLTD-26NOV30CARTB",
+   "url": "https://kalshi.com/markets/kxnfltd/pro-football-touchdowns/kxnfltd-26nov30cartb",
+   "kalshi_live": 1.0,
+   "kalshi_snapshot": 0.485,
+   "poly_live": null,
+   "poly_snapshot": null,
+   "note": "1+ TD"
+  },
+  {
+   "leg": "metchie_o",
+   "label": "John Metchie III O7.5 rec yds",
+   "ticker": "KXNFLRECYDS-26NOV30CARTB-CARJMETCHIE13-10",
+   "event": "KXNFLRECYDS-26NOV30CARTB",
+   "url": "https://kalshi.com/markets/kxnflrecyds/pro-football-receiving-yards/kxnflrecyds-26nov30cartb",
+   "kalshi_live": 0.315,
+   "kalshi_snapshot": 0.485,
+   "poly_live": null,
+   "poly_snapshot": null,
+   "note": "proxy 10+ rung (line outside ladder)"
+  },
+  {
+   "leg": "car_spread",
+   "label": "Panthers +3.5",
+   "ticker": "KXNFLSPREAD-26NOV30CARTB-TB4",
+   "event": "KXNFLSPREAD-26NOV30CARTB",
+   "url": "https://kalshi.com/markets/kxnflspread/pro-football-spread/kxnflspread-26nov30cartb",
+   "kalshi_live": 0.895,
+   "kalshi_snapshot": 0.515,
+   "poly_live": 0.815,
+   "poly_snapshot": 0.515,
+   "note": "1 \u2212 'Tampa Bay wins by over 3.5'"
+  },
+  {
+   "leg": "evans_o",
+   "label": "Mitchell Evans O9.5 rec yds",
+   "ticker": "KXNFLRECYDS-26NOV30CARTB-CARMEVANS84-10",
+   "event": "KXNFLRECYDS-26NOV30CARTB",
+   "url": "https://kalshi.com/markets/kxnflrecyds/pro-football-receiving-yards/kxnflrecyds-26nov30cartb",
+   "kalshi_live": 0.345,
+   "kalshi_snapshot": 0.505,
+   "poly_live": null,
+   "poly_snapshot": null,
+   "note": "exact 10+"
+  },
+  {
+   "leg": "gainwell_atd",
+   "label": "Kenny Gainwell anytime TD",
+   "ticker": "KXNFLTD-26NOV30CARTB-TBKGAINWELL1-1",
+   "event": "KXNFLTD-26NOV30CARTB",
+   "url": "https://kalshi.com/markets/kxnfltd/pro-football-touchdowns/kxnfltd-26nov30cartb",
+   "kalshi_live": 0.165,
+   "kalshi_snapshot": 0.235,
+   "poly_live": null,
+   "poly_snapshot": null,
+   "note": "1+ TD"
+  },
+  {
+   "leg": "godwin_rec",
+   "label": "Chris Godwin O2.5 receptions",
+   "ticker": "KXNFLREC-26NOV30CARTB-TBCGODWIN14-3",
+   "event": "KXNFLREC-26NOV30CARTB",
+   "url": "https://kalshi.com/markets/kxnflrec/pro-football-player-receptions/kxnflrec-26nov30cartb",
+   "kalshi_live": 0.615,
+   "kalshi_snapshot": 0.535,
+   "poly_live": null,
+   "poly_snapshot": null,
+   "note": "exact 3+"
+  },
+  {
+   "leg": "tmcmillan_ftd",
+   "label": "Tetairoa McMillan first TD",
+   "ticker": "KXNFLFIRSTTD-26NOV30CARTB-CARTMCMILLAN4",
+   "event": "KXNFLFIRSTTD-26NOV30CARTB",
+   "url": "https://kalshi.com/markets/kxnflfirsttd/pro-football-first-touchdown/kxnflfirsttd-26nov30cartb",
+   "kalshi_live": 0.0,
+   "kalshi_snapshot": 0.07500000000000001,
+   "poly_live": null,
+   "poly_snapshot": null,
+   "note": "first TD"
+  }
+ ]
+}
