@@ -1,0 +1,56 @@
+{
+ "KXNFLFIRSTTD-26DEC03KCLAR": {
+  "series": "KXNFLFIRSTTD",
+  "series_title": "Pro Football First Touchdown",
+  "event_title": "Kansas City vs Los Angeles R: 1st Touchdown",
+  "url": "https://kalshi.com/markets/kxnflfirsttd/pro-football-first-touchdown/kxnflfirsttd-26dec03kclar",
+  "verified": false,
+  "page_title": "error Command '['/usr/bin/google-chrome', '--headless=new', '--no-sandbox', '--disable-gpu', '--virtual-time-budget=12000', '--dump-dom', 'https://kalshi.com/markets/kxnflfirsttd/pro-football-first-touchdown/kxnflfirsttd-26dec03kclar']' timed out after 60 seconds",
+  "checked_at": "7:22 PM ET"
+ },
+ "KXNFLGAME-26DEC03KCLAR": {
+  "series": "KXNFLGAME",
+  "series_title": "NFL Game",
+  "event_title": "Kansas City vs Los Angeles R",
+  "url": "https://kalshi.com/markets/kxnflgame/nfl-game/kxnflgame-26dec03kclar",
+  "verified": true,
+  "page_title": "Chiefs vs. Rams Odds & Prediction, Dec 3 | Kalshi | canonical: https://kalshi.com/matchups/nfl/chiefs-vs-rams",
+  "checked_at": "7:22 PM ET"
+ },
+ "KXNFLREC-26DEC03KCLAR": {
+  "series": "KXNFLREC",
+  "series_title": "Pro Football Player Receptions",
+  "event_title": "Kansas City vs Los Angeles R: Receptions",
+  "url": "https://kalshi.com/markets/kxnflrec/pro-football-player-receptions/kxnflrec-26dec03kclar",
+  "verified": true,
+  "page_title": "KC Chiefs vs LA Rams: Receptions NFL Odds & Predictions | canonical: https://kalshi.com/markets/kxnflrec/pro-football-player-receptions/kxnflrec-26dec03kclar",
+  "checked_at": "7:22 PM ET"
+ },
+ "KXNFLRECYDS-26DEC03KCLAR": {
+  "series": "KXNFLRECYDS",
+  "series_title": "Pro Football Receiving Yards",
+  "event_title": "Kansas City vs Los Angeles R: Receiving Yards",
+  "url": "https://kalshi.com/markets/kxnflrecyds/pro-football-receiving-yards/kxnflrecyds-26dec03kclar",
+  "verified": true,
+  "page_title": "KC Chiefs vs LA Rams: Receiving Yards NFL Odds & Predictions | canonical: https://kalshi.com/markets/kxnflrecyds/pro-football-receiving-yards/kxnflrecyds-26dec03kclar",
+  "checked_at": "7:22 PM ET"
+ },
+ "KXNFLSPREAD-26DEC03KCLAR": {
+  "series": "KXNFLSPREAD",
+  "series_title": "Pro Football Spread",
+  "event_title": "Kansas City vs Los Angeles R: Spread",
+  "url": "https://kalshi.com/markets/kxnflspread/pro-football-spread/kxnflspread-26dec03kclar",
+  "verified": true,
+  "page_title": "KC Chiefs vs LA Rams: Spread NFL Odds & Predictions | canonical: https://kalshi.com/markets/kxnflspread/pro-football-spread/kxnflspread-26dec03kclar",
+  "checked_at": "7:22 PM ET"
+ },
+ "KXNFLTOTAL-26DEC03KCLAR": {
+  "series": "KXNFLTOTAL",
+  "series_title": "Pro Football Total Points",
+  "event_title": "Kansas City vs Los Angeles R: Total Points",
+  "url": "https://kalshi.com/markets/kxnfltotal/pro-football-total-points/kxnfltotal-26dec03kclar",
+  "verified": true,
+  "page_title": "KC Chiefs vs LA Rams: Total Points NFL Odds & Predictions | canonical: https://kalshi.com/markets/kxnfltotal/pro-football-total-points/kxnfltotal-26dec03kclar",
+  "checked_at": "7:22 PM ET"
+ }
+}

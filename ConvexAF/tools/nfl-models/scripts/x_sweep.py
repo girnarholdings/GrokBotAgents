@@ -21,7 +21,8 @@ from zoneinfo import ZoneInfo
 
 ROOT = Path("/workspace/nfl-models")
 ET = ZoneInfo("America/New_York")
-TEAM_KW = {"CAR": ["Panthers", "Carolina", "#KeepPounding"], "TB": ["Buccaneers", "Bucs", "Tampa", "#GoBucs"]}
+TEAM_KW = {"CAR": ["Panthers", "Carolina", "#KeepPounding"], "TB": ["Buccaneers", "Bucs", "Tampa", "#GoBucs"],
+          "KC": ["Chiefs", "Kansas City", "#ChiefsKingdom"], "LAR": ["Rams", "#RamsHouse"]}
 
 
 def handles():

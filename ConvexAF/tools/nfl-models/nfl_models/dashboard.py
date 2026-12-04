@@ -160,13 +160,23 @@ def build_legs(picks, props, pm, run):
             r["poly_note"] = "no Polymarket prop market"
         elif L["kind"] == "game":
             r["price"] = L["price"]; r["implied"] = implied(L["price"])
-            if cons:
-                away = L["label"].lower().startswith(("panthers", "car")) or cons["away"] in L["label"]
+            if cons and L.get("market") == "total":
+                over = L.get("side", "over") == "over"
+                ap = cons.get("avg_p_over")
+                r["model_p"] = None if ap is None else (ap if over else 1 - ap)
+                for m in cons["models"]:
+                    po = m.get("p_over")
+                    if po is None or m.get("total_proj") is None: continue
+                    r["models"].append((m["source"], f"total {m['total_proj']:.1f}", po if over else 1 - po))
+                r["agree"] = cons["over_count"] if over else cons["under_count"]
+                r["n_models"] = cons["over_count"] + cons["under_count"]
+            elif cons:
+                away = L.get("side") == "away" or (L.get("side") != "home" and (L["label"].lower().startswith(("panthers", "car")) or cons["away"] in L["label"]))
                 r["model_p"] = cons["avg_p_home_cover"] and (1 - cons["avg_p_home_cover"] if away else cons["avg_p_home_cover"])
                 for m in cons["models"]:
                     pc = m.get("p_home_cover")
                     if pc is None: continue
-                    r["models"].append((m["source"], f"TB by {m['spread_proj']:.1f}", 1 - pc if away else pc))
+                    r["models"].append((m["source"], f"{cons['home']} by {m['spread_proj']:.1f}", 1 - pc if away else pc))
                 r["agree"] = cons["away_cover_count"] if away else cons["home_cover_count"]
                 r["n_models"] = cons["n_models"]
             x = next((x for x in km if x["ticker"] == kz.get("ticker")), None)

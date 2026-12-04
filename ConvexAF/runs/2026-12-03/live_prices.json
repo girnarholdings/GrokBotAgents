@@ -1,0 +1,111 @@
+{
+ "fetched_at": "2026-12-04T00:20:58.585629Z",
+ "summary": {
+  "kalshi_live": 444,
+  "kalshi_total": 444,
+  "poly_live": 1,
+  "poly_total": 1,
+  "errors": [],
+  "seconds": 2.09,
+  "kalshi_events": 9,
+  "poly_events": 0
+ },
+ "legs": [
+  {
+   "leg": "lar_spread",
+   "label": "Rams +1.5",
+   "ticker": "KXNFLSPREAD-26DEC03KCLAR-KC2",
+   "event": "KXNFLSPREAD-26DEC03KCLAR",
+   "url": null,
+   "kalshi_live": 0.525,
+   "kalshi_snapshot": 0.525,
+   "poly_live": null,
+   "poly_snapshot": null,
+   "note": "1 - 'Kansas City wins by over 1.5'"
+  },
+  {
+   "leg": "over",
+   "label": "Over 42.5",
+   "ticker": "KXNFLTOTAL-26DEC03KCLAR-43",
+   "event": "KXNFLTOTAL-26DEC03KCLAR",
+   "url": null,
+   "kalshi_live": 0.525,
+   "kalshi_snapshot": 0.525,
+   "poly_live": null,
+   "poly_snapshot": null,
+   "note": "Over 42.5"
+  },
+  {
+   "leg": "worthy_yds",
+   "label": "Xavier Worthy O17.5 rec yds",
+   "ticker": "KXNFLRECYDS-26DEC03KCLAR-KCXWORTHY1-15",
+   "event": "KXNFLRECYDS-26DEC03KCLAR",
+   "url": null,
+   "kalshi_live": 0.511,
+   "kalshi_snapshot": 0.511,
+   "poly_live": null,
+   "poly_snapshot": null,
+   "note": "interp 15+ (0.565) / 20+ (0.475)"
+  },
+  {
+   "leg": "downs_rec_u",
+   "label": "Josh Downs U3.5 receptions",
+   "ticker": "KXNFLREC-26DEC03KCLAR-KCJDOWNS2-4",
+   "event": "KXNFLREC-26DEC03KCLAR",
+   "url": null,
+   "kalshi_live": 0.5449999999999999,
+   "kalshi_snapshot": 0.5449999999999999,
+   "poly_live": null,
+   "poly_snapshot": null,
+   "note": "exact 4+"
+  },
+  {
+   "leg": "downs_yds_u",
+   "label": "Josh Downs U39.5 rec yds",
+   "ticker": "KXNFLRECYDS-26DEC03KCLAR-KCJDOWNS2-40",
+   "event": "KXNFLRECYDS-26DEC03KCLAR",
+   "url": null,
+   "kalshi_live": 0.525,
+   "kalshi_snapshot": 0.525,
+   "poly_live": null,
+   "poly_snapshot": null,
+   "note": "exact 40+"
+  },
+  {
+   "leg": "gray_yds",
+   "label": "Noah Gray O11.5 rec yds",
+   "ticker": "KXNFLRECYDS-26DEC03KCLAR-KCNGRAY83-10",
+   "event": "KXNFLRECYDS-26DEC03KCLAR",
+   "url": null,
+   "kalshi_live": 0.513,
+   "kalshi_snapshot": 0.513,
+   "poly_live": null,
+   "poly_snapshot": null,
+   "note": "interp 10+ (0.565) / 15+ (0.435)"
+  },
+  {
+   "leg": "higbee_yds",
+   "label": "Tyler Higbee O28.5 rec yds",
+   "ticker": "KXNFLRECYDS-26DEC03KCLAR-LARTHIGBEE89-25",
+   "event": "KXNFLRECYDS-26DEC03KCLAR",
+   "url": null,
+   "kalshi_live": 0.501,
+   "kalshi_snapshot": 0.501,
+   "poly_live": null,
+   "poly_snapshot": null,
+   "note": "interp 25+ (0.565) / 30+ (0.485)"
+  },
+  {
+   "leg": "higbee_ftd",
+   "label": "Tyler Higbee first TD",
+   "ticker": "KXNFLFIRSTTD-26DEC03KCLAR-LARTHIGBEE89",
+   "event": "KXNFLFIRSTTD-26DEC03KCLAR",
+   "url": null,
+   "kalshi_live": 0.045,
+   "kalshi_snapshot": 0.045,
+   "poly_live": null,
+   "poly_snapshot": null,
+   "note": "first TD"
+  }
+ ]
+}

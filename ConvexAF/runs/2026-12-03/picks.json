@@ -1,0 +1,75 @@
+{
+ "game_id": "KC@LAR",
+ "title": "Kansas City Chiefs @ Los Angeles Rams",
+ "subtitle": "Thursday Night Football · Week 13 · SoFi Stadium · Prime Video",
+ "kickoff_et": "Thu Dec 3, 2026 · 8:15 PM ET",
+ "line_note": "Sportsbook line at 7:17 PM ET (RotoWire feed): LAR +1.5 (-122) / KC -1.5 (+101), total 42.5 (o-118), ML KC -113 / LAR -104. ESPN scoreboard showed KC -1.5 / 43.5. Opened LAR -3.5. Kalshi/Polymarket re-priced live at render.",
+ "final_state_at": "7:20 PM ET (official inactives out)",
+ "top_slip": "A",
+ "legs": {
+  "lar_spread": {"kind": "game", "market": "spread", "side": "home", "label": "Rams +1.5", "price": -122,
+   "kalshi": {"series": "KXNFLSPREAD", "ticker": "KXNFLSPREAD-26DEC03KCLAR-KC2", "invert": true, "desc": "1 - 'Kansas City wins by over 1.5'"},
+   "bear": "Line moved 5 pts toward KC since open (LAR -3.5 to +1.5); Nacua and Adams on IR; public is on KC (78% bets / 86% $ on ML), so the move is partly injury, partly public. Kept: 6 of 7 models + 4 X model accounts on LAR; Rams won 5 straight allowing 12.4 ppg; KC missing RG Trey Smith + RT Jaylon Moore; Butker benched for Justin Tucker."},
+  "over": {"kind": "game", "market": "total", "side": "over", "label": "Over 42.5", "price": -118,
+   "kalshi": {"series": "KXNFLTOTAL", "ticker": "KXNFLTOTAL-26DEC03KCLAR-43", "desc": "Over 42.5"},
+   "bear": "Total fell 44.5 to 42.5 against 75% over handle (reverse line move); Rams defense 12.4 ppg allowed over 5 games and run-heavy offense. Kept: 5-0 models over (46.7-50), ClosingLine sims 60% over 43.5, dome."},
+  "worthy_yds": {"kind": "prop", "player": "Xavier Worthy", "market": "rec_yds", "side": "over", "label": "Xavier Worthy O17.5 rec yds",
+   "kalshi": {"series": "KXNFLRECYDS", "player": "Xavier Worthy", "strikes": [15, 20]},
+   "bear": "PropSims only 19; hit 6/11. Kept: 4-0 models over (ESPN 29, Sasser 37, CL 36); WR Jalen Royals out."},
+  "downs_rec_u": {"kind": "prop", "player": "Josh Downs", "market": "receptions", "side": "under", "label": "Josh Downs U3.5 receptions",
+   "kalshi": {"series": "KXNFLREC", "player": "Josh Downs", "strikes": [4]},
+   "bear": "Royals out could push slot targets up; hit 6/12 over. Kept: 4-0 models under (2.0-3.0)."},
+  "downs_yds_u": {"kind": "prop", "player": "Josh Downs", "market": "rec_yds", "side": "under", "label": "Josh Downs U39.5 rec yds",
+   "kalshi": {"series": "KXNFLRECYDS", "player": "Josh Downs", "strikes": [40]},
+   "bear": "Hit 7/12 over this season; one long catch beats it. Kept: 4-0 models under (22.6-36)."},
+  "gray_yds": {"kind": "prop", "player": "Noah Gray", "market": "rec_yds", "side": "over", "label": "Noah Gray O11.5 rec yds",
+   "kalshi": {"series": "KXNFLRECYDS", "player": "Noah Gray", "strikes": [10, 15]},
+   "bear": "TE2 behind active Kelce; only 2 models. Hit 7/11; Royals out adds snaps."},
+  "higbee_yds": {"kind": "prop", "player": "Tyler Higbee", "market": "rec_yds", "side": "over", "label": "Tyler Higbee O28.5 rec yds",
+   "kalshi": {"series": "KXNFLRECYDS", "player": "Tyler Higbee", "strikes": [25, 30]},
+   "bear": "Hit 3/11; Sasser 26.3 under. Kept: Nacua + Adams on IR, CL 45, PropSims 35; KC #2 vs pass (EPA) is the risk."},
+  "higbee_ftd": {"kind": "first_td", "player": "Tyler Higbee", "label": "Tyler Higbee first TD", "price": 1900,
+   "model": {"p": 0.061, "source": "ATD-share method: model xTD 0.297 / 4.89 game xTD (our avg of ClosingLine + PropSims ATD)"},
+   "kalshi": {"series": "KXNFLFIRSTTD", "player": "Tyler Higbee"},
+   "bear": "Longshot. Price shown is the Kalshi ask (5c ~ +1900); no sportsbook first-TD price in our feed. Rams red-zone targets thin out with both WRs on IR."}
+ },
+ "slips": [
+  {"id": "A", "name": "Rams cover + KC WR split", "legs": ["lar_spread", "worthy_yds", "downs_rec_u"], "corr": "Worthy over and Downs under share KC targets (mildly positive). A Rams cover with KC trailing late can add KC pass volume (mixed for Downs under). Same game: SGP will reprice."},
+  {"id": "B", "name": "Over + KC TE2", "legs": ["over", "gray_yds"], "corr": "Positive: more scoring means more KC passing. Same game."},
+  {"id": "C", "name": "Downs under + Higbee over", "legs": ["downs_yds_u", "higbee_yds"], "corr": "Roughly independent (different offenses). Same game."},
+  {"id": "D", "name": "Hail mary", "legs": ["higbee_ftd"], "corr": "Single."}
+ ],
+ "cuts": [
+  {"leg": "Emmett Johnson O15.5 rec yds / O2.5 receptions / anytime TD", "why": "Kenneth Walker III returns tonight (no designation). Sasser/ClosingLine Emmett numbers look stale (CL has Walker at 28.7 rush yds). ESPN 18.5 and PropSims 16 sit near the line; Kalshi receptions .385 below .418 book."},
+  {"leg": "Xavier Worthy O1.5 receptions (-161)", "why": "Kalshi .575 is 4.2 pts under the .617 book implied and PropSims median is 2 (right on the line). Kept the yards leg instead."},
+  {"leg": "Matthew Stafford O214.5 pass yds", "why": "Only 2 models; Rams run-heavy without Nacua and Adams; KC #2 vs pass by EPA; Kalshi .509 below .528."},
+  {"leg": "Patrick Mahomes O243.5 pass yds", "why": "Kalshi .493 is 3.7 under book; KC missing two starting OL vs Rams front; thepowerrank calls the number a big ask."},
+  {"leg": "Colby Parkinson O20.5 rec yds", "why": "Hit 2/9 despite 3-0 models."},
+  {"leg": "Kyren Williams O38.5 rush yds", "why": "Toe (active), Corum leading the backfield, PropSims 36 under."}
+ ],
+ "fades": [
+  {"leg": "Kenneth Walker III anytime TD (-135)", "why": "Model average .493 vs .574 implied (PE 60.8% is the outlier)"},
+  {"leg": "Blake Corum anytime TD (-140)", "why": "Model average .522 vs .583 implied"},
+  {"leg": "Travis Kelce anytime TD (+225)", "why": "Model average .231 vs .308 implied"},
+  {"leg": "Patrick Mahomes anytime TD (+650)", "why": "Model average .085 vs .133 implied"}
+ ],
+ "inactives": {
+  "KC": ["K Harrison Butker (benched; Justin Tucker kicks)", "QB Garrett Nussmeier (3rd QB)", "G Trey Smith", "OT Jaylon Moore", "OL Joshua Ezeudu", "DT Peter Woods", "DT Omarr Norman-Lott"],
+  "LAR": ["QB Ty Simpson (3rd QB)", "C Coleman Shelton", "DE Larrell Murchison", "OLB Darryl Peterson III", "OLB Desjuan Johnson"]
+ },
+ "news": [
+  "Official inactives posted ~6:48 PM ET (Sarah Barshop 6:48 PM, Cameron DaSilva 6:55 PM). Mahomes, Kelce, Kenneth Walker III and Kyren Williams (toe) active.",
+  "Butker benched; 37-year-old Justin Tucker elevated (James Palmer 6:57 PM ET).",
+  "Rams WRs Puka Nacua and Davante Adams on IR; Konata Mumpfield leads LAR receivers.",
+  "KC WR Jalen Royals out.",
+  "Dome (SoFi); weather not a factor."
+ ],
+ "sources_used": ["Armchair Logan", "David Sasser", "ClosingLine", "DRatings", "ESPN FPI + projections", "Dimers", "nfelo", "Sam the Model Man (game page)", "FantasyPros", "PropSims", "Prediction_Eng (X)", "closinglineus (X)", "ArmChairLogan (X)", "Room44B (X)", "Sportsbook prices via RotoWire", "DK Network splits", "VegasInsider openers", "Kalshi public API", "Polymarket US gateway", "ESPN summary/injuries", "Beat reporters on X (Barshop, DaSilva, Palmer, Arrowhead Pride)"],
+ "sources_failed": ["xEP site (404)", "WhizardData (SSL)", "MySpariEdge site (JS only)", "PropsMadeEasy (Wix shell)", "numberFire / 4for4 / FantasyLabs / FanDuel Research (no tables)", "Prediction Engine site (placeholder)", "Football Gold (403)", "Waldman (SSL)", "AlphaSI (404)", "Polymarket gamma (no game-line event for this slug)", "Sam's props/first-TD pages (members-only)"],
+ "caveats": [
+  "Sportsbook prices are the 7:17 PM ET pull. Kalshi/Polymarket prices are fetched live each time this dashboard renders.",
+  "All legs are from one game; same-game parlay pricing will differ from the straight-multiplied odds shown.",
+  "Model % is the simple average of listed models with no calibration adjustment.",
+  "Analysis only. No bets placed, nothing posted."
+ ]
+}
