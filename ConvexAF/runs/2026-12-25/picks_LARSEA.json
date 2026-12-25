@@ -3,9 +3,9 @@
   "title": "Los Angeles Rams @ Seattle Seahawks",
   "subtitle": "Christmas Night · Week 16 · Lumen Field · Fox",
   "kickoff_et": "Fri Dec 25, 2026 · 8:15 PM ET",
-  "line_note": "Sportsbook line at 9:14 AM ET (RotoWire feed): SEA -3.5 (-110) / LAR +3.5 (-109), total 38.5 (o-114 / u-105), ML LAR +168 / SEA -201. Opened SEA -4.5 / 41.5. Lumen Field weather: 45°F, 10 mph gusts, 20% precip. Kalshi/Polymarket re-priced live at render.",
-  "final_state_at": "9:20 AM ET (pre-inactives; official inactives ~6:45 PM ET)",
-  "top_slip": "A",
+  "line_note": "Sportsbook line at inactives check (ESPN/DraftKings, 6:52 PM ET): SEA -3.5, total 38.5 (unchanged from 9:14 AM ET: SEA -3.5 -110 / LAR +3.5 -109, total 38.5 o-114 / u-105). Lumen Field weather: 45°F, 10 mph gusts, 38% precip (up from 20% this morning). Kalshi/Polymarket re-priced live at render.",
+  "final_state_at": "6:52 PM ET (post-inactives; kickoff 8:15 PM ET)",
+  "top_slip": "B",
   "legs": {
     "wilson_rush_o": {
       "kind": "prop",
@@ -21,7 +21,7 @@
           70
         ]
       },
-      "bear": "Seahawks elevated Joe Mixon from the practice squad (first NFL game in ~2 years) to spell Wilson; LAR EDGE Myles Garrett is Questionable (knee). Kept: Zach Charbonnet OUT (concussion) & George Holani IR; 2-0 models crush 62.5 (CL 89.0, ESPN 71.7; avg 72.9% vs 53.1% imp), @closinglineus bumped Wilson 7.2 -> 16.2 PPR, @dfskitchen #1 RB value, LAR LB Omar Speights OUT, and Kalshi live 52.3% is near break-even."
+      "bear": "POST-INACTIVES CUT: Seahawks elevated Joe Mixon from the practice squad and NFL Network / PFT reported Mixon is expected to start (Bob Condotta saw warmups go Wilson -> Mixon -> Velus Jones Jr., confirming at best a committee split). Simultaneously, LAR EDGE Myles Garrett (knee) is ACTIVE. Kalshi crashed to 38.5% on 60+ (0.38/0.39) and 28.0% on 70+ (0.27/0.29), interpolating O62.5 to ~35.9% vs 53.1% book break-even (-17.2 pts; was 52.3% this morning; even 50+ is only 50.5%). Clear cut."
     },
     "barner_rec_o": {
       "kind": "prop",
@@ -37,7 +37,7 @@
           20
         ]
       },
-      "bear": "LAR allows 3rd-fewest pass yds/g and total is low (38.5); Kalshi 50.5% is 1.4 pts under book implied 51.9%. Kept: 2-0 models well over (CL 38.5, ESPN 27.9; avg 71.1% = +19.2% edge), @closinglineus explicitly bumped Barner 8.7 -> 10.9 PPR with Charbonnet out, and LAR LB Omar Speights is OUT."
+      "bear": "POST-INACTIVES HOLD (standalone single after Wilson cut): AJ Barner is active; Zach Charbonnet (concussion) and WR Irvin Charles (ribs) are INACTIVE for SEA; LAR LB Omar Speights (knee) is INACTIVE. Myles Garrett (knee) is ACTIVE (pass-rush headwind, though can also force quicker TE checkdowns). 2-0 models stay far over (CL 38.5, ESPN 27.9; avg 71.1%). Kalshi 15+ mid 58.5% (0.58/0.59) and 20+ mid 48.0% (0.47/0.49), interpolating O19.5 to ~49.1% vs 51.9% book break-even (-2.8 pts; morning Kalshi 50.5%)."
     },
     "lar_spread": {
       "kind": "game",
@@ -51,7 +51,7 @@
         "invert": true,
         "desc": "1 - 'Seattle wins by over 3.5'"
       },
-      "bear": "Puka Nacua & Davante Adams both on IR; Myles Garrett Questionable (knee); Kalshi 50.5% sits 1.7 pts below book implied 52.2%. Kept: 5 of 7 models on LAR +3.5 (SEA -1.6 to -3.2), @dfskitchen 10k sims 53.8% LAR +3.5, @MySpariEdge SEA ML 62.3% vs 66.8% implied, and sharp line move SEA -4.5 -> -3.5 against 62% SEA handle."
+      "bear": "POST-INACTIVES HOLD: LAR EDGE Myles Garrett (knee) is ACTIVE — major defensive upgrade. No surprise Rams inactives (Omar Speights, QB3 Ty Simpson, Larrell Murchison, Desjuan Johnson, Maximus Pulley, Brennan Presley; Nacua/Adams/McClendon on IR). SEA missing Charbonnet, CB Josh Jobe, WR Irvin Charles, and depth OTs Bobby Hart & Chase Lundt. 5 of 7 models remain on LAR +3.5. Kalshi SEA -3.5 mid 51.5% (0.51/0.52) -> LAR +3.5 is 48.5% vs 52.2% break-even (-3.7 pts; morning 50.5%). Polymarket US ML LAR 36.0%, Kalshi ML LAR 34.5%."
     },
     "over_385": {
       "kind": "game",
@@ -64,7 +64,7 @@
         "ticker": "KXNFLTOTAL-26DEC25LARSEA-39",
         "desc": "Over 38.5"
       },
-      "bear": "Total dropped 41.5 -> 38.5 against 76% over handle (RLM); Nacua & Adams on IR; both pass defenses rank top-3; @dfskitchen 10k sims project 36 (SEA 20, LAR 16). Kept: 5-0 game models over (41.4 to 44.8; avg 63.7% vs 53.3% implied = +10.4% edge), and 38.5 is a very low NFL floor."
+      "bear": "POST-INACTIVES HOLD: ESPN/DraftKings total still 38.5. Myles Garrett ACTIVE and 38% precip at Lumen Field (up from 20%) add scoring friction, but 5-0 game models remain over (41.4–44.8; avg 63.7% vs 53.3% implied = +10.4% edge) and SEA CB Josh Jobe is OUT. Kalshi Over 38.5 mid 50.5% (0.50/0.51) vs 53.3% break-even (-2.8 pts; Over 37.5 is 53.5%)."
     },
     "parkinson_ftd": {
       "kind": "first_td",
@@ -79,18 +79,19 @@
         "series": "KXNFLFIRSTTD",
         "player": "Colby Parkinson"
       },
-      "bear": "True longshot priced off Kalshi (~4.5c = +2122); Rams offense is depleted without Nacua/Adams. Kept: 6.8% ATD-share vs 4.5% Kalshi (+2.3% raw edge), and @dfskitchen ranks Parkinson #1 TE DFS value ($3,500) as red-zone targets funnel to LAR TEs."
+      "bear": "POST-INACTIVES HOLD: Colby Parkinson is active; Davante Adams & Puka Nacua remain on IR, and SEA CB Josh Jobe is INACTIVE. Kalshi first TD unchanged at bid 0.04 / ask 0.05 (mid 4.5%, +2122 implied) vs 6.8% model ATD-share (+2.3% raw edge)."
     }
   },
   "slips": [
     {
       "id": "A",
-      "name": "SLATE TOP PICK: Charbonnet-out SEA duo",
+      "name": "CUT after inactives: Wilson O62.5 removed; AJ Barner O19.5 holds as standalone single",
       "legs": [
         "wilson_rush_o",
         "barner_rec_o"
       ],
-      "corr": "Mildly positive: both benefit from Zach Charbonnet being ruled OUT and LAR LB Omar Speights OUT; Wilson rushing success opens play-action TE targets for Barner. Same game: SGP will reprice."
+      "corr": "Emanuel Wilson O62.5 rush yds cut after Joe Mixon elevated/reported to start and Myles Garrett active (Kalshi O62.5 crashed 52.3% -> 35.9%). AJ Barner O19.5 rec yds still holds as a standalone single.",
+      "status": "cut"
     },
     {
       "id": "B",
@@ -99,7 +100,8 @@
         "lar_spread",
         "over_385"
       ],
-      "corr": "Mildly positive: Rams staying within 3.5 requires LAR to score 17+ pts, which helps clear a low 38.5 total. Same game."
+      "corr": "Mildly positive: Rams staying within 3.5 requires LAR to score 17+ pts, which helps clear a low 38.5 total. Myles Garrett active boosts LAR +3.5. Same game.",
+      "status": "hold"
     },
     {
       "id": "C",
@@ -107,10 +109,15 @@
       "legs": [
         "parkinson_ftd"
       ],
-      "corr": "Single longshot."
+      "corr": "Single longshot.",
+      "status": "hold"
     }
   ],
   "cuts": [
+    {
+      "leg": "Emanuel Wilson O62.5 rush yds (-113)",
+      "why": "POST-INACTIVES CUT: Seahawks elevated Joe Mixon (reported by NFL Network/PFT to start; warmups went Wilson -> Mixon -> Velus Jones Jr.) and LAR EDGE Myles Garrett (knee) is ACTIVE. Kalshi O62.5 plunged from 52.3% to ~35.9% (60+ 38.5%, 70+ 28.0%) vs 53.1% book break-even (-17.2 pts). Slip A parlay broken; AJ Barner O19.5 holds as a single."
+    },
     {
       "leg": "Matthew Stafford O197.5 pass yds (-113)",
       "why": "MATCHUP + INJURY CUT: @MySpariEdge flags SEA as the #1 pass defense in the NFL (180.0 pass yds/g allowed), Puka Nacua & Davante Adams are both on IR, and Kalshi live 49.6% is 3.5 pts below book implied 53.1%."
@@ -121,7 +128,7 @@
     },
     {
       "leg": "Cooper Kupp O20.5 rec yds (-110)",
-      "why": "DEPTH CUT: Sasser projects just 21.5 (barely over 20.5), LAR is #3 pass defense, hit 7/14, and Wilson + Barner are cleaner SEA plays."
+      "why": "DEPTH CUT: Sasser projects just 21.5 (barely over 20.5), LAR is #3 pass defense, hit 7/14, and Barner is a cleaner SEA receiving play."
     }
   ],
   "fades": [
@@ -136,25 +143,36 @@
   ],
   "inactives": {
     "SEA": [
-      "RB Zach Charbonnet (Out - concussion)",
-      "CB Josh Jobe (Out)",
+      "RB Zach Charbonnet (Inactive - Concussion)",
+      "CB Josh Jobe (Inactive - Knee)",
+      "WR Irvin Charles (Inactive - Ribs)",
+      "QB Nick Mullens (Inactive - Emergency QB3)",
+      "T Bobby Hart (Inactive)",
+      "T Chase Lundt (Inactive)",
+      "DT Deven Eastern (Inactive)",
       "CB Julian Neal (IR)",
       "RB George Holani (IR)",
-      "WR Irv Charles (Questionable)"
+      "RB Joe Mixon (ACTIVE - Elevated from PS; reported to start)"
     ],
     "LAR": [
+      "LB Omar Speights (Inactive - Knee)",
+      "QB Ty Simpson (Inactive - Emergency QB3)",
+      "DE Larrell Murchison (Inactive)",
+      "OLB Desjuan Johnson (Inactive)",
+      "S Maximus Pulley (Inactive)",
+      "WR Brennan Presley (Inactive)",
       "WR Puka Nacua (IR)",
       "WR Davante Adams (IR)",
       "OT Warren McClendon Jr. (IR)",
-      "LB Omar Speights (Out)",
-      "DE Myles Garrett (Questionable - knee)"
+      "DE Myles Garrett (ACTIVE - Knee)"
     ]
   },
   "news": [
-    "Pre-inactives report (9:20 AM ET); official inactives drop ~6:45 PM ET for 8:15 PM ET kickoff.",
-    "SEA RB Zach Charbonnet officially OUT (concussion); Emanuel Wilson is the lead back (14.25 carries/g last 4), with Joe Mixon elevated from the practice squad as backup.",
-    "LAR WRs Puka Nacua and Davante Adams remain on IR; EDGE Myles Garrett is Questionable (knee) — critical 6:45 PM ET recheck.",
-    "Weather at Lumen Field: 45°F, 10 mph gusts, 20% precip (manageable)."
+    "Post-inactives (6:52 PM ET): Emanuel Wilson O62.5 rush yds CUT (Slip A parlay broken; AJ Barner O19.5 holds as standalone single). Slip B (Rams +3.5, Over 38.5) and Slip C (Colby Parkinson first TD) HOLD.",
+    "Official Rams inactives (@NateAtkins_, 6:48 PM ET): LB Omar Speights, QB Ty Simpson (QB3), DE Larrell Murchison, OLB Desjuan Johnson, S Maximus Pulley, WR Brennan Presley. Star EDGE Myles Garrett (knee) is ACTIVE.",
+    "Official Seahawks inactives (@seahawksPR, 6:51 PM ET): QB Nick Mullens (QB3), RB Zach Charbonnet, CB Josh Jobe, T Bobby Hart, T Chase Lundt, WR Irvin Charles, DT Deven Eastern.",
+    "Seahawks RB split: Joe Mixon officially elevated from practice squad; NFL Network / PFT reported Mixon is expected to start, while Bob Condotta (@bcondotta, 6:40 PM ET) observed early RB warmup rotation Emanuel Wilson -> Joe Mixon -> Velus Jones Jr. Market slashed Wilson's rushing line from 62.5 to ~50.",
+    "Sportsbook game line (ESPN/DraftKings, 6:52 PM ET): SEA -3.5, total 38.5 (unchanged). Weather at Lumen Field: 45°F, 10 mph gusts, 38% precip."
   ],
   "sources_used": [
     "Armchair Logan (API)",
@@ -172,13 +190,13 @@
     "MySpariEdge (X 10k sims + H2H)",
     "Football Gold (X weather model)",
     "xEP Network (X matchups)",
-    "Sportsbook lines via RotoWire",
+    "Sportsbook lines via RotoWire + ESPN/DraftKings",
     "DK Network splits",
     "VegasInsider openers",
-    "Kalshi public API (live)",
-    "Polymarket US gateway (live)",
+    "Kalshi public API (live 6:52 PM ET)",
+    "Polymarket US gateway (live 6:52 PM ET)",
     "ESPN summary/injuries/weather",
-    "Beat reporters on X (Gregg Bell, TheColdLineHQ, WaiverWarrior, RotoLegends, BGMediaOnSI)"
+    "Beat reporters & official X (@seahawksPR, @NateAtkins_, @bcondotta, @gbellseattle, NFL Network, PFT)"
   ],
   "sources_failed": [
     "xEP site (404; used X)",
@@ -194,8 +212,8 @@
     "TheModelManSam / ArmChairLogan / davidsasser / jakevenomapp / hedging_henry (no NFL picks posted in 5h window as of 9:18 AM ET)"
   ],
   "caveats": [
-    "Sportsbook prices are the 9:14 AM ET pull. Kalshi/Polymarket prices are fetched live each time this dashboard renders.",
-    "Official inactives are not yet out (expected ~6:45 PM ET). Confirm Myles Garrett status and Joe Mixon role before kickoff.",
+    "Official inactives confirmed at 6:51 PM ET. Sportsbook game line checked via ESPN/DraftKings at 6:52 PM ET; prop book lines remain the 9:14 AM ET RotoWire pull. Kalshi/Polymarket prices fetched live at render.",
+    "Emanuel Wilson O62.5 rush yds was cut after inactives (Joe Mixon elevated/starting + Myles Garrett active). Slip A parlay is cut; AJ Barner O19.5 holds as a single. Slip B and Colby Parkinson first TD still stand.",
     "Same-game parlay pricing will differ from straight-multiplied odds shown.",
     "Analysis only. No bets placed, nothing posted."
   ]
