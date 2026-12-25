@@ -1,0 +1,75 @@
+{
+ "fetched_at": "2026-12-25T16:36:53.481900Z",
+ "summary": {
+  "kalshi_live": 455,
+  "kalshi_total": 455,
+  "poly_live": 300,
+  "poly_total": 300,
+  "errors": [],
+  "seconds": 2.17,
+  "kalshi_events": 9,
+  "poly_events": 1
+ },
+ "legs": [
+  {
+   "leg": "gb_spread",
+   "label": "Packers +3.5",
+   "ticker": "KXNFLSPREAD-26DEC25GBCHI-CHI4",
+   "event": "KXNFLSPREAD-26DEC25GBCHI",
+   "url": "https://kalshi.com/markets/kxnflspread/pro-football-spread/kxnflspread-26dec25gbchi",
+   "kalshi_live": 0.5349999999999999,
+   "kalshi_snapshot": 0.525,
+   "poly_live": null,
+   "poly_snapshot": null,
+   "note": "1 - 'Chicago wins by over 3.5'"
+  },
+  {
+   "leg": "jacobs_rec_u",
+   "label": "Josh Jacobs U3.5 receptions",
+   "ticker": "KXNFLREC-26DEC25GBCHI-GBJJACOBS8-4",
+   "event": "KXNFLREC-26DEC25GBCHI",
+   "url": "https://kalshi.com/markets/kxnflrec/pro-football-player-receptions/kxnflrec-26dec25gbchi",
+   "kalshi_live": 0.65,
+   "kalshi_snapshot": 0.64,
+   "poly_live": null,
+   "poly_snapshot": null,
+   "note": "exact 4+"
+  },
+  {
+   "leg": "odunze_yds_u",
+   "label": "Rome Odunze U58.5 rec yds",
+   "ticker": "KXNFLRECYDS-26DEC25GBCHI-CHIRODUNZE15-50",
+   "event": "KXNFLRECYDS-26DEC25GBCHI",
+   "url": "https://kalshi.com/markets/kxnflrecyds/pro-football-receiving-yards/kxnflrecyds-26dec25gbchi",
+   "kalshi_live": 0.48650000000000004,
+   "kalshi_snapshot": 0.496,
+   "poly_live": null,
+   "poly_snapshot": null,
+   "note": "interp 50+ (0.590) / 60+ (0.505)"
+  },
+  {
+   "leg": "love_rush_o",
+   "label": "Jordan Love O5.5 rush yds",
+   "ticker": "KXNFLRSHYDS-26DEC25GBCHI-GBJLOVE10-5",
+   "event": "KXNFLRSHYDS-26DEC25GBCHI",
+   "url": "https://kalshi.com/markets/kxnflrshyds/pro-football-rushing-yards/kxnflrshyds-26dec25gbchi",
+   "kalshi_live": 0.5449999999999999,
+   "kalshi_snapshot": 0.511,
+   "poly_live": null,
+   "poly_snapshot": null,
+   "note": "interp 5+ (0.585) / 10+ (0.385)"
+  },
+  {
+   "leg": "raymond_ftd",
+   "label": "Kalif Raymond first TD",
+   "ticker": "KXNFLFIRSTTD-26DEC25GBCHI-CHIKRAYMOND14",
+   "event": "KXNFLFIRSTTD-26DEC25GBCHI",
+   "url": "https://kalshi.com/markets/kxnflfirsttd/pro-football-first-touchdown/kxnflfirsttd-26dec25gbchi",
+   "kalshi_live": 0.035,
+   "kalshi_snapshot": 0.035,
+   "poly_live": null,
+   "poly_snapshot": null,
+   "note": "first TD"
+  }
+ ]
+}

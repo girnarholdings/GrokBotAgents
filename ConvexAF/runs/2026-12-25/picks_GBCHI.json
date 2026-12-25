@@ -3,8 +3,8 @@
   "title": "Green Bay Packers @ Chicago Bears",
   "subtitle": "Christmas Day · Week 16 · Soldier Field · Netflix",
   "kickoff_et": "Fri Dec 25, 2026 · 1:00 PM ET",
-  "line_note": "Sportsbook line at 9:14 AM ET (RotoWire feed): CHI -3.5 (-103) / GB +3.5 (-116), total 47.5 (o-114 / u-105), ML GB +152 / CHI -181. Opened CHI -4.5 / 48.5. Soldier Field forecast: 30°F, 20 mph sustained wind / 31 mph gusts. Kalshi/Polymarket re-priced live at render.",
-  "final_state_at": "9:20 AM ET (pre-inactives; official inactives ~11:30 AM ET)",
+  "line_note": "Sportsbook line at 11:35 AM ET (ESPN/DK): CHI -3.5 (-103) / GB +3.5 (-116), total 47.5 (o-114 / u-105), ML GB +151 / CHI -180. Opened CHI -4.5 / 48.5. Soldier Field confirmed: 30°F, 18–20 mph sustained WSW wind / 30–31 mph gusts. Kalshi/Polymarket re-priced live at render.",
+  "final_state_at": "11:35 AM ET (post-inactives confirmed; kickoff 1:00 PM ET)",
   "top_slip": "A",
   "legs": {
     "gb_spread": {
@@ -142,26 +142,33 @@
   ],
   "inactives": {
     "CHI": [
-      "CB Kyler Gordon (Out)",
-      "CB Clark Phillips III (Out)",
-      "LB Buddy Johnson (Out)",
+      "CB Kyler Gordon (Inactive - Hamstring)",
+      "CB Clark Phillips III (Inactive - Knee)",
+      "LB Buddy Johnson (Inactive - Hamstring)",
+      "RB Salvon Ahmed (Inactive)",
+      "DT Jordan van den Berg (Inactive)",
+      "QB Case Keenum (Inactive - Emergency 3rd QB)",
       "S Coby Bryant (IR)",
       "S Elijah Hicks (IR)",
       "RB Zavier Scott (IR)"
     ],
     "GB": [
-      "CB Kamal Hadden (Out)",
-      "CB Brandon Cisse (Out)",
+      "CB Kamal Hadden (Inactive - Hamstring)",
+      "CB Brandon Cisse (Inactive - Ankle)",
+      "RB Kaleb Johnson (Inactive - Healthy scratch; MarShawn Lloyd active)",
+      "C/G Jager Burton (Inactive)",
+      "G/T Donovan Jennings (Inactive)",
+      "G/T Travis Glover (Inactive)",
       "DE Collin Oliver (IR)",
-      "DT Karl Brooks (IR)",
-      "DT Warren Brinson (Questionable)"
+      "DT Karl Brooks (IR)"
     ]
   },
   "news": [
-    "Pre-inactives report (9:20 AM ET); official inactives drop ~11:30 AM ET for 1:00 PM ET kickoff.",
-    "SEVERE WIND ALERT at Soldier Field: 30°F, 20 mph sustained winds, 31 mph gusts (ESPN weather / @Football__Gold / @TheColdLineHQ).",
-    "Bears TE Colston Loveland is expected back after missing 3 games; secondary is heavily depleted (Gordon, Phillips III, Bryant, Hicks out/IR).",
-    "Sharp line movement: GB moved from +4.5 to +3.5 and total dropped 48.5 to 47.5 against heavy public CHI/Over action."
+    "Post-inactives confirmed (11:35 AM ET): All 5 slip legs HOLD. No surprise scratches among key skill players.",
+    "Packers DT Warren Brinson is ACTIVE (season debut, groin) and RB MarShawn Lloyd is ACTIVE (RB Kaleb Johnson inactive after drops last week).",
+    "Bears TE Colston Loveland is officially ACTIVE (back after 3 games) along with S Dillon Thieneman, Cam Lewis, and Austin Booker; CBs Kyler Gordon & Clark Phillips III and LB Buddy Johnson are officially INACTIVE.",
+    "SEVERE WIND CONFIRMED at Soldier Field: 30°F, 18–20 mph sustained WSW winds, 30–31 mph gusts (ESPN weather / NWS / beat reports).",
+    "Line steady at CHI -3.5 / 47.5 after sharp move from CHI -4.5 / 48.5."
   ],
   "sources_used": [
     "Armchair Logan (API)",
@@ -201,8 +208,7 @@
     "TheModelManSam / ArmChairLogan / davidsasser / jakevenomapp / hedging_henry (no NFL picks posted in 5h window as of 9:18 AM ET)"
   ],
   "caveats": [
-    "Sportsbook prices are the 9:14 AM ET pull. Kalshi/Polymarket prices are fetched live each time this dashboard renders.",
-    "Official inactives are not yet out (expected ~11:30 AM ET). Re-check before kickoff.",
+    "Official inactives confirmed at 11:35 AM ET. Sportsbook game line verified live via ESPN/DK; prop book lines from 9:14 AM ET RotoWire pull. Kalshi/Polymarket prices fetched live at render.",
     "Same-game parlay pricing will differ from straight-multiplied odds shown.",
     "Analysis only. No bets placed, nothing posted."
   ]

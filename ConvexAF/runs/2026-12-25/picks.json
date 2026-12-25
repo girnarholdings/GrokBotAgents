@@ -1,160 +1,174 @@
 {
-  "game_id": "LAR@SEA",
-  "title": "Los Angeles Rams @ Seattle Seahawks",
-  "subtitle": "Christmas Night · Week 16 · Lumen Field · Fox",
-  "kickoff_et": "Fri Dec 25, 2026 · 8:15 PM ET",
-  "line_note": "Sportsbook line at 9:14 AM ET (RotoWire feed): SEA -3.5 (-110) / LAR +3.5 (-109), total 38.5 (o-114 / u-105), ML LAR +168 / SEA -201. Opened SEA -4.5 / 41.5. Lumen Field weather: 45°F, 10 mph gusts, 20% precip. Kalshi/Polymarket re-priced live at render.",
-  "final_state_at": "9:20 AM ET (pre-inactives; official inactives ~6:45 PM ET)",
+  "game_id": "GB@CHI",
+  "title": "Green Bay Packers @ Chicago Bears",
+  "subtitle": "Christmas Day · Week 16 · Soldier Field · Netflix",
+  "kickoff_et": "Fri Dec 25, 2026 · 1:00 PM ET",
+  "line_note": "Sportsbook line at 11:35 AM ET (ESPN/DK): CHI -3.5 (-103) / GB +3.5 (-116), total 47.5 (o-114 / u-105), ML GB +151 / CHI -180. Opened CHI -4.5 / 48.5. Soldier Field confirmed: 30°F, 18–20 mph sustained WSW wind / 30–31 mph gusts. Kalshi/Polymarket re-priced live at render.",
+  "final_state_at": "11:35 AM ET (post-inactives confirmed; kickoff 1:00 PM ET)",
   "top_slip": "A",
   "legs": {
-    "wilson_rush_o": {
-      "kind": "prop",
-      "player": "Emanuel Wilson",
-      "market": "rush_yds",
-      "side": "over",
-      "label": "Emanuel Wilson O62.5 rush yds",
-      "kalshi": {
-        "series": "KXNFLRSHYDS",
-        "player": "Emanuel Wilson",
-        "strikes": [
-          60,
-          70
-        ]
-      },
-      "bear": "Seahawks elevated Joe Mixon from the practice squad (first NFL game in ~2 years) to spell Wilson; LAR EDGE Myles Garrett is Questionable (knee). Kept: Zach Charbonnet OUT (concussion) & George Holani IR; 2-0 models crush 62.5 (CL 89.0, ESPN 71.7; avg 72.9% vs 53.1% imp), @closinglineus bumped Wilson 7.2 -> 16.2 PPR, @dfskitchen #1 RB value, LAR LB Omar Speights OUT, and Kalshi live 52.3% is near break-even."
-    },
-    "barner_rec_o": {
-      "kind": "prop",
-      "player": "AJ Barner",
-      "market": "rec_yds",
-      "side": "over",
-      "label": "AJ Barner O19.5 rec yds",
-      "kalshi": {
-        "series": "KXNFLRECYDS",
-        "player": "AJ Barner",
-        "strikes": [
-          15,
-          20
-        ]
-      },
-      "bear": "LAR allows 3rd-fewest pass yds/g and total is low (38.5); Kalshi 50.5% is 1.4 pts under book implied 51.9%. Kept: 2-0 models well over (CL 38.5, ESPN 27.9; avg 71.1% = +19.2% edge), @closinglineus explicitly bumped Barner 8.7 -> 10.9 PPR with Charbonnet out, and LAR LB Omar Speights is OUT."
-    },
-    "lar_spread": {
+    "gb_spread": {
       "kind": "game",
       "market": "spread",
       "side": "away",
-      "label": "Rams +3.5",
-      "price": -109,
+      "label": "Packers +3.5",
+      "price": -116,
       "kalshi": {
         "series": "KXNFLSPREAD",
-        "ticker": "KXNFLSPREAD-26DEC25LARSEA-SEA4",
+        "ticker": "KXNFLSPREAD-26DEC25GBCHI-CHI4",
         "invert": true,
-        "desc": "1 - 'Seattle wins by over 3.5'"
+        "desc": "1 - 'Chicago wins by over 3.5'"
       },
-      "bear": "Puka Nacua & Davante Adams both on IR; Myles Garrett Questionable (knee); Kalshi 50.5% sits 1.7 pts below book implied 52.2%. Kept: 5 of 7 models on LAR +3.5 (SEA -1.6 to -3.2), @dfskitchen 10k sims 53.8% LAR +3.5, @MySpariEdge SEA ML 62.3% vs 66.8% implied, and sharp line move SEA -4.5 -> -3.5 against 62% SEA handle."
+      "bear": "Bears are 11-3 at home and get TE Colston Loveland back; 68% of spread handle is on CHI. Kept: 6 of 7 models on GB +3.5 (CHI -1.2 to -3.0), @dfskitchen 10k sims 53.0% GB +3.5, sharp line move from CHI -4.5 to -3.5, and Bears missing CBs Kyler Gordon & Clark Phillips III plus S Coby Bryant & Elijah Hicks."
     },
-    "over_385": {
-      "kind": "game",
-      "market": "total",
-      "side": "over",
-      "label": "Over 38.5",
-      "price": -114,
+    "jacobs_rec_u": {
+      "kind": "prop",
+      "player": "Josh Jacobs",
+      "market": "receptions",
+      "side": "under",
+      "label": "Josh Jacobs U3.5 receptions",
       "kalshi": {
-        "series": "KXNFLTOTAL",
-        "ticker": "KXNFLTOTAL-26DEC25LARSEA-39",
-        "desc": "Over 38.5"
+        "series": "KXNFLREC",
+        "player": "Josh Jacobs",
+        "strikes": [
+          4
+        ]
       },
-      "bear": "Total dropped 41.5 -> 38.5 against 76% over handle (RLM); Nacua & Adams on IR; both pass defenses rank top-3; @dfskitchen 10k sims project 36 (SEA 20, LAR 16). Kept: 5-0 game models over (41.4 to 44.8; avg 63.7% vs 53.3% implied = +10.4% edge), and 38.5 is a very low NFL floor."
+      "bear": "Heavy -173 juice; 20-30 mph Soldier Field wind could invite short RB checkdowns. Kept: 3-0 models decisively under (Sasser 1.83, CL 1.52, ESPN 2.79; avg 78.9% vs 63.4% implied), Kalshi live 64.0% sits ABOVE book implied, and Chris Brooks handles passing-down snaps."
     },
-    "parkinson_ftd": {
+    "odunze_yds_u": {
+      "kind": "prop",
+      "player": "Rome Odunze",
+      "market": "rec_yds",
+      "side": "under",
+      "label": "Rome Odunze U58.5 rec yds",
+      "kalshi": {
+        "series": "KXNFLRECYDS",
+        "player": "Rome Odunze",
+        "strikes": [
+          60
+        ]
+      },
+      "bear": "Hit 40+ yds in 13/14 games (@MySpariEdge) and 58.5+ in 7/14; GB missing CBs Kamal Hadden & Brandon Cisse. Kept: 3-0 models under (Sasser 47.3, CL 58.2, ESPN 57.9), Soldier Field 20 mph sustained / 31 mph wind gusts directly cap downfield WR yardage, and TE Colston Loveland returns to share targets."
+    },
+    "love_rush_o": {
+      "kind": "prop",
+      "player": "Jordan Love",
+      "market": "rush_yds",
+      "side": "over",
+      "label": "Jordan Love O5.5 rush yds",
+      "kalshi": {
+        "series": "KXNFLRSHYDS",
+        "player": "Jordan Love",
+        "strikes": [
+          5,
+          10
+        ]
+      },
+      "bear": "Hit over 5.5 in only 5/14 games; late kneel-downs can erase a 6-yard scramble. Kept: 3-0 models over (Sasser 10.1, CL 20.3, ESPN 7.0; avg 60.2% vs 53.9% implied), 30 mph wind encourages QB scrambles, and Bears LB Buddy Johnson is OUT."
+    },
+    "raymond_ftd": {
       "kind": "first_td",
-      "player": "Colby Parkinson",
-      "label": "Colby Parkinson first TD",
-      "price": 2122,
+      "player": "Kalif Raymond",
+      "label": "Kalif Raymond first TD",
+      "price": 2757,
       "model": {
-        "p": 0.068,
-        "source": "ATD-share method: model xTD 0.272 / 3.99 game xTD (ClosingLine ATD 23.8%)"
+        "p": 0.058,
+        "source": "ATD-share method: model xTD 0.330 / 5.65 game xTD (avg of Sasser + ClosingLine ATD)"
       },
       "kalshi": {
         "series": "KXNFLFIRSTTD",
-        "player": "Colby Parkinson"
+        "player": "Kalif Raymond"
       },
-      "bear": "True longshot priced off Kalshi (~4.5c = +2122); Rams offense is depleted without Nacua/Adams. Kept: 6.8% ATD-share vs 4.5% Kalshi (+2.3% raw edge), and @dfskitchen ranks Parkinson #1 TE DFS value ($3,500) as red-zone targets funnel to LAR TEs."
+      "bear": "True longshot priced off Kalshi (~3.5c = +2757) since no sportsbook first-TD feed; 31 mph wind favors RBs (Jacobs/Swift) over WRs, though short red-zone rub/gadget plays give Raymond 5.8% ATD-share vs 3.5% market."
     }
   },
   "slips": [
     {
       "id": "A",
-      "name": "SLATE TOP PICK: Charbonnet-out SEA duo",
+      "name": "Packers +3.5 + wind-aligned unders",
       "legs": [
-        "wilson_rush_o",
-        "barner_rec_o"
+        "gb_spread",
+        "jacobs_rec_u",
+        "odunze_yds_u"
       ],
-      "corr": "Mildly positive: both benefit from Zach Charbonnet being ruled OUT and LAR LB Omar Speights OUT; Wilson rushing success opens play-action TE targets for Barner. Same game: SGP will reprice."
+      "corr": "Odunze under correlates positively with GB +3.5 (Bears pass game bottled up in 31 mph gusts). Jacobs under is mildly positive with GB controlling game script (fewer trailing checkdowns). Same game: SGP will reprice."
     },
     {
       "id": "B",
-      "name": "Rams +3.5 + Over 38.5",
+      "name": "Packers +3.5 + Love scrambles",
       "legs": [
-        "lar_spread",
-        "over_385"
+        "gb_spread",
+        "love_rush_o"
       ],
-      "corr": "Mildly positive: Rams staying within 3.5 requires LAR to score 17+ pts, which helps clear a low 38.5 total. Same game."
+      "corr": "Mildly positive: Love extending drives with his legs in 31 mph wind supports GB staying inside +3.5. Same game."
     },
     {
       "id": "C",
       "name": "First-TD longshot",
       "legs": [
-        "parkinson_ftd"
+        "raymond_ftd"
       ],
       "corr": "Single longshot."
     }
   ],
   "cuts": [
     {
-      "leg": "Matthew Stafford O197.5 pass yds (-113)",
-      "why": "MATCHUP + INJURY CUT: @MySpariEdge flags SEA as the #1 pass defense in the NFL (180.0 pass yds/g allowed), Puka Nacua & Davante Adams are both on IR, and Kalshi live 49.6% is 3.5 pts below book implied 53.1%."
+      "leg": "Caleb Williams O237.5 pass yds (-112)",
+      "why": "WEATHER CUT: 4-0 models over (247-253), but Soldier Field forecast is 30°F with 20 mph sustained winds and 31 mph gusts (@Football__Gold: 20 mph wind games average 38 pts over 15 yrs). Kalshi live 49.7% is 3.1 pts below book implied 52.8%."
     },
     {
-      "leg": "Emanuel Wilson U2.5 receptions (-163)",
-      "why": "JUICE + ROLE CUT: Heavy -163 juice (62.0% implied vs Kalshi 59.5%), and with Charbonnet out, Wilson could catch 2-3 checkdowns even if Mixon spells him on early downs."
+      "leg": "Kalif Raymond O22.5 rec yds (-111)",
+      "why": "WEATHER + DISPERSION CUT: Only 2 models with massive gap (Sasser 26.0 vs CL 49.5), TE Colston Loveland returns for CHI, 31 mph Soldier Field wind gusts, and Kalshi 49.6% below 52.6% implied."
     },
     {
-      "leg": "Cooper Kupp O20.5 rec yds (-110)",
-      "why": "DEPTH CUT: Sasser projects just 21.5 (barely over 20.5), LAR is #3 pass defense, hit 7/14, and Wilson + Barner are cleaner SEA plays."
+      "leg": "Christian Watson O4.5 receptions (-145)",
+      "why": "WEATHER + PRICE CUT: Sasser projects under (4.37), -145 juice (59.2% implied vs Kalshi 56.5%), and 31 mph wind hurts deep-threat WR volume."
+    },
+    {
+      "leg": "D'Andre Swift U48.5 rush yds (-110)",
+      "why": "MATCHUP CUT: @xEP_Network flags GB as a top-4 RB rush matchup (110.1 rush yds/g allowed), 31 mph wind pushes Chicago run-heavy, and ESPN projects 52.3 over."
     }
   ],
   "fades": [
     {
-      "leg": "Jaxon Smith-Njigba anytime TD (-105)",
-      "why": "3-model average 46.0% sits 5.2 pts below -105 implied 51.2% (Kalshi 48.5%)."
+      "leg": "Game Over 47.5 (-114)",
+      "why": "87% of over handle is public, line dropped 48.5 -> 47.5, and 20 mph sustained / 31 mph gusts at Soldier Field make 47.5 a severe weather trap."
     },
     {
-      "leg": "AJ Barner anytime TD (+195)",
-      "why": "Model average 26.8% sits 7.1 pts below +195 implied 33.9%; yardage prop (O19.5) has much stronger edge."
+      "leg": "Caleb Williams anytime TD (+425)",
+      "why": "Kalshi 18.5% sits below book implied 19.0%; thin +3.9% model edge on only 2 models."
     }
   ],
   "inactives": {
-    "SEA": [
-      "RB Zach Charbonnet (Out - concussion)",
-      "CB Josh Jobe (Out)",
-      "CB Julian Neal (IR)",
-      "RB George Holani (IR)",
-      "WR Irv Charles (Questionable)"
+    "CHI": [
+      "CB Kyler Gordon (Inactive - Hamstring)",
+      "CB Clark Phillips III (Inactive - Knee)",
+      "LB Buddy Johnson (Inactive - Hamstring)",
+      "RB Salvon Ahmed (Inactive)",
+      "DT Jordan van den Berg (Inactive)",
+      "QB Case Keenum (Inactive - Emergency 3rd QB)",
+      "S Coby Bryant (IR)",
+      "S Elijah Hicks (IR)",
+      "RB Zavier Scott (IR)"
     ],
-    "LAR": [
-      "WR Puka Nacua (IR)",
-      "WR Davante Adams (IR)",
-      "OT Warren McClendon Jr. (IR)",
-      "LB Omar Speights (Out)",
-      "DE Myles Garrett (Questionable - knee)"
+    "GB": [
+      "CB Kamal Hadden (Inactive - Hamstring)",
+      "CB Brandon Cisse (Inactive - Ankle)",
+      "RB Kaleb Johnson (Inactive - Healthy scratch; MarShawn Lloyd active)",
+      "C/G Jager Burton (Inactive)",
+      "G/T Donovan Jennings (Inactive)",
+      "G/T Travis Glover (Inactive)",
+      "DE Collin Oliver (IR)",
+      "DT Karl Brooks (IR)"
     ]
   },
   "news": [
-    "Pre-inactives report (9:20 AM ET); official inactives drop ~6:45 PM ET for 8:15 PM ET kickoff.",
-    "SEA RB Zach Charbonnet officially OUT (concussion); Emanuel Wilson is the lead back (14.25 carries/g last 4), with Joe Mixon elevated from the practice squad as backup.",
-    "LAR WRs Puka Nacua and Davante Adams remain on IR; EDGE Myles Garrett is Questionable (knee) — critical 6:45 PM ET recheck.",
-    "Weather at Lumen Field: 45°F, 10 mph gusts, 20% precip (manageable)."
+    "Post-inactives confirmed (11:35 AM ET): All 5 slip legs HOLD. No surprise scratches among key skill players.",
+    "Packers DT Warren Brinson is ACTIVE (season debut, groin) and RB MarShawn Lloyd is ACTIVE (RB Kaleb Johnson inactive after drops last week).",
+    "Bears TE Colston Loveland is officially ACTIVE (back after 3 games) along with S Dillon Thieneman, Cam Lewis, and Austin Booker; CBs Kyler Gordon & Clark Phillips III and LB Buddy Johnson are officially INACTIVE.",
+    "SEVERE WIND CONFIRMED at Soldier Field: 30°F, 18–20 mph sustained WSW winds, 30–31 mph gusts (ESPN weather / NWS / beat reports).",
+    "Line steady at CHI -3.5 / 47.5 after sharp move from CHI -4.5 / 48.5."
   ],
   "sources_used": [
     "Armchair Logan (API)",
@@ -194,8 +208,7 @@
     "TheModelManSam / ArmChairLogan / davidsasser / jakevenomapp / hedging_henry (no NFL picks posted in 5h window as of 9:18 AM ET)"
   ],
   "caveats": [
-    "Sportsbook prices are the 9:14 AM ET pull. Kalshi/Polymarket prices are fetched live each time this dashboard renders.",
-    "Official inactives are not yet out (expected ~6:45 PM ET). Confirm Myles Garrett status and Joe Mixon role before kickoff.",
+    "Official inactives confirmed at 11:35 AM ET. Sportsbook game line verified live via ESPN/DK; prop book lines from 9:14 AM ET RotoWire pull. Kalshi/Polymarket prices fetched live at render.",
     "Same-game parlay pricing will differ from straight-multiplied odds shown.",
     "Analysis only. No bets placed, nothing posted."
   ]
