@@ -1,0 +1,189 @@
+[
+  {
+    "pick": "GB +3.5 (Packers cover)",
+    "account": "dfskitchen",
+    "url": "https://x.com/dfskitchen/status/2136456953127956802",
+    "posted_et": "8:40 AM",
+    "stated_edge": "Packers cover +3.5 in 53.0% of 10k sims; Bears ML 60.0% vs 64.3% implied",
+    "matches_models": "YES: 6 of 7 spread models on GB +3.5",
+    "tier": "C",
+    "under_5h": true,
+    "game": "GB@CHI"
+  },
+  {
+    "pick": "GB +3.5 / Bears ML fade",
+    "account": "MySpariEdge",
+    "url": "https://x.com/MySpariEdge/status/2136220384479605097",
+    "posted_et": "5:00 PM (prev)",
+    "stated_edge": "10k sim Bears ML 61.3% vs -181 implied 64.4% (Packers value)",
+    "matches_models": "YES: aligns with GB +3.5",
+    "tier": "C",
+    "under_5h": false,
+    "game": "GB@CHI"
+  },
+  {
+    "pick": "GB @ CHI Under 47.5 (wind angle)",
+    "account": "Football__Gold",
+    "url": "https://x.com/Football__Gold/status/2136464983386882266",
+    "posted_et": "9:12 AM",
+    "stated_edge": "20 mph sustained / 30 mph gusts at Soldier Field; 20 mph wind games average 38 total pts over 15 yrs vs 47.5 line",
+    "matches_models": "WEATHER OVERRIDE: cut Caleb Williams O237.5 pass yds & Kalif Raymond O22.5 rec yds",
+    "tier": "C",
+    "under_5h": true,
+    "game": "GB@CHI"
+  },
+  {
+    "pick": "Jordan Love UNDER 36.5 pass attempts",
+    "account": "MySpariEdge",
+    "url": "https://x.com/MySpariEdge/status/2136461971205878116",
+    "posted_et": "9:00 AM",
+    "stated_edge": "H2H 7/8 under vs CHI",
+    "matches_models": "MIXED: models 2o/1u (CL 39.2, ESPN 38.8, Sasser 31.9)",
+    "tier": "C",
+    "under_5h": true,
+    "game": "GB@CHI"
+  },
+  {
+    "pick": "D'Andre Swift rush matchup (GB allows 110.1 rush yds/g)",
+    "account": "xEP_Network",
+    "url": "https://x.com/xEP_Network/status/2136464486496346420",
+    "posted_et": "9:10 AM",
+    "stated_edge": "Top-4 RB ground matchup this week; Swift 9+ rush att 13/13 (MySpariEdge)",
+    "matches_models": "CAUTION vs Swift U48.5 rush yds (faded Swift under)",
+    "tier": "B",
+    "under_5h": true,
+    "game": "GB@CHI"
+  },
+  {
+    "pick": "BUF @ DEN Broncos +3 / Bills ML fade",
+    "account": "dfskitchen",
+    "url": "https://x.com/dfskitchen/status/2136456953127956802",
+    "posted_et": "8:40 AM",
+    "stated_edge": "10k sims: Bills ML 60.5% vs 64.4% implied; sim median BUF 27 - DEN 26",
+    "matches_models": "YES: 3-2 spread models on DEN +3",
+    "tier": "C",
+    "under_5h": true,
+    "game": "BUF@DEN"
+  },
+  {
+    "pick": "BUF @ DEN Bills ML fade (DEN value)",
+    "account": "MySpariEdge",
+    "url": "https://x.com/MySpariEdge/status/2136220384479605097",
+    "posted_et": "5:00 PM (prev)",
+    "stated_edge": "10k sim Bills ML 59.5% vs -180 implied 64.3%",
+    "matches_models": "YES: aligns with DEN +3 lean",
+    "tier": "C",
+    "under_5h": false,
+    "game": "BUF@DEN"
+  },
+  {
+    "pick": "DEN bottom-5 defense vs TEs (warning vs Kincaid Under)",
+    "account": "xEP_Network",
+    "url": "https://x.com/xEP_Network/status/2136442838154129797",
+    "posted_et": "7:44 AM",
+    "stated_edge": "DEN listed among 5 worst defenses in yards allowed to TEs this week (plus LBs Cooper & Singleton OUT)",
+    "matches_models": "ADVERSARIAL CUT: cut Dalton Kincaid U41.5 rec yds & U3.5 rec",
+    "tier": "B",
+    "under_5h": true,
+    "game": "BUF@DEN"
+  },
+  {
+    "pick": "James Cook 80+ rush yards (H2H 3/3 vs DEN)",
+    "account": "MySpariEdge",
+    "url": "https://x.com/MySpariEdge/status/2136461971205878116",
+    "posted_et": "9:00 AM",
+    "stated_edge": "3/3 H2H vs DEN",
+    "matches_models": "MIXED: models split 2o/2u on 93.5 line (Sasser 77, CL 85, ESPN 95, FP 96)",
+    "tier": "C",
+    "under_5h": true,
+    "game": "BUF@DEN"
+  },
+  {
+    "pick": "Jonah Coleman First TD (10.6% in 10k sims)",
+    "account": "dfskitchen",
+    "url": "https://x.com/dfskitchen/status/2136456945964072973",
+    "posted_et": "8:40 AM",
+    "stated_edge": "10.6% first TD in 10k sims (3rd highest in BUF@DEN)",
+    "matches_models": "YES: 14.8% ATD-share vs 11.5% Kalshi",
+    "tier": "C",
+    "under_5h": true,
+    "game": "BUF@DEN"
+  },
+  {
+    "pick": "Emanuel Wilson OVER 62.5 rush yds (Charbonnet OUT bump)",
+    "account": "closinglineus",
+    "url": "https://x.com/closinglineus/status/2136456083526811987",
+    "posted_et": "8:36 AM",
+    "stated_edge": "Charbonnet ruled OUT (concussion); Wilson bumped 7.2 -> 16.2 PPR in sims",
+    "matches_models": "YES: 2-0 models over (CL 89.0, ESPN 71.7; 72.9% vs 53.1% imp)",
+    "tier": "A",
+    "under_5h": true,
+    "game": "LAR@SEA"
+  },
+  {
+    "pick": "Emanuel Wilson #1 RB DFS value + 13.5% First TD",
+    "account": "dfskitchen",
+    "url": "https://x.com/dfskitchen/status/2136456940716753005",
+    "posted_et": "8:40 AM",
+    "stated_edge": "2.63 pts/$1K top RB value; 13.5% first TD in 10k sims",
+    "matches_models": "YES: confirms Emanuel Wilson volume",
+    "tier": "C",
+    "under_5h": true,
+    "game": "LAR@SEA"
+  },
+  {
+    "pick": "AJ Barner OVER 19.5 rec yds (Charbonnet OUT bump)",
+    "account": "closinglineus",
+    "url": "https://x.com/closinglineus/status/2136456083526811987",
+    "posted_et": "8:36 AM",
+    "stated_edge": "Barner bumped 8.7 -> 10.9 PPR in sims after Charbonnet ruled out",
+    "matches_models": "YES: 2-0 models over (CL 38.5, ESPN 27.9; 71.1% vs 51.9% imp)",
+    "tier": "A",
+    "under_5h": true,
+    "game": "LAR@SEA"
+  },
+  {
+    "pick": "LAR +3.5 (Rams cover)",
+    "account": "dfskitchen",
+    "url": "https://x.com/dfskitchen/status/2136456953127956802",
+    "posted_et": "8:40 AM",
+    "stated_edge": "Rams cover +3.5 in 53.8% of 10k sims; Rams ML 39.8% vs 37.7% implied",
+    "matches_models": "YES: 5 of 7 spread models on LAR +3.5",
+    "tier": "C",
+    "under_5h": true,
+    "game": "LAR@SEA"
+  },
+  {
+    "pick": "LAR +3.5 / Seahawks ML fade",
+    "account": "MySpariEdge",
+    "url": "https://x.com/MySpariEdge/status/2136220384479605097",
+    "posted_et": "5:00 PM (prev)",
+    "stated_edge": "10k sim SEA ML 62.3% vs -201 implied 66.8% (Rams value)",
+    "matches_models": "YES: aligns with LAR +3.5",
+    "tier": "C",
+    "under_5h": false,
+    "game": "LAR@SEA"
+  },
+  {
+    "pick": "Matthew Stafford pass yds fade (SEA #1 pass D: 180.0/g)",
+    "account": "MySpariEdge",
+    "url": "https://x.com/MySpariEdge/status/2136197722093015462",
+    "posted_et": "3:30 PM (prev)",
+    "stated_edge": "Seahawks allow league-fewest 180.0 pass yds/g to QBs; Nacua & Adams on IR",
+    "matches_models": "ADVERSARIAL CUT: cut Stafford O197.5 pass yds",
+    "tier": "C",
+    "under_5h": false,
+    "game": "LAR@SEA"
+  },
+  {
+    "pick": "Tyler Higbee UNDER 3.5 receptions (H2H 15/19 vs SEA)",
+    "account": "MySpariEdge",
+    "url": "https://x.com/MySpariEdge/status/2136461971205878116",
+    "posted_et": "9:00 AM",
+    "stated_edge": "15/19 under vs SEA",
+    "matches_models": "Neutral (no Higbee over in slips)",
+    "tier": "C",
+    "under_5h": true,
+    "game": "LAR@SEA"
+  }
+]

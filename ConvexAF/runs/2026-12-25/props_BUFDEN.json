@@ -1,0 +1,2684 @@
+{
+ "date": "2026-12-25",
+ "game": "BUF@DEN",
+ "dk_props_fetched": "9:14 AM ET",
+ "pm_fetched": "9:14 AM ET",
+ "props": [
+  {
+   "player": "Evan Engram",
+   "team": "DEN",
+   "market": "rec_yds",
+   "line": 15.5,
+   "over_odds": -107,
+   "under_odds": -117,
+   "n_models": 2,
+   "n_over": 2,
+   "n_under": 0,
+   "avg_p_over": 0.5660940325741223,
+   "avg_p_yes": null,
+   "implied_over": 0.5169082125603864,
+   "implied_under": 0.5391705069124424,
+   "hit_rate": "7/14",
+   "models": [
+    {
+     "source": "sasser",
+     "value": 17.284595,
+     "p": 0.5327408035585591
+    },
+    {
+     "source": "closingline",
+     "value": 21.546,
+     "p": 0.5994472615896854
+    }
+   ],
+   "kalshi_over": 0.494,
+   "kalshi_note": "interp Evan Engram: 15+ (0.520) / Evan Engram: 20+ (0.390)",
+   "novig_over": 0.48945992664108945
+  },
+  {
+   "player": "Evan Engram",
+   "team": "DEN",
+   "market": "receptions",
+   "line": 1.5,
+   "over_odds": -146,
+   "under_odds": 115,
+   "n_models": 2,
+   "n_over": 2,
+   "n_under": 0,
+   "avg_p_over": 0.5694504277065934,
+   "avg_p_yes": null,
+   "implied_over": 0.5934959349593496,
+   "implied_under": 0.46511627906976744,
+   "hit_rate": "6/14",
+   "models": [
+    {
+     "source": "sasser",
+     "value": 1.611477,
+     "p": 0.528471790388956
+    },
+    {
+     "source": "closingline",
+     "value": 1.9487,
+     "p": 0.6104290650242308
+    }
+   ],
+   "kalshi_over": 0.565,
+   "kalshi_note": "exact",
+   "novig_over": 0.5606358278263976
+  },
+  {
+   "player": "Courtland Sutton",
+   "team": "DEN",
+   "market": "rec_yds",
+   "line": 20.5,
+   "over_odds": -114,
+   "under_odds": -110,
+   "n_models": 3,
+   "n_over": 2,
+   "n_under": 1,
+   "avg_p_over": 0.5567106647315136,
+   "avg_p_yes": null,
+   "implied_over": 0.5327102803738317,
+   "implied_under": 0.5238095238095238,
+   "hit_rate": "6/14",
+   "models": [
+    {
+     "source": "sasser",
+     "value": 16.80015,
+     "p": 0.4323720767047221
+    },
+    {
+     "source": "closingline",
+     "value": 28.1056,
+     "p": 0.6243402589854978
+    },
+    {
+     "source": "espn_proj",
+     "value": 27.41783365,
+     "p": 0.6134196585043211
+    }
+   ],
+   "kalshi_over": 0.482,
+   "kalshi_note": "interp Courtland Sutton: 20+ (0.500) / Courtland Sutton: 25+ (0.410)",
+   "novig_over": 0.5042122999157539
+  },
+  {
+   "player": "Courtland Sutton",
+   "team": "DEN",
+   "market": "receptions",
+   "line": 2.5,
+   "over_odds": 138,
+   "under_odds": -175,
+   "n_models": 3,
+   "n_over": 1,
+   "n_under": 2,
+   "avg_p_over": 0.3470404810693069,
+   "avg_p_yes": null,
+   "implied_over": 0.42016806722689076,
+   "implied_under": 0.6363636363636364,
+   "hit_rate": "5/14",
+   "models": [
+    {
+     "source": "sasser",
+     "value": 1.120903,
+     "p": 0.18844086085214773
+    },
+    {
+     "source": "closingline",
+     "value": 2.5489,
+     "p": 0.512190775582908
+    },
+    {
+     "source": "espn_proj",
+     "value": 1.842197238,
+     "p": 0.340489806772865
+    }
+   ],
+   "kalshi_over": 0.365,
+   "kalshi_note": "exact",
+   "novig_over": 0.39768618944323936
+  },
+  {
+   "player": "D.J. Moore",
+   "team": "BUF",
+   "market": "rec_yds",
+   "line": 54.5,
+   "over_odds": null,
+   "under_odds": null,
+   "n_models": 1,
+   "n_over": 1,
+   "n_under": 0,
+   "avg_p_over": 0.5408839956247848,
+   "avg_p_yes": null,
+   "implied_over": null,
+   "implied_under": null,
+   "hit_rate": "7/12",
+   "models": [
+    {
+     "source": "sasser",
+     "value": 56.72986,
+     "p": 0.5408839956247848
+    }
+   ],
+   "kalshi_over": null,
+   "kalshi_note": "no market"
+  },
+  {
+   "player": "D.J. Moore",
+   "team": "BUF",
+   "market": "receptions",
+   "line": 4.5,
+   "over_odds": null,
+   "under_odds": null,
+   "n_models": 1,
+   "n_over": 0,
+   "n_under": 1,
+   "avg_p_over": 0.4467589286288277,
+   "avg_p_yes": null,
+   "implied_over": null,
+   "implied_under": null,
+   "hit_rate": "5/12",
+   "models": [
+    {
+     "source": "sasser",
+     "value": 4.238872,
+     "p": 0.4467589286288277
+    }
+   ],
+   "kalshi_over": null,
+   "kalshi_note": "no market"
+  },
+  {
+   "player": "Josh Allen",
+   "team": "BUF",
+   "market": "pass_att",
+   "line": 29.5,
+   "over_odds": -125,
+   "under_odds": -101,
+   "n_models": 4,
+   "n_over": 4,
+   "n_under": 0,
+   "avg_p_over": 0.6832307319931006,
+   "avg_p_yes": null,
+   "implied_over": 0.5555555555555556,
+   "implied_under": 0.5024875621890548,
+   "hit_rate": "8/14",
+   "models": [
+    {
+     "source": "sasser",
+     "value": 29.627141,
+     "p": 0.504482674018674
+    },
+    {
+     "source": "closingline",
+     "value": 36.107899,
+     "p": 0.9507301508454324
+    },
+    {
+     "source": "espn_proj",
+     "value": 30.94324209,
+     "p": 0.6408794519326769
+    },
+    {
+     "source": "fantasypros",
+     "value": 30.9,
+     "p": 0.636830651175619
+    }
+   ],
+   "kalshi_over": null,
+   "kalshi_note": "no market",
+   "novig_over": 0.5250783699059561
+  },
+  {
+   "player": "Josh Allen",
+   "team": "BUF",
+   "market": "pass_yds",
+   "line": 241.5,
+   "over_odds": -112,
+   "under_odds": -111,
+   "n_models": 4,
+   "n_over": 1,
+   "n_under": 3,
+   "avg_p_over": 0.4863381906231391,
+   "avg_p_yes": null,
+   "implied_over": 0.5283018867924528,
+   "implied_under": 0.5260663507109005,
+   "hit_rate": "8/14",
+   "models": [
+    {
+     "source": "sasser",
+     "value": 230.062559,
+     "p": 0.44593126500092606
+    },
+    {
+     "source": "closingline",
+     "value": 248.732895,
+     "p": 0.5638473638013248
+    },
+    {
+     "source": "espn_proj",
+     "value": 240.0165863,
+     "p": 0.48685134933279295
+    },
+    {
+     "source": "fantasypros",
+     "value": 235.7,
+     "p": 0.44872278435751267
+    }
+   ],
+   "kalshi_over": 0.4898,
+   "kalshi_note": "interp Josh Allen: 225+ (0.585) / Josh Allen: 250+ (0.445)",
+   "novig_over": 0.501060130608091
+  },
+  {
+   "player": "Josh Allen",
+   "team": "BUF",
+   "market": "rush_att",
+   "line": 8.5,
+   "over_odds": null,
+   "under_odds": null,
+   "n_models": 3,
+   "n_over": 0,
+   "n_under": 3,
+   "avg_p_over": 0.24533769290764731,
+   "avg_p_yes": null,
+   "implied_over": null,
+   "implied_under": null,
+   "hit_rate": "3/14",
+   "models": [
+    {
+     "source": "sasser",
+     "value": 4.174192,
+     "p": 0.13377882049629009
+    },
+    {
+     "source": "espn_proj",
+     "value": 6.972629494,
+     "p": 0.3053328296228006
+    },
+    {
+     "source": "fantasypros",
+     "value": 6.9,
+     "p": 0.29690142860385127
+    }
+   ],
+   "kalshi_over": null,
+   "kalshi_note": "no market"
+  },
+  {
+   "player": "Josh Allen",
+   "team": "BUF",
+   "market": "rush_yds",
+   "line": 43.5,
+   "over_odds": -115,
+   "under_odds": -109,
+   "n_models": 4,
+   "n_over": 0,
+   "n_under": 4,
+   "avg_p_over": 0.31958059148262846,
+   "avg_p_yes": null,
+   "implied_over": 0.5348837209302325,
+   "implied_under": 0.5215311004784688,
+   "hit_rate": "5/14",
+   "models": [
+    {
+     "source": "sasser",
+     "value": 24.381876,
+     "p": 0.1892336970509667
+    },
+    {
+     "source": "closingline",
+     "value": 28.2095,
+     "p": 0.2925022821728058
+    },
+    {
+     "source": "espn_proj",
+     "value": 36.56428992,
+     "p": 0.4021817449069316
+    },
+    {
+     "source": "fantasypros",
+     "value": 36.0,
+     "p": 0.3944046417998097
+    }
+   ],
+   "kalshi_over": 0.47900000000000004,
+   "kalshi_note": "interp Josh Allen: 40+ (0.535) / Josh Allen: 50+ (0.395)",
+   "novig_over": 0.5063197809142617
+  },
+  {
+   "player": "Ty Johnson",
+   "team": "BUF",
+   "market": "rec_yds",
+   "line": 14.5,
+   "over_odds": -108,
+   "under_odds": -116,
+   "n_models": 2,
+   "n_over": 1,
+   "n_under": 1,
+   "avg_p_over": 0.5426813038131195,
+   "avg_p_yes": null,
+   "implied_over": 0.5192307692307693,
+   "implied_under": 0.5370370370370371,
+   "hit_rate": "7/12",
+   "models": [
+    {
+     "source": "sasser",
+     "value": 12.788764,
+     "p": 0.4686022243684137
+    },
+    {
+     "source": "closingline",
+     "value": 21.6276,
+     "p": 0.6167603832578255
+    }
+   ],
+   "kalshi_over": 0.515,
+   "kalshi_note": "exact",
+   "novig_over": 0.4915711395819285
+  },
+  {
+   "player": "Ty Johnson",
+   "team": "BUF",
+   "market": "receptions",
+   "line": 1.5,
+   "over_odds": -167,
+   "under_odds": 130,
+   "n_models": 2,
+   "n_over": 1,
+   "n_under": 1,
+   "avg_p_over": 0.538831240160196,
+   "avg_p_yes": null,
+   "implied_over": 0.6254681647940075,
+   "implied_under": 0.43478260869565216,
+   "hit_rate": "9/12",
+   "models": [
+    {
+     "source": "sasser",
+     "value": 1.426637,
+     "p": 0.4812536878650673
+    },
+    {
+     "source": "closingline",
+     "value": 1.8905,
+     "p": 0.5964087924553247
+    }
+   ],
+   "kalshi_over": 0.575,
+   "kalshi_note": "exact",
+   "novig_over": 0.5899247427430503
+  },
+  {
+   "player": "Ty Johnson",
+   "team": "BUF",
+   "market": "rush_yds",
+   "line": 2.5,
+   "over_odds": -110,
+   "under_odds": -114,
+   "n_models": 1,
+   "n_over": 1,
+   "n_under": 0,
+   "avg_p_over": 0.5037889712540542,
+   "avg_p_yes": null,
+   "implied_over": 0.5238095238095238,
+   "implied_under": 0.5327102803738317,
+   "hit_rate": "4/12",
+   "models": [
+    {
+     "source": "sasser",
+     "value": 2.706169,
+     "p": 0.5037889712540542
+    }
+   ],
+   "kalshi_over": null,
+   "kalshi_note": "outside ladder",
+   "novig_over": 0.495787700084246
+  },
+  {
+   "player": "Dawson Knox",
+   "team": "BUF",
+   "market": "rec_yds",
+   "line": 8.5,
+   "over_odds": -118,
+   "under_odds": -106,
+   "n_models": 2,
+   "n_over": 2,
+   "n_under": 0,
+   "avg_p_over": 0.5952693818791793,
+   "avg_p_yes": null,
+   "implied_over": 0.5412844036697247,
+   "implied_under": 0.5145631067961165,
+   "hit_rate": "4/14",
+   "models": [
+    {
+     "source": "sasser",
+     "value": 10.530677,
+     "p": 0.537243168087664
+    },
+    {
+     "source": "closingline",
+     "value": 17.961599,
+     "p": 0.6532955956706946
+    }
+   ],
+   "kalshi_over": null,
+   "kalshi_note": "outside ladder",
+   "novig_over": 0.5126539564703898
+  },
+  {
+   "player": "Dawson Knox",
+   "team": "BUF",
+   "market": "receptions",
+   "line": 1.5,
+   "over_odds": 118,
+   "under_odds": -151,
+   "n_models": 2,
+   "n_over": 1,
+   "n_under": 1,
+   "avg_p_over": 0.4199161289674399,
+   "avg_p_yes": null,
+   "implied_over": 0.45871559633027525,
+   "implied_under": 0.601593625498008,
+   "hit_rate": "5/14",
+   "models": [
+    {
+     "source": "sasser",
+     "value": 0.777971,
+     "p": 0.3218111867492224
+    },
+    {
+     "source": "closingline",
+     "value": 1.5723,
+     "p": 0.5180210711856574
+    }
+   ],
+   "kalshi_over": 0.415,
+   "kalshi_note": "exact",
+   "novig_over": 0.4326243579578751
+  },
+  {
+   "player": "Adam Trautman",
+   "team": "DEN",
+   "market": "rec_yds",
+   "line": 8.5,
+   "over_odds": -112,
+   "under_odds": -110,
+   "n_models": 2,
+   "n_over": 2,
+   "n_under": 0,
+   "avg_p_over": 0.631406576415625,
+   "avg_p_yes": null,
+   "implied_over": 0.5283018867924528,
+   "implied_under": 0.5238095238095238,
+   "hit_rate": "6/14",
+   "models": [
+    {
+     "source": "sasser",
+     "value": 16.201838,
+     "p": 0.6385503581824634
+    },
+    {
+     "source": "closingline",
+     "value": 16.1007,
+     "p": 0.6242627946487866
+    }
+   ],
+   "kalshi_over": null,
+   "kalshi_note": "outside ladder",
+   "novig_over": 0.502134927412468
+  },
+  {
+   "player": "Adam Trautman",
+   "team": "DEN",
+   "market": "receptions",
+   "line": 1.5,
+   "over_odds": 142,
+   "under_odds": -182,
+   "n_models": 2,
+   "n_over": 0,
+   "n_under": 2,
+   "avg_p_over": 0.4923012000189456,
+   "avg_p_yes": null,
+   "implied_over": 0.4132231404958678,
+   "implied_under": 0.6453900709219859,
+   "hit_rate": "6/14",
+   "models": [
+    {
+     "source": "sasser",
+     "value": 1.491257,
+     "p": 0.4977651062166185
+    },
+    {
+     "source": "closingline",
+     "value": 1.4472,
+     "p": 0.4868372938212727
+    }
+   ],
+   "kalshi_over": 0.355,
+   "kalshi_note": "exact",
+   "novig_over": 0.3903438347821272
+  },
+  {
+   "player": "Jaylen Waddle",
+   "team": "DEN",
+   "market": "rec_yds",
+   "line": 38.5,
+   "over_odds": -112,
+   "under_odds": -111,
+   "n_models": 3,
+   "n_over": 2,
+   "n_under": 1,
+   "avg_p_over": 0.5317799907640339,
+   "avg_p_yes": null,
+   "implied_over": 0.5283018867924528,
+   "implied_under": 0.5260663507109005,
+   "hit_rate": "7/14",
+   "models": [
+    {
+     "source": "sasser",
+     "value": 35.27405,
+     "p": 0.4409661092523631
+    },
+    {
+     "source": "closingline",
+     "value": 40.524899,
+     "p": 0.5336191853312044
+    },
+    {
+     "source": "espn_proj",
+     "value": 45.87912263,
+     "p": 0.6207546777085342
+    }
+   ],
+   "kalshi_over": 0.517,
+   "kalshi_note": "interp Jaylen Waddle: 30+ (0.625) / Jaylen Waddle: 40+ (0.505)",
+   "novig_over": 0.501060130608091
+  },
+  {
+   "player": "Jaylen Waddle",
+   "team": "DEN",
+   "market": "receptions",
+   "line": 3.5,
+   "over_odds": -117,
+   "under_odds": -109,
+   "n_models": 3,
+   "n_over": 1,
+   "n_under": 2,
+   "avg_p_over": 0.46963525834530007,
+   "avg_p_yes": null,
+   "implied_over": 0.5391705069124424,
+   "implied_under": 0.5215311004784688,
+   "hit_rate": "7/14",
+   "models": [
+    {
+     "source": "sasser",
+     "value": 2.841519,
+     "p": 0.38924738971453743
+    },
+    {
+     "source": "closingline",
+     "value": 3.6836,
+     "p": 0.5456783593102574
+    },
+    {
+     "source": "espn_proj",
+     "value": 3.395570058,
+     "p": 0.4739800260111052
+    }
+   ],
+   "kalshi_over": 0.515,
+   "kalshi_note": "exact",
+   "novig_over": 0.5083149711054754
+  },
+  {
+   "player": "James Cook",
+   "team": "BUF",
+   "market": "rec_yds",
+   "line": 8.5,
+   "over_odds": -105,
+   "under_odds": -120,
+   "n_models": 4,
+   "n_over": 3,
+   "n_under": 1,
+   "avg_p_over": 0.5195867611411416,
+   "avg_p_yes": null,
+   "implied_over": 0.5121951219512195,
+   "implied_under": 0.5454545454545454,
+   "hit_rate": "5/14",
+   "models": [
+    {
+     "source": "sasser",
+     "value": 5.226357,
+     "p": 0.44009988131948297
+    },
+    {
+     "source": "closingline",
+     "value": 13.0187,
+     "p": 0.5746710920572056
+    },
+    {
+     "source": "espn_proj",
+     "value": 10.0292277,
+     "p": 0.5254025426961236
+    },
+    {
+     "source": "fantasypros",
+     "value": 10.8,
+     "p": 0.5381735284917541
+    }
+   ],
+   "kalshi_over": null,
+   "kalshi_note": "outside ladder",
+   "novig_over": 0.48427672955974843
+  },
+  {
+   "player": "James Cook",
+   "team": "BUF",
+   "market": "receptions",
+   "line": 1.5,
+   "over_odds": 114,
+   "under_odds": -146,
+   "n_models": 3,
+   "n_over": 0,
+   "n_under": 3,
+   "avg_p_over": 0.4019140894026945,
+   "avg_p_yes": null,
+   "implied_over": 0.4672897196261682,
+   "implied_under": 0.5934959349593496,
+   "hit_rate": "7/14",
+   "models": [
+    {
+     "source": "sasser",
+     "value": 0.901838,
+     "p": 0.3507589371492459
+    },
+    {
+     "source": "closingline",
+     "value": 1.1313,
+     "p": 0.4088759121592357
+    },
+    {
+     "source": "espn_proj",
+     "value": 1.283196506,
+     "p": 0.44610741889960204
+    }
+   ],
+   "kalshi_over": 0.445,
+   "kalshi_note": "exact",
+   "novig_over": 0.44051285724518296
+  },
+  {
+   "player": "James Cook",
+   "team": "BUF",
+   "market": "rush_att",
+   "line": 18.5,
+   "over_odds": null,
+   "under_odds": null,
+   "n_models": 3,
+   "n_over": 2,
+   "n_under": 1,
+   "avg_p_over": 0.46820777618258136,
+   "avg_p_yes": null,
+   "implied_over": null,
+   "implied_under": null,
+   "hit_rate": "9/14",
+   "models": [
+    {
+     "source": "sasser",
+     "value": 14.782426,
+     "p": 0.19319168815620524
+    },
+    {
+     "source": "espn_proj",
+     "value": 19.51283385,
+     "p": 0.6321719309524356
+    },
+    {
+     "source": "fantasypros",
+     "value": 19.1,
+     "p": 0.5792597094391032
+    }
+   ],
+   "kalshi_over": null,
+   "kalshi_note": "no market"
+  },
+  {
+   "player": "James Cook",
+   "team": "BUF",
+   "market": "rush_yds",
+   "line": 93.5,
+   "over_odds": -111,
+   "under_odds": -113,
+   "n_models": 4,
+   "n_over": 2,
+   "n_under": 2,
+   "avg_p_over": 0.4180436617065284,
+   "avg_p_yes": null,
+   "implied_over": 0.5260663507109005,
+   "implied_under": 0.5305164319248826,
+   "hit_rate": "9/14",
+   "models": [
+    {
+     "source": "sasser",
+     "value": 76.966932,
+     "p": 0.22313843294300884
+    },
+    {
+     "source": "closingline",
+     "value": 85.316101,
+     "p": 0.3850354691212142
+    },
+    {
+     "source": "espn_proj",
+     "value": 95.39711219,
+     "p": 0.5270092715761094
+    },
+    {
+     "source": "fantasypros",
+     "value": 96.1,
+     "p": 0.5369914731857811
+    }
+   ],
+   "kalshi_over": 0.497,
+   "kalshi_note": "interp James Cook III: 90+ (0.545) / James Cook III: 100+ (0.425)",
+   "novig_over": 0.4978941161605526
+  },
+  {
+   "player": "Khalil Shakir",
+   "team": "BUF",
+   "market": "rec_yds",
+   "line": 54.5,
+   "over_odds": -113,
+   "under_odds": -111,
+   "n_models": 3,
+   "n_over": 1,
+   "n_under": 2,
+   "avg_p_over": 0.4746202617384072,
+   "avg_p_yes": null,
+   "implied_over": 0.5305164319248826,
+   "implied_under": 0.5260663507109005,
+   "hit_rate": "8/14",
+   "models": [
+    {
+     "source": "sasser",
+     "value": 48.771613,
+     "p": 0.39599379738012463
+    },
+    {
+     "source": "closingline",
+     "value": 56.936901,
+     "p": 0.5404381211999494
+    },
+    {
+     "source": "espn_proj",
+     "value": 53.743607,
+     "p": 0.48742886663514773
+    }
+   ],
+   "kalshi_over": 0.485,
+   "kalshi_note": "interp Khalil Shakir: 50+ (0.545) / Khalil Shakir: 60+ (0.425)",
+   "novig_over": 0.5021058838394474
+  },
+  {
+   "player": "Khalil Shakir",
+   "team": "BUF",
+   "market": "receptions",
+   "line": 4.5,
+   "over_odds": -118,
+   "under_odds": -108,
+   "n_models": 3,
+   "n_over": 1,
+   "n_under": 2,
+   "avg_p_over": 0.5063733524828643,
+   "avg_p_yes": null,
+   "implied_over": 0.5412844036697247,
+   "implied_under": 0.5192307692307693,
+   "hit_rate": "6/14",
+   "models": [
+    {
+     "source": "sasser",
+     "value": 4.059348,
+     "p": 0.42534745458067613
+    },
+    {
+     "source": "closingline",
+     "value": 5.0257,
+     "p": 0.6287568018210788
+    },
+    {
+     "source": "espn_proj",
+     "value": 4.359511876,
+     "p": 0.46501580104683793
+    }
+   ],
+   "kalshi_over": 0.495,
+   "kalshi_note": "exact",
+   "novig_over": 0.510397604391948
+  },
+  {
+   "player": "Dalton Kincaid",
+   "team": "BUF",
+   "market": "rec_yds",
+   "line": 41.5,
+   "over_odds": -114,
+   "under_odds": -110,
+   "n_models": 3,
+   "n_over": 0,
+   "n_under": 3,
+   "avg_p_over": 0.3421269230255384,
+   "avg_p_yes": null,
+   "implied_over": 0.5327102803738317,
+   "implied_under": 0.5238095238095238,
+   "hit_rate": "5/13",
+   "models": [
+    {
+     "source": "sasser",
+     "value": 25.78948,
+     "p": 0.23474775129211745
+    },
+    {
+     "source": "closingline",
+     "value": 33.304298,
+     "p": 0.366368275391189
+    },
+    {
+     "source": "espn_proj",
+     "value": 36.97737077,
+     "p": 0.4252647423933087
+    }
+   ],
+   "kalshi_over": 0.499,
+   "kalshi_note": "interp Dalton Kincaid: 40+ (0.525) / Dalton Kincaid: 50+ (0.395)",
+   "novig_over": 0.5042122999157539
+  },
+  {
+   "player": "Dalton Kincaid",
+   "team": "BUF",
+   "market": "receptions",
+   "line": 3.5,
+   "over_odds": 104,
+   "under_odds": -131,
+   "n_models": 3,
+   "n_over": 0,
+   "n_under": 3,
+   "avg_p_over": 0.32251893620209976,
+   "avg_p_yes": null,
+   "implied_over": 0.49019607843137253,
+   "implied_under": 0.5670995670995671,
+   "hit_rate": "6/13",
+   "models": [
+    {
+     "source": "sasser",
+     "value": 2.147041,
+     "p": 0.24398951180935768
+    },
+    {
+     "source": "closingline",
+     "value": 2.889,
+     "p": 0.35127704231990453
+    },
+    {
+     "source": "espn_proj",
+     "value": 2.978730214,
+     "p": 0.372290254477037
+    }
+   ],
+   "kalshi_over": 0.455,
+   "kalshi_note": "exact",
+   "novig_over": 0.4636319845857418
+  },
+  {
+   "player": "Bo Nix",
+   "team": "DEN",
+   "market": "pass_att",
+   "line": 34.5,
+   "over_odds": -122,
+   "under_odds": -104,
+   "n_models": 3,
+   "n_over": 3,
+   "n_under": 0,
+   "avg_p_over": 0.654423505561562,
+   "avg_p_yes": null,
+   "implied_over": 0.5495495495495496,
+   "implied_under": 0.5098039215686274,
+   "hit_rate": "6/14",
+   "models": [
+    {
+     "source": "sasser",
+     "value": 37.015973,
+     "p": 0.5910712080331524
+    },
+    {
+     "source": "closingline",
+     "value": 37.829899,
+     "p": 0.7974294876178998
+    },
+    {
+     "source": "espn_proj",
+     "value": 35.2541243,
+     "p": 0.5747698210336342
+    }
+   ],
+   "kalshi_over": null,
+   "kalshi_note": "no market",
+   "novig_over": 0.5187593796898449
+  },
+  {
+   "player": "Bo Nix",
+   "team": "DEN",
+   "market": "pass_yds",
+   "line": 233.5,
+   "over_odds": -111,
+   "under_odds": -113,
+   "n_models": 3,
+   "n_over": 3,
+   "n_under": 0,
+   "avg_p_over": 0.5806437116914256,
+   "avg_p_yes": null,
+   "implied_over": 0.5260663507109005,
+   "implied_under": 0.5305164319248826,
+   "hit_rate": "5/14",
+   "models": [
+    {
+     "source": "sasser",
+     "value": 255.126055,
+     "p": 0.6014306165526571
+    },
+    {
+     "source": "closingline",
+     "value": 245.785095,
+     "p": 0.6075742036172633
+    },
+    {
+     "source": "espn_proj",
+     "value": 237.2182581,
+     "p": 0.5329263149043563
+    }
+   ],
+   "kalshi_over": 0.521,
+   "kalshi_note": "interp Bo Nix: 225+ (0.575) / Bo Nix: 250+ (0.425)",
+   "novig_over": 0.4978941161605526
+  },
+  {
+   "player": "Bo Nix",
+   "team": "DEN",
+   "market": "rush_att",
+   "line": 3.5,
+   "over_odds": null,
+   "under_odds": null,
+   "n_models": 2,
+   "n_over": 1,
+   "n_under": 1,
+   "avg_p_over": 0.4299143120581596,
+   "avg_p_yes": null,
+   "implied_over": null,
+   "implied_under": null,
+   "hit_rate": "9/14",
+   "models": [
+    {
+     "source": "sasser",
+     "value": 2.038969,
+     "p": 0.29634357681777623
+    },
+    {
+     "source": "espn_proj",
+     "value": 3.979433203,
+     "p": 0.563485047298543
+    }
+   ],
+   "kalshi_over": null,
+   "kalshi_note": "no market"
+  },
+  {
+   "player": "Bo Nix",
+   "team": "DEN",
+   "market": "rush_yds",
+   "line": 8.5,
+   "over_odds": -108,
+   "under_odds": -116,
+   "n_models": 3,
+   "n_over": 2,
+   "n_under": 1,
+   "avg_p_over": 0.5870536786311971,
+   "avg_p_yes": null,
+   "implied_over": 0.5192307692307693,
+   "implied_under": 0.5370370370370371,
+   "hit_rate": "3/14",
+   "models": [
+    {
+     "source": "sasser",
+     "value": 7.513011,
+     "p": 0.48186710440552094
+    },
+    {
+     "source": "closingline",
+     "value": 24.1602,
+     "p": 0.7120190653201034
+    },
+    {
+     "source": "espn_proj",
+     "value": 13.24433051,
+     "p": 0.5672748661679667
+    }
+   ],
+   "kalshi_over": null,
+   "kalshi_note": "outside ladder",
+   "novig_over": 0.4915711395819285
+  },
+  {
+   "player": "Troy Franklin",
+   "team": "DEN",
+   "market": "rec_yds",
+   "line": 7.5,
+   "over_odds": -111,
+   "under_odds": -113,
+   "n_models": 2,
+   "n_over": 2,
+   "n_under": 0,
+   "avg_p_over": 0.7160382602456603,
+   "avg_p_yes": null,
+   "implied_over": 0.5260663507109005,
+   "implied_under": 0.5305164319248826,
+   "hit_rate": "7/14",
+   "models": [
+    {
+     "source": "sasser",
+     "value": 21.429815,
+     "p": 0.7393419096420182
+    },
+    {
+     "source": "closingline",
+     "value": 19.5868,
+     "p": 0.6927346108493025
+    }
+   ],
+   "kalshi_over": null,
+   "kalshi_note": "outside ladder",
+   "novig_over": 0.4978941161605526
+  },
+  {
+   "player": "Troy Franklin",
+   "team": "DEN",
+   "market": "receptions",
+   "line": 0.5,
+   "over_odds": -230,
+   "under_odds": 178,
+   "n_models": 2,
+   "n_over": 2,
+   "n_under": 0,
+   "avg_p_over": 0.7810410766062179,
+   "avg_p_yes": null,
+   "implied_over": 0.696969696969697,
+   "implied_under": 0.3597122302158273,
+   "hit_rate": "10/14",
+   "models": [
+    {
+     "source": "sasser",
+     "value": 1.684964,
+     "p": 0.776153179242149
+    },
+    {
+     "source": "closingline",
+     "value": 1.7678,
+     "p": 0.7859289739702868
+    }
+   ],
+   "kalshi_over": 0.64,
+   "kalshi_note": "exact",
+   "novig_over": 0.6595832473695069
+  },
+  {
+   "player": "Keon Coleman",
+   "team": "BUF",
+   "market": "rec_yds",
+   "line": 17.5,
+   "over_odds": -110,
+   "under_odds": -114,
+   "n_models": 2,
+   "n_over": 2,
+   "n_under": 0,
+   "avg_p_over": 0.5876068060703811,
+   "avg_p_yes": null,
+   "implied_over": 0.5238095238095238,
+   "implied_under": 0.5327102803738317,
+   "hit_rate": "7/13",
+   "models": [
+    {
+     "source": "sasser",
+     "value": 18.189495,
+     "p": 0.5126618235034286
+    },
+    {
+     "source": "closingline",
+     "value": 27.5665,
+     "p": 0.6625517886373335
+    }
+   ],
+   "kalshi_over": 0.521,
+   "kalshi_note": "interp Keon Coleman: 15+ (0.560) / Keon Coleman: 20+ (0.495)",
+   "novig_over": 0.495787700084246
+  },
+  {
+   "player": "Keon Coleman",
+   "team": "BUF",
+   "market": "receptions",
+   "line": 1.5,
+   "over_odds": -120,
+   "under_odds": -106,
+   "n_models": 2,
+   "n_over": 2,
+   "n_under": 0,
+   "avg_p_over": 0.6124833767266984,
+   "avg_p_yes": null,
+   "implied_over": 0.5454545454545454,
+   "implied_under": 0.5145631067961165,
+   "hit_rate": "6/13",
+   "models": [
+    {
+     "source": "sasser",
+     "value": 1.545299,
+     "p": 0.5115778073530062
+    },
+    {
+     "source": "closingline",
+     "value": 2.4013,
+     "p": 0.7133889461003906
+    }
+   ],
+   "kalshi_over": 0.525,
+   "kalshi_note": "exact",
+   "novig_over": 0.5145711906744379
+  },
+  {
+   "player": "Pat Bryant",
+   "team": "DEN",
+   "market": "rec_yds",
+   "line": 60.5,
+   "over_odds": -110,
+   "under_odds": -114,
+   "n_models": 3,
+   "n_over": 0,
+   "n_under": 3,
+   "avg_p_over": 0.37355696360752927,
+   "avg_p_yes": null,
+   "implied_over": 0.5238095238095238,
+   "implied_under": 0.5327102803738317,
+   "hit_rate": "3/10",
+   "models": [
+    {
+     "source": "sasser",
+     "value": 55.887699,
+     "p": 0.4159182581901977
+    },
+    {
+     "source": "closingline",
+     "value": 49.624699,
+     "p": 0.3252248519442609
+    },
+    {
+     "source": "espn_proj",
+     "value": 53.13869024,
+     "p": 0.3795277806881291
+    }
+   ],
+   "kalshi_over": 0.522,
+   "kalshi_note": "interp Pat Bryant: 60+ (0.535) / Pat Bryant: 70+ (0.405)",
+   "novig_over": 0.495787700084246
+  },
+  {
+   "player": "Pat Bryant",
+   "team": "DEN",
+   "market": "receptions",
+   "line": 4.5,
+   "over_odds": -139,
+   "under_odds": 111,
+   "n_models": 3,
+   "n_over": 1,
+   "n_under": 2,
+   "avg_p_over": 0.5009540037173817,
+   "avg_p_yes": null,
+   "implied_over": 0.5815899581589958,
+   "implied_under": 0.47393364928909953,
+   "hit_rate": "2/10",
+   "models": [
+    {
+     "source": "sasser",
+     "value": 4.212241,
+     "p": 0.4510848071501674
+    },
+    {
+     "source": "closingline",
+     "value": 4.4826,
+     "p": 0.4956615882149664
+    },
+    {
+     "source": "espn_proj",
+     "value": 4.725804913,
+     "p": 0.5561156157870113
+    }
+   ],
+   "kalshi_over": 0.525,
+   "kalshi_note": "exact",
+   "novig_over": 0.5509966371714666
+  },
+  {
+   "player": "RJ Harvey",
+   "team": "DEN",
+   "market": "rec_yds",
+   "line": 33.5,
+   "over_odds": -115,
+   "under_odds": -110,
+   "n_models": 3,
+   "n_over": 2,
+   "n_under": 1,
+   "avg_p_over": 0.49475531437274184,
+   "avg_p_yes": null,
+   "implied_over": 0.5348837209302325,
+   "implied_under": 0.5238095238095238,
+   "hit_rate": "6/9",
+   "models": [
+    {
+     "source": "sasser",
+     "value": 36.651342,
+     "p": 0.5576782545209774
+    },
+    {
+     "source": "closingline",
+     "value": 26.077299,
+     "p": 0.378554572763649
+    },
+    {
+     "source": "espn_proj",
+     "value": 36.39664519,
+     "p": 0.5480331158335991
+    }
+   ],
+   "kalshi_over": 0.507,
+   "kalshi_note": "interp RJ Harvey: 30+ (0.575) / RJ Harvey: 40+ (0.405)",
+   "novig_over": 0.5052301255230125
+  },
+  {
+   "player": "RJ Harvey",
+   "team": "DEN",
+   "market": "receptions",
+   "line": 4.5,
+   "over_odds": 119,
+   "under_odds": -152,
+   "n_models": 3,
+   "n_over": 0,
+   "n_under": 3,
+   "avg_p_over": 0.29460752910879306,
+   "avg_p_yes": null,
+   "implied_over": 0.45662100456621,
+   "implied_under": 0.6031746031746031,
+   "hit_rate": "6/9",
+   "models": [
+    {
+     "source": "sasser",
+     "value": 3.529993,
+     "p": 0.3095149894753799
+    },
+    {
+     "source": "closingline",
+     "value": 2.3607,
+     "p": 0.09060111827518313
+    },
+    {
+     "source": "espn_proj",
+     "value": 4.434634944,
+     "p": 0.48370647957581614
+    }
+   ],
+   "kalshi_over": 0.435,
+   "kalshi_note": "exact",
+   "novig_over": 0.43085761181780885
+  },
+  {
+   "player": "RJ Harvey",
+   "team": "DEN",
+   "market": "rush_att",
+   "line": 4.5,
+   "over_odds": null,
+   "under_odds": null,
+   "n_models": 2,
+   "n_over": 0,
+   "n_under": 2,
+   "avg_p_over": 0.4752899887075414,
+   "avg_p_yes": null,
+   "implied_over": null,
+   "implied_under": null,
+   "hit_rate": "3/9",
+   "models": [
+    {
+     "source": "sasser",
+     "value": 4.100753,
+     "p": 0.4547391248145425
+    },
+    {
+     "source": "espn_proj",
+     "value": 4.468723124,
+     "p": 0.49584085260054034
+    }
+   ],
+   "kalshi_over": null,
+   "kalshi_note": "no market"
+  },
+  {
+   "player": "RJ Harvey",
+   "team": "DEN",
+   "market": "rush_yds",
+   "line": 21.5,
+   "over_odds": -112,
+   "under_odds": -112,
+   "n_models": 3,
+   "n_over": 0,
+   "n_under": 3,
+   "avg_p_over": 0.4267965666782556,
+   "avg_p_yes": null,
+   "implied_over": 0.5283018867924528,
+   "implied_under": 0.5283018867924528,
+   "hit_rate": "2/9",
+   "models": [
+    {
+     "source": "sasser",
+     "value": 18.809404,
+     "p": 0.4506778429098527
+    },
+    {
+     "source": "closingline",
+     "value": 11.6493,
+     "p": 0.3624901113949631
+    },
+    {
+     "source": "espn_proj",
+     "value": 19.19684428,
+     "p": 0.467221745729951
+    }
+   ],
+   "kalshi_over": 0.453,
+   "kalshi_note": "interp RJ Harvey: 20+ (0.495) / RJ Harvey: 25+ (0.390)",
+   "novig_over": 0.5
+  },
+  {
+   "player": "Jonah Coleman",
+   "team": "DEN",
+   "market": "rec_yds",
+   "line": 10.5,
+   "over_odds": -111,
+   "under_odds": -111,
+   "n_models": 3,
+   "n_over": 3,
+   "n_under": 0,
+   "avg_p_over": 0.6430213175162312,
+   "avg_p_yes": null,
+   "implied_over": 0.5260663507109005,
+   "implied_under": 0.5260663507109005,
+   "hit_rate": "7/10",
+   "models": [
+    {
+     "source": "sasser",
+     "value": 16.987638,
+     "p": 0.617410110538952
+    },
+    {
+     "source": "closingline",
+     "value": 28.4263,
+     "p": 0.7724468404972495
+    },
+    {
+     "source": "espn_proj",
+     "value": 12.8624668,
+     "p": 0.5392070015124919
+    }
+   ],
+   "kalshi_over": 0.505,
+   "kalshi_note": "interp Jonah Coleman: 10+ (0.535) / Jonah Coleman: 15+ (0.385)",
+   "novig_over": 0.5
+  },
+  {
+   "player": "Jonah Coleman",
+   "team": "DEN",
+   "market": "receptions",
+   "line": 1.5,
+   "over_odds": -126,
+   "under_odds": -101,
+   "n_models": 3,
+   "n_over": 3,
+   "n_under": 0,
+   "avg_p_over": 0.649515709995236,
+   "avg_p_yes": null,
+   "implied_over": 0.5575221238938053,
+   "implied_under": 0.5024875621890548,
+   "hit_rate": "7/10",
+   "models": [
+    {
+     "source": "sasser",
+     "value": 2.099298,
+     "p": 0.6206544861458785
+    },
+    {
+     "source": "closingline",
+     "value": 2.5713,
+     "p": 0.7484316369712853
+    },
+    {
+     "source": "espn_proj",
+     "value": 1.820823676,
+     "p": 0.5794610068685443
+    }
+   ],
+   "kalshi_over": 0.555,
+   "kalshi_note": "exact",
+   "novig_over": 0.5259594617046021
+  },
+  {
+   "player": "Jonah Coleman",
+   "team": "DEN",
+   "market": "rush_att",
+   "line": 13.5,
+   "over_odds": null,
+   "under_odds": null,
+   "n_models": 2,
+   "n_over": 1,
+   "n_under": 1,
+   "avg_p_over": 0.4303537099306698,
+   "avg_p_yes": null,
+   "implied_over": null,
+   "implied_under": null,
+   "hit_rate": "5/10",
+   "models": [
+    {
+     "source": "sasser",
+     "value": 9.008055,
+     "p": 0.12480739949972208
+    },
+    {
+     "source": "espn_proj",
+     "value": 15.39226854,
+     "p": 0.7359000203616175
+    }
+   ],
+   "kalshi_over": null,
+   "kalshi_note": "no market"
+  },
+  {
+   "player": "Jonah Coleman",
+   "team": "DEN",
+   "market": "rush_yds",
+   "line": 48.5,
+   "over_odds": -114,
+   "under_odds": -110,
+   "n_models": 3,
+   "n_over": 2,
+   "n_under": 1,
+   "avg_p_over": 0.6353769702521073,
+   "avg_p_yes": null,
+   "implied_over": 0.5327102803738317,
+   "implied_under": 0.5238095238095238,
+   "hit_rate": "4/10",
+   "models": [
+    {
+     "source": "sasser",
+     "value": 38.855341,
+     "p": 0.3284110144708621
+    },
+    {
+     "source": "closingline",
+     "value": 74.400299,
+     "p": 0.8225198235874838
+    },
+    {
+     "source": "espn_proj",
+     "value": 67.84647117,
+     "p": 0.755200072697976
+    }
+   ],
+   "kalshi_over": 0.49,
+   "kalshi_note": "interp Jonah Coleman: 40+ (0.625) / Jonah Coleman: 50+ (0.475)",
+   "novig_over": 0.5042122999157539
+  },
+  {
+   "player": "Bo Nix",
+   "team": "DEN",
+   "market": "pass_td",
+   "line": 1.5,
+   "over_odds": -140,
+   "under_odds": 110,
+   "n_models": 2,
+   "n_over": 2,
+   "n_under": 0,
+   "avg_p_over": 0.5601546688652524,
+   "avg_p_yes": null,
+   "implied_over": 0.5833333333333334,
+   "implied_under": 0.47619047619047616,
+   "hit_rate": null,
+   "models": [
+    {
+     "source": "closingline",
+     "value": 1.5581,
+     "p": 0.5257360638089108
+    },
+    {
+     "source": "espn_proj",
+     "value": 1.71539265,
+     "p": 0.5945732739215941
+    }
+   ],
+   "kalshi_over": null,
+   "kalshi_note": "no market",
+   "novig_over": 0.550561797752809
+  },
+  {
+   "player": "Bo Nix",
+   "team": "DEN",
+   "market": "atd",
+   "line": null,
+   "over_odds": 400,
+   "under_odds": null,
+   "n_models": 2,
+   "n_over": 0,
+   "n_under": 0,
+   "avg_p_over": null,
+   "avg_p_yes": 0.12916763476033255,
+   "implied_over": 0.2,
+   "implied_under": null,
+   "hit_rate": null,
+   "models": [
+    {
+     "source": "closingline",
+     "value": 0.0670465759376494,
+     "p": 0.0670465759376494
+    },
+    {
+     "source": "espn_proj",
+     "value": 0.1912886935830157,
+     "p": 0.1912886935830157
+    }
+   ],
+   "kalshi_yes": 0.185,
+   "kalshi_note": "exact"
+  },
+  {
+   "player": "Pat Bryant",
+   "team": "DEN",
+   "market": "atd",
+   "line": null,
+   "over_odds": 175,
+   "under_odds": null,
+   "n_models": 2,
+   "n_over": 0,
+   "n_under": 0,
+   "avg_p_over": null,
+   "avg_p_yes": 0.313228183693755,
+   "implied_over": 0.36363636363636365,
+   "implied_under": null,
+   "hit_rate": null,
+   "models": [
+    {
+     "source": "closingline",
+     "value": 0.26721284907938914,
+     "p": 0.26721284907938914
+    },
+    {
+     "source": "espn_proj",
+     "value": 0.35924351830812085,
+     "p": 0.35924351830812085
+    }
+   ],
+   "kalshi_yes": 0.345,
+   "kalshi_note": "exact"
+  },
+  {
+   "player": "Jaylen Waddle",
+   "team": "DEN",
+   "market": "atd",
+   "line": null,
+   "over_odds": 280,
+   "under_odds": null,
+   "n_models": 2,
+   "n_over": 0,
+   "n_under": 0,
+   "avg_p_over": null,
+   "avg_p_yes": 0.23253567983222273,
+   "implied_over": 0.2631578947368421,
+   "implied_under": null,
+   "hit_rate": null,
+   "models": [
+    {
+     "source": "closingline",
+     "value": 0.22236654239023246,
+     "p": 0.22236654239023246
+    },
+    {
+     "source": "espn_proj",
+     "value": 0.242704817274213,
+     "p": 0.242704817274213
+    }
+   ],
+   "kalshi_yes": 0.255,
+   "kalshi_note": "exact"
+  },
+  {
+   "player": "Courtland Sutton",
+   "team": "DEN",
+   "market": "atd",
+   "line": null,
+   "over_odds": 320,
+   "under_odds": null,
+   "n_models": 2,
+   "n_over": 0,
+   "n_under": 0,
+   "avg_p_over": null,
+   "avg_p_yes": 0.20748387687212255,
+   "implied_over": 0.23809523809523808,
+   "implied_under": null,
+   "hit_rate": null,
+   "models": [
+    {
+     "source": "closingline",
+     "value": 0.1643956136736361,
+     "p": 0.1643956136736361
+    },
+    {
+     "source": "espn_proj",
+     "value": 0.250572140070609,
+     "p": 0.250572140070609
+    }
+   ],
+   "kalshi_yes": 0.20500000000000002,
+   "kalshi_note": "exact"
+  },
+  {
+   "player": "Jonah Coleman",
+   "team": "DEN",
+   "market": "atd",
+   "line": null,
+   "over_odds": -125,
+   "under_odds": null,
+   "n_models": 2,
+   "n_over": 0,
+   "n_under": 0,
+   "avg_p_over": null,
+   "avg_p_yes": 0.5413487580062795,
+   "implied_over": 0.5555555555555556,
+   "implied_under": null,
+   "hit_rate": null,
+   "models": [
+    {
+     "source": "closingline",
+     "value": 0.5286715113857903,
+     "p": 0.5286715113857903
+    },
+    {
+     "source": "espn_proj",
+     "value": 0.5540260046267687,
+     "p": 0.5540260046267687
+    }
+   ],
+   "kalshi_yes": 0.515,
+   "kalshi_note": "exact"
+  },
+  {
+   "player": "RJ Harvey",
+   "team": "DEN",
+   "market": "atd",
+   "line": null,
+   "over_odds": 225,
+   "under_odds": null,
+   "n_models": 2,
+   "n_over": 0,
+   "n_under": 0,
+   "avg_p_over": null,
+   "avg_p_yes": 0.28001786421677444,
+   "implied_over": 0.3076923076923077,
+   "implied_under": null,
+   "hit_rate": null,
+   "models": [
+    {
+     "source": "closingline",
+     "value": 0.2277909689508152,
+     "p": 0.2277909689508152
+    },
+    {
+     "source": "espn_proj",
+     "value": 0.3322447594827337,
+     "p": 0.3322447594827337
+    }
+   ],
+   "kalshi_yes": 0.28500000000000003,
+   "kalshi_note": "exact"
+  },
+  {
+   "player": "Evan Engram",
+   "team": "DEN",
+   "market": "atd",
+   "line": null,
+   "over_odds": 450,
+   "under_odds": null,
+   "n_models": 1,
+   "n_over": 0,
+   "n_under": 0,
+   "avg_p_over": null,
+   "avg_p_yes": 0.12924967805229537,
+   "implied_over": 0.18181818181818182,
+   "implied_under": null,
+   "hit_rate": null,
+   "models": [
+    {
+     "source": "closingline",
+     "value": 0.12924967805229537,
+     "p": 0.12924967805229537
+    }
+   ],
+   "kalshi_yes": 0.155,
+   "kalshi_note": "exact"
+  },
+  {
+   "player": "Troy Franklin",
+   "team": "DEN",
+   "market": "atd",
+   "line": null,
+   "over_odds": 750,
+   "under_odds": null,
+   "n_models": 1,
+   "n_over": 0,
+   "n_under": 0,
+   "avg_p_over": null,
+   "avg_p_yes": 0.1218167551457231,
+   "implied_over": 0.11764705882352941,
+   "implied_under": null,
+   "hit_rate": null,
+   "models": [
+    {
+     "source": "closingline",
+     "value": 0.1218167551457231,
+     "p": 0.1218167551457231
+    }
+   ],
+   "kalshi_yes": 0.095,
+   "kalshi_note": "exact"
+  },
+  {
+   "player": "Adam Trautman",
+   "team": "DEN",
+   "market": "atd",
+   "line": null,
+   "over_odds": 700,
+   "under_odds": null,
+   "n_models": 1,
+   "n_over": 0,
+   "n_under": 0,
+   "avg_p_over": null,
+   "avg_p_yes": 0.09642846802228866,
+   "implied_over": 0.125,
+   "implied_under": null,
+   "hit_rate": null,
+   "models": [
+    {
+     "source": "closingline",
+     "value": 0.09642846802228866,
+     "p": 0.09642846802228866
+    }
+   ],
+   "kalshi_yes": 0.10500000000000001,
+   "kalshi_note": "exact"
+  },
+  {
+   "player": "Nate Adkins",
+   "team": "DEN",
+   "market": "rec_yds",
+   "line": null,
+   "over_odds": null,
+   "under_odds": null,
+   "n_models": 1,
+   "n_over": 0,
+   "n_under": 0,
+   "avg_p_over": null,
+   "avg_p_yes": null,
+   "implied_over": null,
+   "implied_under": null,
+   "hit_rate": null,
+   "models": [
+    {
+     "source": "closingline",
+     "value": 8.3795,
+     "p": null
+    }
+   ]
+  },
+  {
+   "player": "Nate Adkins",
+   "team": "DEN",
+   "market": "receptions",
+   "line": null,
+   "over_odds": null,
+   "under_odds": null,
+   "n_models": 1,
+   "n_over": 0,
+   "n_under": 0,
+   "avg_p_over": null,
+   "avg_p_yes": null,
+   "implied_over": null,
+   "implied_under": null,
+   "hit_rate": null,
+   "models": [
+    {
+     "source": "closingline",
+     "value": 0.7654,
+     "p": null
+    }
+   ]
+  },
+  {
+   "player": "Nate Adkins",
+   "team": "DEN",
+   "market": "atd",
+   "line": null,
+   "over_odds": 850,
+   "under_odds": null,
+   "n_models": 1,
+   "n_over": 0,
+   "n_under": 0,
+   "avg_p_over": null,
+   "avg_p_yes": 0.053798755003329424,
+   "implied_over": 0.10526315789473684,
+   "implied_under": null,
+   "hit_rate": null,
+   "models": [
+    {
+     "source": "closingline",
+     "value": 0.053798755003329424,
+     "p": 0.053798755003329424
+    }
+   ],
+   "kalshi_yes": 0.08499999999999999,
+   "kalshi_note": "exact"
+  },
+  {
+   "player": "Tyler Badie",
+   "team": "DEN",
+   "market": "rush_yds",
+   "line": null,
+   "over_odds": null,
+   "under_odds": null,
+   "n_models": 1,
+   "n_over": 0,
+   "n_under": 0,
+   "avg_p_over": null,
+   "avg_p_yes": null,
+   "implied_over": null,
+   "implied_under": null,
+   "hit_rate": null,
+   "models": [
+    {
+     "source": "closingline",
+     "value": 7.3809,
+     "p": null
+    }
+   ]
+  },
+  {
+   "player": "Tyler Badie",
+   "team": "DEN",
+   "market": "atd",
+   "line": null,
+   "over_odds": 1300,
+   "under_odds": null,
+   "n_models": 1,
+   "n_over": 0,
+   "n_under": 0,
+   "avg_p_over": null,
+   "avg_p_yes": 0.05672743706024497,
+   "implied_over": 0.07142857142857142,
+   "implied_under": null,
+   "hit_rate": null,
+   "models": [
+    {
+     "source": "closingline",
+     "value": 0.05672743706024497,
+     "p": 0.05672743706024497
+    }
+   ],
+   "kalshi_yes": 0.055,
+   "kalshi_note": "exact"
+  },
+  {
+   "player": "Josh Allen",
+   "team": "BUF",
+   "market": "pass_td",
+   "line": 1.5,
+   "over_odds": -161,
+   "under_odds": 126,
+   "n_models": 3,
+   "n_over": 2,
+   "n_under": 1,
+   "avg_p_over": 0.5376541269459113,
+   "avg_p_yes": null,
+   "implied_over": 0.6168582375478927,
+   "implied_under": 0.4424778761061947,
+   "hit_rate": null,
+   "models": [
+    {
+     "source": "closingline",
+     "value": 1.6576,
+     "p": 0.5695038361175622
+    },
+    {
+     "source": "espn_proj",
+     "value": 1.498246355,
+     "p": 0.49922266367486035
+    },
+    {
+     "source": "fantasypros",
+     "value": 1.6,
+     "p": 0.5442358810453114
+    }
+   ],
+   "kalshi_over": null,
+   "kalshi_note": "no market",
+   "novig_over": 0.5823064366418077
+  },
+  {
+   "player": "Josh Allen",
+   "team": "BUF",
+   "market": "atd",
+   "line": null,
+   "over_odds": -140,
+   "under_odds": null,
+   "n_models": 3,
+   "n_over": 0,
+   "n_under": 0,
+   "avg_p_over": null,
+   "avg_p_yes": 0.33525072030427516,
+   "implied_over": 0.5833333333333334,
+   "implied_under": null,
+   "hit_rate": null,
+   "models": [
+    {
+     "source": "closingline",
+     "value": 0.09398552840154639,
+     "p": 0.09398552840154639
+    },
+    {
+     "source": "espn_proj",
+     "value": 0.4605782686053055,
+     "p": 0.4605782686053055
+    },
+    {
+     "source": "fantasypros",
+     "value": 0.4511883639059736,
+     "p": 0.4511883639059736
+    }
+   ],
+   "kalshi_yes": 0.555,
+   "kalshi_note": "exact"
+  },
+  {
+   "player": "DJ Moore",
+   "team": "BUF",
+   "market": "rec_yds",
+   "line": 56.5,
+   "over_odds": -110,
+   "under_odds": -114,
+   "n_models": 2,
+   "n_over": 2,
+   "n_under": 0,
+   "avg_p_over": 0.5777226464939227,
+   "avg_p_yes": null,
+   "implied_over": 0.5238095238095238,
+   "implied_under": 0.5327102803738317,
+   "hit_rate": null,
+   "models": [
+    {
+     "source": "closingline",
+     "value": 62.141499,
+     "p": 0.5929198718658055
+    },
+    {
+     "source": "espn_proj",
+     "value": 60.27700479,
+     "p": 0.5625254211220398
+    }
+   ],
+   "kalshi_over": 0.487,
+   "kalshi_note": "interp DJ Moore: 55+ (0.515) / DJ Moore: 60+ (0.445)",
+   "novig_over": 0.495787700084246
+  },
+  {
+   "player": "DJ Moore",
+   "team": "BUF",
+   "market": "receptions",
+   "line": 4.5,
+   "over_odds": 111,
+   "under_odds": -142,
+   "n_models": 2,
+   "n_over": 1,
+   "n_under": 1,
+   "avg_p_over": 0.5470940938640347,
+   "avg_p_yes": null,
+   "implied_over": 0.47393364928909953,
+   "implied_under": 0.5867768595041323,
+   "hit_rate": null,
+   "models": [
+    {
+     "source": "closingline",
+     "value": 5.4499,
+     "p": 0.7236394274539045
+    },
+    {
+     "source": "espn_proj",
+     "value": 3.971359532,
+     "p": 0.37054876027416483
+    }
+   ],
+   "kalshi_over": 0.44,
+   "kalshi_note": "exact",
+   "novig_over": 0.44680772497322846
+  },
+  {
+   "player": "DJ Moore",
+   "team": "BUF",
+   "market": "atd",
+   "line": null,
+   "over_odds": 155,
+   "under_odds": null,
+   "n_models": 2,
+   "n_over": 0,
+   "n_under": 0,
+   "avg_p_over": null,
+   "avg_p_yes": 0.339000066496187,
+   "implied_over": 0.39215686274509803,
+   "implied_under": null,
+   "hit_rate": null,
+   "models": [
+    {
+     "source": "closingline",
+     "value": 0.34111087106032845,
+     "p": 0.34111087106032845
+    },
+    {
+     "source": "espn_proj",
+     "value": 0.3368892619320456,
+     "p": 0.3368892619320456
+    }
+   ],
+   "kalshi_yes": 0.355,
+   "kalshi_note": "exact"
+  },
+  {
+   "player": "Khalil Shakir",
+   "team": "BUF",
+   "market": "atd",
+   "line": null,
+   "over_odds": 255,
+   "under_odds": null,
+   "n_models": 2,
+   "n_over": 0,
+   "n_under": 0,
+   "avg_p_over": null,
+   "avg_p_yes": 0.284788254004619,
+   "implied_over": 0.28169014084507044,
+   "implied_under": null,
+   "hit_rate": null,
+   "models": [
+    {
+     "source": "closingline",
+     "value": 0.31859606575180077,
+     "p": 0.31859606575180077
+    },
+    {
+     "source": "espn_proj",
+     "value": 0.2509804422574372,
+     "p": 0.2509804422574372
+    }
+   ],
+   "kalshi_yes": 0.275,
+   "kalshi_note": "exact"
+  },
+  {
+   "player": "Dalton Kincaid",
+   "team": "BUF",
+   "market": "atd",
+   "line": null,
+   "over_odds": 235,
+   "under_odds": null,
+   "n_models": 2,
+   "n_over": 0,
+   "n_under": 0,
+   "avg_p_over": null,
+   "avg_p_yes": 0.17949093403864302,
+   "implied_over": 0.29850746268656714,
+   "implied_under": null,
+   "hit_rate": null,
+   "models": [
+    {
+     "source": "closingline",
+     "value": 0.1964372491778349,
+     "p": 0.1964372491778349
+    },
+    {
+     "source": "espn_proj",
+     "value": 0.16254461889945115,
+     "p": 0.16254461889945115
+    }
+   ],
+   "kalshi_yes": 0.265,
+   "kalshi_note": "exact"
+  },
+  {
+   "player": "Keon Coleman",
+   "team": "BUF",
+   "market": "atd",
+   "line": null,
+   "over_odds": 380,
+   "under_odds": null,
+   "n_models": 1,
+   "n_over": 0,
+   "n_under": 0,
+   "avg_p_over": null,
+   "avg_p_yes": 0.1671485632833558,
+   "implied_over": 0.20833333333333334,
+   "implied_under": null,
+   "hit_rate": null,
+   "models": [
+    {
+     "source": "closingline",
+     "value": 0.1671485632833558,
+     "p": 0.1671485632833558
+    }
+   ],
+   "kalshi_yes": 0.185,
+   "kalshi_note": "exact"
+  },
+  {
+   "player": "Ty Johnson",
+   "team": "BUF",
+   "market": "atd",
+   "line": null,
+   "over_odds": 750,
+   "under_odds": null,
+   "n_models": 1,
+   "n_over": 0,
+   "n_under": 0,
+   "avg_p_over": null,
+   "avg_p_yes": 0.12724464741046182,
+   "implied_over": 0.11764705882352941,
+   "implied_under": null,
+   "hit_rate": null,
+   "models": [
+    {
+     "source": "closingline",
+     "value": 0.12724464741046182,
+     "p": 0.12724464741046182
+    }
+   ],
+   "kalshi_yes": 0.11499999999999999,
+   "kalshi_note": "exact"
+  },
+  {
+   "player": "Dawson Knox",
+   "team": "BUF",
+   "market": "atd",
+   "line": null,
+   "over_odds": 550,
+   "under_odds": null,
+   "n_models": 1,
+   "n_over": 0,
+   "n_under": 0,
+   "avg_p_over": null,
+   "avg_p_yes": 0.11776780677779031,
+   "implied_over": 0.15384615384615385,
+   "implied_under": null,
+   "hit_rate": null,
+   "models": [
+    {
+     "source": "closingline",
+     "value": 0.11776780677779031,
+     "p": 0.11776780677779031
+    }
+   ],
+   "kalshi_yes": 0.155,
+   "kalshi_note": "exact"
+  },
+  {
+   "player": "James Cook",
+   "team": "BUF",
+   "market": "atd",
+   "line": null,
+   "over_odds": -165,
+   "under_odds": null,
+   "n_models": 3,
+   "n_over": 0,
+   "n_under": 0,
+   "avg_p_over": null,
+   "avg_p_yes": 0.5295311638559327,
+   "implied_over": 0.6226415094339622,
+   "implied_under": null,
+   "hit_rate": null,
+   "models": [
+    {
+     "source": "closingline",
+     "value": 0.5276334472589853,
+     "p": 0.5276334472589853
+    },
+    {
+     "source": "espn_proj",
+     "value": 0.5102890084260341,
+     "p": 0.5102890084260341
+    },
+    {
+     "source": "fantasypros",
+     "value": 0.5506710358827784,
+     "p": 0.5506710358827784
+    }
+   ],
+   "kalshi_yes": 0.605,
+   "kalshi_note": "exact"
+  },
+  {
+   "player": "Tyrell Shavers",
+   "team": "BUF",
+   "market": "rec_yds",
+   "line": null,
+   "over_odds": null,
+   "under_odds": null,
+   "n_models": 1,
+   "n_over": 0,
+   "n_under": 0,
+   "avg_p_over": null,
+   "avg_p_yes": null,
+   "implied_over": null,
+   "implied_under": null,
+   "hit_rate": null,
+   "models": [
+    {
+     "source": "closingline",
+     "value": 8.6784,
+     "p": null
+    }
+   ]
+  },
+  {
+   "player": "Tyrell Shavers",
+   "team": "BUF",
+   "market": "receptions",
+   "line": null,
+   "over_odds": null,
+   "under_odds": null,
+   "n_models": 1,
+   "n_over": 0,
+   "n_under": 0,
+   "avg_p_over": null,
+   "avg_p_yes": null,
+   "implied_over": null,
+   "implied_under": null,
+   "hit_rate": null,
+   "models": [
+    {
+     "source": "closingline",
+     "value": 0.7598,
+     "p": null
+    }
+   ]
+  },
+  {
+   "player": "Tyrell Shavers",
+   "team": "BUF",
+   "market": "atd",
+   "line": null,
+   "over_odds": 1100,
+   "under_odds": null,
+   "n_models": 1,
+   "n_over": 0,
+   "n_under": 0,
+   "avg_p_over": null,
+   "avg_p_yes": 0.05653876368094801,
+   "implied_over": 0.08333333333333333,
+   "implied_under": null,
+   "hit_rate": null,
+   "models": [
+    {
+     "source": "closingline",
+     "value": 0.05653876368094801,
+     "p": 0.05653876368094801
+    }
+   ],
+   "kalshi_yes": 0.065,
+   "kalshi_note": "exact"
+  },
+  {
+   "player": "Ray Davis",
+   "team": "BUF",
+   "market": "rush_yds",
+   "line": 2.5,
+   "over_odds": -105,
+   "under_odds": -119,
+   "n_models": 1,
+   "n_over": 1,
+   "n_under": 0,
+   "avg_p_over": 0.5570058074061638,
+   "avg_p_yes": null,
+   "implied_over": 0.5121951219512195,
+   "implied_under": 0.54337899543379,
+   "hit_rate": null,
+   "models": [
+    {
+     "source": "closingline",
+     "value": 6.5147,
+     "p": 0.5570058074061638
+    }
+   ],
+   "kalshi_over": null,
+   "kalshi_note": "outside ladder",
+   "novig_over": 0.4852289512555391
+  },
+  {
+   "player": "Ray Davis",
+   "team": "BUF",
+   "market": "atd",
+   "line": null,
+   "over_odds": 1500,
+   "under_odds": null,
+   "n_models": 1,
+   "n_over": 0,
+   "n_under": 0,
+   "avg_p_over": null,
+   "avg_p_yes": 0.051714820777208015,
+   "implied_over": 0.0625,
+   "implied_under": null,
+   "hit_rate": null,
+   "models": [
+    {
+     "source": "closingline",
+     "value": 0.051714820777208015,
+     "p": 0.051714820777208015
+    }
+   ],
+   "kalshi_yes": null,
+   "kalshi_note": "no market"
+  },
+  {
+   "player": "Josh Allen",
+   "team": "BUF",
+   "market": "pass_cmp",
+   "line": 20.5,
+   "over_odds": -104,
+   "under_odds": -123,
+   "n_models": 2,
+   "n_over": 0,
+   "n_under": 2,
+   "avg_p_over": 0.33434626537036366,
+   "avg_p_yes": null,
+   "implied_over": 0.5098039215686274,
+   "implied_under": 0.5515695067264574,
+   "hit_rate": null,
+   "models": [
+    {
+     "source": "espn_proj",
+     "value": 19.3304468,
+     "p": 0.34832333983945674
+    },
+    {
+     "source": "fantasypros",
+     "value": 19.1,
+     "p": 0.3203691909012706
+    }
+   ],
+   "kalshi_over": null,
+   "kalshi_note": "no market",
+   "novig_over": 0.480324745257228
+  },
+  {
+   "player": "Josh Allen",
+   "team": "BUF",
+   "market": "pass_int",
+   "line": 0.5,
+   "over_odds": -135,
+   "under_odds": 106,
+   "n_models": 2,
+   "n_over": 2,
+   "n_under": 0,
+   "avg_p_over": 0.7611007987626004,
+   "avg_p_yes": null,
+   "implied_over": 0.574468085106383,
+   "implied_under": 0.4854368932038835,
+   "hit_rate": null,
+   "models": [
+    {
+     "source": "espn_proj",
+     "value": 0.952637343,
+     "p": 0.7746941350721237
+    },
+    {
+     "source": "fantasypros",
+     "value": 0.9,
+     "p": 0.7475074624530771
+    }
+   ],
+   "kalshi_over": null,
+   "kalshi_note": "no market",
+   "novig_over": 0.5419996102124343
+  },
+  {
+   "player": "Bo Nix",
+   "team": "DEN",
+   "market": "pass_cmp",
+   "line": 22.5,
+   "over_odds": -123,
+   "under_odds": -101,
+   "n_models": 1,
+   "n_over": 0,
+   "n_under": 1,
+   "avg_p_over": 0.3626971041903979,
+   "avg_p_yes": null,
+   "implied_over": 0.5515695067264574,
+   "implied_under": 0.5024875621890548,
+   "hit_rate": null,
+   "models": [
+    {
+     "source": "espn_proj",
+     "value": 21.44622363,
+     "p": 0.3626971041903979
+    }
+   ],
+   "kalshi_over": null,
+   "kalshi_note": "no market",
+   "novig_over": 0.5232823942767642
+  },
+  {
+   "player": "Bo Nix",
+   "team": "DEN",
+   "market": "pass_int",
+   "line": 0.5,
+   "over_odds": 109,
+   "under_odds": -139,
+   "n_models": 1,
+   "n_over": 1,
+   "n_under": 0,
+   "avg_p_over": 0.7017778308155788,
+   "avg_p_yes": null,
+   "implied_over": 0.4784688995215311,
+   "implied_under": 0.5815899581589958,
+   "hit_rate": null,
+   "models": [
+    {
+     "source": "espn_proj",
+     "value": 0.817712377,
+     "p": 0.7017778308155788
+    }
+   ],
+   "kalshi_over": null,
+   "kalshi_note": "no market",
+   "novig_over": 0.4513606919604917
+  },
+  {
+   "player": "Tyler Bass",
+   "team": "BUF",
+   "market": "kick_pts",
+   "line": 7.5,
+   "over_odds": -115,
+   "under_odds": -108,
+   "n_models": 2,
+   "n_over": 1,
+   "n_under": 1,
+   "avg_p_over": 0.4215754231671853,
+   "avg_p_yes": null,
+   "implied_over": 0.5348837209302325,
+   "implied_under": 0.5192307692307693,
+   "hit_rate": null,
+   "models": [
+    {
+     "source": "espn_proj",
+     "value": 5.605814951,
+     "p": 0.26389113689526744
+    },
+    {
+     "source": "fantasypros",
+     "value": 8.100000000000001,
+     "p": 0.5792597094391032
+    }
+   ],
+   "kalshi_over": null,
+   "kalshi_note": "no market",
+   "novig_over": 0.5074246924056003
+  },
+  {
+   "player": "DJ Moore",
+   "team": "BUF",
+   "market": "rush_att",
+   "line": null,
+   "over_odds": null,
+   "under_odds": null,
+   "n_models": 1,
+   "n_over": 0,
+   "n_under": 0,
+   "avg_p_over": null,
+   "avg_p_yes": null,
+   "implied_over": null,
+   "implied_under": null,
+   "hit_rate": null,
+   "models": [
+    {
+     "source": "espn_proj",
+     "value": 0.549657291,
+     "p": null
+    }
+   ]
+  },
+  {
+   "player": "DJ Moore",
+   "team": "BUF",
+   "market": "rush_yds",
+   "line": null,
+   "over_odds": null,
+   "under_odds": null,
+   "n_models": 1,
+   "n_over": 0,
+   "n_under": 0,
+   "avg_p_over": null,
+   "avg_p_yes": null,
+   "implied_over": null,
+   "implied_under": null,
+   "hit_rate": null,
+   "models": [
+    {
+     "source": "espn_proj",
+     "value": 2.893152422,
+     "p": null
+    }
+   ]
+  },
+  {
+   "player": "Jaylen Waddle",
+   "team": "DEN",
+   "market": "rush_att",
+   "line": null,
+   "over_odds": null,
+   "under_odds": null,
+   "n_models": 1,
+   "n_over": 0,
+   "n_under": 0,
+   "avg_p_over": null,
+   "avg_p_yes": null,
+   "implied_over": null,
+   "implied_under": null,
+   "hit_rate": null,
+   "models": [
+    {
+     "source": "espn_proj",
+     "value": 0.248262396,
+     "p": null
+    }
+   ]
+  },
+  {
+   "player": "Jaylen Waddle",
+   "team": "DEN",
+   "market": "rush_yds",
+   "line": null,
+   "over_odds": null,
+   "under_odds": null,
+   "n_models": 1,
+   "n_over": 0,
+   "n_under": 0,
+   "avg_p_over": null,
+   "avg_p_yes": null,
+   "implied_over": null,
+   "implied_under": null,
+   "hit_rate": null,
+   "models": [
+    {
+     "source": "espn_proj",
+     "value": 1.526814236,
+     "p": null
+    }
+   ]
+  },
+  {
+   "player": "Khalil Shakir",
+   "team": "BUF",
+   "market": "rush_att",
+   "line": null,
+   "over_odds": null,
+   "under_odds": null,
+   "n_models": 1,
+   "n_over": 0,
+   "n_under": 0,
+   "avg_p_over": null,
+   "avg_p_yes": null,
+   "implied_over": null,
+   "implied_under": null,
+   "hit_rate": null,
+   "models": [
+    {
+     "source": "espn_proj",
+     "value": 0.824485937,
+     "p": null
+    }
+   ]
+  },
+  {
+   "player": "Khalil Shakir",
+   "team": "BUF",
+   "market": "rush_yds",
+   "line": null,
+   "over_odds": null,
+   "under_odds": null,
+   "n_models": 1,
+   "n_over": 0,
+   "n_under": 0,
+   "avg_p_over": null,
+   "avg_p_yes": null,
+   "implied_over": null,
+   "implied_under": null,
+   "hit_rate": null,
+   "models": [
+    {
+     "source": "espn_proj",
+     "value": 4.702997876,
+     "p": null
+    }
+   ]
+  }
+ ]
+}

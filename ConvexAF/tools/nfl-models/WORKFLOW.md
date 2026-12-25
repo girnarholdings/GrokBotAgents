@@ -150,3 +150,7 @@ preview channel). No systemd in the box, so start the personal server with `rex 
 - Solid navy hero header shows the game, a 4-cell facts strip (kickoff, line, moneyline, final state) and a LIVE (or STALE) price-fetch chip. The TOP PICK slip comes first at full width, with a navy header band, a white "TOP PICK" label, a 2px navy outline, and legs and summary side by side.
 - Each slip card shows a letter tile, big combined odds and probability bars (break-even, model, Kalshi live, at pick) with a break-even tick, plus a verdict line ("clears break-even by X pts", "X pts under" or "Busted"). Each leg has a mini bar (navy fill = model, tick = book implied, dot = Kalshi live in green or red) and a solid status pill (LIVE, SETTLED WIN/LOSS, STALE, closed). Tables sit in white cards, use tabular numbers and have no zebra striping. Print uses zoom .8 on Letter paper and keeps the same look (6 pages tonight).
 - Earlier looks are saved as nfl_models/.dashboard_dark_theme.py.bak (dark) and nfl_models/.dashboard_clean_theme.py.bak (plain light).
+
+## Added Dec 3, 2026 (TNF KC@LAR run)
+- dashboard.py: game legs accept `"market": "total"` + `"side": "over"/"under"` (model % from consensus avg_p_over, per-model totals) and `"side": "home"/"away"` for spreads (no longer hard-coded to CAR/TB).
+- x_sweep.py TEAM_KW now has KC/LAR; keyword file manual/x_keywords_KCLAR.json.

@@ -1,0 +1,210 @@
+{
+  "game_id": "BUF@DEN",
+  "title": "Buffalo Bills @ Denver Broncos",
+  "subtitle": "Christmas Day · Week 16 · Empower Field at Mile High · Netflix",
+  "kickoff_et": "Fri Dec 25, 2026 · 4:30 PM ET",
+  "line_note": "Sportsbook line at 9:14 AM ET (RotoWire feed): BUF -3.0 (-120) / DEN +3.0 (+100), total 52.5 (o-114 / u-105), ML BUF -180 / DEN +151. Opened BUF -2.5 / 48.5. Mile High weather: 51°F, 5 mph gusts, dry. Kalshi/Polymarket re-priced live at render.",
+  "final_state_at": "9:20 AM ET (pre-inactives; official inactives ~3:00 PM ET)",
+  "top_slip": "A",
+  "legs": {
+    "under_525": {
+      "kind": "game",
+      "market": "total",
+      "side": "under",
+      "label": "Under 52.5",
+      "price": -105,
+      "kalshi": {
+        "series": "KXNFLTOTAL",
+        "ticker": "KXNFLTOTAL-26DEC25BUFDEN-54",
+        "invert": true,
+        "desc": "1 - 'Over 53.5' (nearest Kalshi strike; 52.5 interpolates ~50.2%)"
+      },
+      "bear": "Total steamed 48.5 to 52.5 (62% handle on over) in pristine Mile High weather (51°F, 5 mph wind), and DEN is missing LBs Jonathon Cooper & Alex Singleton. Kalshi interpolates Under 52.5 near 50.2% (slightly below 51.2% break-even). Kept: 5-0 model unanimity under (45.1 to 50.9; avg P 62.3% = +11.1% edge)."
+    },
+    "allen_rush_u": {
+      "kind": "prop",
+      "player": "Josh Allen",
+      "market": "rush_yds",
+      "side": "under",
+      "label": "Josh Allen U43.5 rush yds",
+      "kalshi": {
+        "series": "KXNFLRSHYDS",
+        "player": "Josh Allen",
+        "strikes": [
+          40,
+          50
+        ]
+      },
+      "bear": "DEN missing LBs Jonathon Cooper & Alex Singleton could soften scramble contain, and Allen's legs are always live in a 1-seed battle. Kept: 4-0 models 7 to 19 yds under (Sasser 24.4, CL 28.2, ESPN 36.6, FP 36.0; avg 68.0% vs 52.2% implied), under in 9 of 14 games, Kalshi live 52.1% matches break-even."
+    },
+    "jcoleman_rec_o": {
+      "kind": "prop",
+      "player": "Jonah Coleman",
+      "market": "rec_yds",
+      "side": "over",
+      "label": "Jonah Coleman O10.5 rec yds",
+      "kalshi": {
+        "series": "KXNFLRECYDS",
+        "player": "Jonah Coleman",
+        "strikes": [
+          10,
+          15
+        ]
+      },
+      "bear": "RJ Harvey shares passing-down work; Kalshi 50.5% is 2.1 pts below book implied 52.6%. Kept: 3-0 models over (Sasser 17.0, CL 28.4, ESPN 12.9; avg 64.3%), hit 7/10 games, and if DEN OT Mike McGlinchey (Q) is limited, quicker checkdowns help."
+    },
+    "harvey_rec_u": {
+      "kind": "prop",
+      "player": "RJ Harvey",
+      "market": "receptions",
+      "side": "under",
+      "label": "RJ Harvey U4.5 receptions",
+      "kalshi": {
+        "series": "KXNFLREC",
+        "player": "RJ Harvey",
+        "strikes": [
+          4,
+          5
+        ]
+      },
+      "bear": "ESPN projects 4.43 (tight to 4.5); -152 juice (60.3% implied vs Kalshi 56.5%). Kept: 3-0 models under (Sasser 3.53, CL 2.36, ESPN 4.43; avg 70.5%), and correlates positively with Jonah Coleman absorbing RB receiving volume."
+    },
+    "jcoleman_ftd": {
+      "kind": "first_td",
+      "player": "Jonah Coleman",
+      "label": "Jonah Coleman first TD",
+      "price": 770,
+      "model": {
+        "p": 0.148,
+        "source": "ATD-share method: model xTD 0.779 / 5.27 game xTD (also 10.6% in @dfskitchen 10k sims)"
+      },
+      "kalshi": {
+        "series": "KXNFLFIRSTTD",
+        "player": "Jonah Coleman"
+      },
+      "bear": "Priced off Kalshi (~11.5c = +770); James Cook (17%) and Josh Allen (13.5%) command big red-zone share for BUF. Kept: highest ATD-share in the game (14.8%) vs 11.5% Kalshi, plus BUF missing DE Landon Jackson & DTs Zane Durant/Greg Gaines."
+    }
+  },
+  "slips": [
+    {
+      "id": "A",
+      "name": "5-0 Under + 4-0 Allen rush under",
+      "legs": [
+        "under_525",
+        "allen_rush_u"
+      ],
+      "corr": "Positive: fewer Josh Allen explosive scrambles reduce Buffalo scoring efficiency and support Under 52.5. Same game: SGP will reprice."
+    },
+    {
+      "id": "B",
+      "name": "Allen rush under + DEN RB pass-game split",
+      "legs": [
+        "allen_rush_u",
+        "jcoleman_rec_o",
+        "harvey_rec_u"
+      ],
+      "corr": "Coleman rec yds over and Harvey receptions under correlate positively (shared DEN RB target pie). Allen rush under is independent (other offense). Same game."
+    },
+    {
+      "id": "C",
+      "name": "First-TD longshot",
+      "legs": [
+        "jcoleman_ftd"
+      ],
+      "corr": "Single longshot."
+    }
+  ],
+  "cuts": [
+    {
+      "leg": "Dalton Kincaid U41.5 rec yds (-110) & U3.5 receptions (-131)",
+      "why": "MATCHUP + INJURY CUT: 3-0 models under, but @xEP_Network (7:44 AM ET) flags DEN as one of the 5 worst defenses vs TEs in the NFL, AND both starting DEN LBs (Alex Singleton, Jonathon Cooper) are OUT."
+    },
+    {
+      "leg": "Pat Bryant U60.5 rec yds (-114)",
+      "why": "KALSHI + DFS CUT: Kalshi live 47.8% is 5.5 pts below book implied 53.3%, and @dfskitchen 10k sims rate Bryant as top WR DFS value ($5,100)."
+    },
+    {
+      "leg": "Josh Allen O0.5 INTs (-135) & Bo Nix O34.5 pass att (-122)",
+      "why": "No Kalshi market to cross-check; high-variance binary INT prop; Nix pass att conflicts with Under 52.5."
+    },
+    {
+      "leg": "Troy Franklin O7.5 rec yds (-111)",
+      "why": "No Kalshi market; only 2 models on a thin WR4 depth role."
+    }
+  ],
+  "fades": [
+    {
+      "leg": "Bills -3.0 (-120)",
+      "why": "Models lean DEN +3 (3-2); @dfskitchen (60.5%) & @MySpariEdge (59.5%) both put BUF ML below -180 implied 64.3%."
+    },
+    {
+      "leg": "James Cook U93.5 rush yds (-113)",
+      "why": "Models split 2o/2u (Sasser 77 / CL 85 vs ESPN 95 / FP 96); @MySpariEdge notes Cook 3/3 for 80+ rush yds vs DEN and DEN missing two starting LBs."
+    }
+  ],
+  "inactives": {
+    "DEN": [
+      "LB Jonathon Cooper (Out)",
+      "LB Alex Singleton (Out)",
+      "TE Caleb Lohner (IR)",
+      "OT Mike McGlinchey (Questionable)",
+      "DT Malcolm Roach (Questionable)"
+    ],
+    "BUF": [
+      "DE Landon Jackson (Out)",
+      "TE Keleki Latu (Out)",
+      "DT Zane Durant (IR)",
+      "DT Greg Gaines (IR)",
+      "LB Greg Rousseau (Questionable)"
+    ]
+  },
+  "news": [
+    "Pre-inactives report (9:20 AM ET); official inactives drop ~3:00 PM ET for 4:30 PM ET kickoff.",
+    "AFC #1 seed battle in clean Mile High weather (51°F, 5 mph gusts, 0% precip).",
+    "Denver is without both starting LBs Jonathon Cooper and Alex Singleton (pushed us off Dalton Kincaid unders).",
+    "Monitor Questionable tags at 3:00 PM ET: DEN OT Mike McGlinchey, DEN DT Malcolm Roach, BUF EDGE Greg Rousseau."
+  ],
+  "sources_used": [
+    "Armchair Logan (API)",
+    "David Sasser",
+    "ClosingLine (site + X)",
+    "DRatings",
+    "ESPN FPI + ESPN projections",
+    "Dimers",
+    "OddsShark",
+    "nfelo",
+    "Sam the Model Man (game page)",
+    "FantasyPros",
+    "PropSims",
+    "DFS Kitchen (X 10k sims)",
+    "MySpariEdge (X 10k sims + H2H)",
+    "Football Gold (X weather model)",
+    "xEP Network (X matchups)",
+    "Sportsbook lines via RotoWire",
+    "DK Network splits",
+    "VegasInsider openers",
+    "Kalshi public API (live)",
+    "Polymarket US gateway (live)",
+    "ESPN summary/injuries/weather",
+    "Beat reporters on X (Gregg Bell, TheColdLineHQ, WaiverWarrior, RotoLegends, BGMediaOnSI)"
+  ],
+  "sources_failed": [
+    "xEP site (404; used X)",
+    "WhizardData (SSL; silent on X)",
+    "MySpariEdge site (JS only; used X)",
+    "PropsMadeEasy (Wix shell)",
+    "numberFire / 4for4 / FantasyLabs / FanDuel Research (no prop tables)",
+    "Prediction Engine site (placeholder; silent on X in 5h window)",
+    "Football Gold site (403; used X)",
+    "Waldman site (SSL; silent on X)",
+    "AlphaSI (404)",
+    "Sam's props/first-TD pages (members-only; game page used)",
+    "TheModelManSam / ArmChairLogan / davidsasser / jakevenomapp / hedging_henry (no NFL picks posted in 5h window as of 9:18 AM ET)"
+  ],
+  "caveats": [
+    "Sportsbook prices are the 9:14 AM ET pull. Kalshi/Polymarket prices are fetched live each time this dashboard renders.",
+    "Official inactives are not yet out (expected ~3:00 PM ET). Re-check before kickoff.",
+    "Same-game parlay pricing will differ from straight-multiplied odds shown.",
+    "Analysis only. No bets placed, nothing posted."
+  ]
+}

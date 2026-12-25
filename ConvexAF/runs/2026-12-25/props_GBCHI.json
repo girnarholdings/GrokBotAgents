@@ -1,0 +1,2460 @@
+{
+ "date": "2026-12-25",
+ "game": "GB@CHI",
+ "dk_props_fetched": "9:14 AM ET",
+ "pm_fetched": "9:14 AM ET",
+ "props": [
+  {
+   "player": "Kalif Raymond",
+   "team": "CHI",
+   "market": "rec_yds",
+   "line": 22.5,
+   "over_odds": -111,
+   "under_odds": -113,
+   "n_models": 2,
+   "n_over": 2,
+   "n_under": 0,
+   "avg_p_over": 0.7168081864491531,
+   "avg_p_yes": null,
+   "implied_over": 0.5260663507109005,
+   "implied_under": 0.5305164319248826,
+   "hit_rate": "6/14",
+   "models": [
+    {
+     "source": "sasser",
+     "value": 25.980278,
+     "p": 0.5636497744065363
+    },
+    {
+     "source": "closingline",
+     "value": 49.529598,
+     "p": 0.8699665984917698
+    }
+   ],
+   "kalshi_over": 0.496,
+   "kalshi_note": "interp Kalif Raymond: 20+ (0.550) / Kalif Raymond: 25+ (0.460)",
+   "novig_over": 0.4978941161605526
+  },
+  {
+   "player": "Kalif Raymond",
+   "team": "CHI",
+   "market": "receptions",
+   "line": 2.5,
+   "over_odds": -126,
+   "under_odds": -101,
+   "n_models": 2,
+   "n_over": 1,
+   "n_under": 1,
+   "avg_p_over": 0.6640364951878888,
+   "avg_p_yes": null,
+   "implied_over": 0.5575221238938053,
+   "implied_under": 0.5024875621890548,
+   "hit_rate": "8/14",
+   "models": [
+    {
+     "source": "sasser",
+     "value": 2.239319,
+     "p": 0.4468495252979445
+    },
+    {
+     "source": "closingline",
+     "value": 4.3898,
+     "p": 0.881223465077833
+    }
+   ],
+   "kalshi_over": 0.52,
+   "kalshi_note": "exact",
+   "novig_over": 0.5259594617046021
+  },
+  {
+   "player": "Jonnu Smith",
+   "team": "GB",
+   "market": "rec_yds",
+   "line": 15.5,
+   "over_odds": -112,
+   "under_odds": -112,
+   "n_models": 1,
+   "n_over": 0,
+   "n_under": 1,
+   "avg_p_over": 0.36657024389884096,
+   "avg_p_yes": null,
+   "implied_over": 0.5283018867924528,
+   "implied_under": 0.5283018867924528,
+   "hit_rate": "2/13",
+   "models": [
+    {
+     "source": "sasser",
+     "value": 8.094337,
+     "p": 0.36657024389884096
+    }
+   ],
+   "kalshi_over": 0.503,
+   "kalshi_note": "interp Jonnu Smith: 15+ (0.525) / Jonnu Smith: 20+ (0.415)",
+   "novig_over": 0.5
+  },
+  {
+   "player": "Jonnu Smith",
+   "team": "GB",
+   "market": "receptions",
+   "line": 1.5,
+   "over_odds": -150,
+   "under_odds": 118,
+   "n_models": 1,
+   "n_over": 0,
+   "n_under": 1,
+   "avg_p_over": 0.25678552573980473,
+   "avg_p_yes": null,
+   "implied_over": 0.6,
+   "implied_under": 0.45871559633027525,
+   "hit_rate": "3/13",
+   "models": [
+    {
+     "source": "sasser",
+     "value": 0.735325,
+     "p": 0.25678552573980473
+    }
+   ],
+   "kalshi_over": 0.535,
+   "kalshi_note": "exact",
+   "novig_over": 0.5667244367417678
+  },
+  {
+   "player": "Josh Jacobs",
+   "team": "GB",
+   "market": "rec_yds",
+   "line": 19.5,
+   "over_odds": -110,
+   "under_odds": -114,
+   "n_models": 3,
+   "n_over": 1,
+   "n_under": 2,
+   "avg_p_over": 0.45774755925300054,
+   "avg_p_yes": null,
+   "implied_over": 0.5238095238095238,
+   "implied_under": 0.5327102803738317,
+   "hit_rate": "2/6",
+   "models": [
+    {
+     "source": "sasser",
+     "value": 13.807187,
+     "p": 0.39662499043182387
+    },
+    {
+     "source": "closingline",
+     "value": 16.9701,
+     "p": 0.458024248880041
+    },
+    {
+     "source": "espn_proj",
+     "value": 20.61896939,
+     "p": 0.5185934384471369
+    }
+   ],
+   "kalshi_over": 0.475,
+   "kalshi_note": "exact",
+   "novig_over": 0.495787700084246
+  },
+  {
+   "player": "Josh Jacobs",
+   "team": "GB",
+   "market": "receptions",
+   "line": 3.5,
+   "over_odds": 137,
+   "under_odds": -173,
+   "n_models": 3,
+   "n_over": 0,
+   "n_under": 3,
+   "avg_p_over": 0.21097144686698935,
+   "avg_p_yes": null,
+   "implied_over": 0.4219409282700422,
+   "implied_under": 0.6336996336996337,
+   "hit_rate": "4/6",
+   "models": [
+    {
+     "source": "sasser",
+     "value": 1.831865,
+     "p": 0.1962517694581929
+    },
+    {
+     "source": "closingline",
+     "value": 1.523,
+     "p": 0.10829899374666896
+    },
+    {
+     "source": "espn_proj",
+     "value": 2.788901878,
+     "p": 0.3283635773961062
+    }
+   ],
+   "kalshi_over": 0.36,
+   "kalshi_note": "exact",
+   "novig_over": 0.3997013220889885
+  },
+  {
+   "player": "Josh Jacobs",
+   "team": "GB",
+   "market": "rush_att",
+   "line": 15.5,
+   "over_odds": null,
+   "under_odds": null,
+   "n_models": 2,
+   "n_over": 0,
+   "n_under": 2,
+   "avg_p_over": 0.35906426233215616,
+   "avg_p_yes": null,
+   "implied_over": null,
+   "implied_under": null,
+   "hit_rate": "4/6",
+   "models": [
+    {
+     "source": "sasser",
+     "value": 13.672228,
+     "p": 0.33510096892498864
+    },
+    {
+     "source": "espn_proj",
+     "value": 14.60738329,
+     "p": 0.3830275557393237
+    }
+   ],
+   "kalshi_over": null,
+   "kalshi_note": "no market"
+  },
+  {
+   "player": "Josh Jacobs",
+   "team": "GB",
+   "market": "rush_yds",
+   "line": 55.5,
+   "over_odds": -111,
+   "under_odds": -113,
+   "n_models": 3,
+   "n_over": 1,
+   "n_under": 2,
+   "avg_p_over": 0.5194947559997268,
+   "avg_p_yes": null,
+   "implied_over": 0.5260663507109005,
+   "implied_under": 0.5305164319248826,
+   "hit_rate": "3/6",
+   "models": [
+    {
+     "source": "sasser",
+     "value": 55.49316,
+     "p": 0.49987429268162553
+    },
+    {
+     "source": "closingline",
+     "value": 48.757,
+     "p": 0.4048467603585988
+    },
+    {
+     "source": "espn_proj",
+     "value": 66.57401334,
+     "p": 0.6537632149589564
+    }
+   ],
+   "kalshi_over": 0.505,
+   "kalshi_note": "interp Josh Jacobs: 50+ (0.565) / Josh Jacobs: 60+ (0.465)",
+   "novig_over": 0.4978941161605526
+  },
+  {
+   "player": "Jordan Love",
+   "team": "GB",
+   "market": "pass_att",
+   "line": 36.5,
+   "over_odds": -122,
+   "under_odds": -104,
+   "n_models": 3,
+   "n_over": 2,
+   "n_under": 1,
+   "avg_p_over": 0.6028313190358343,
+   "avg_p_yes": null,
+   "implied_over": 0.5495495495495496,
+   "implied_under": 0.5098039215686274,
+   "hit_rate": "5/14",
+   "models": [
+    {
+     "source": "sasser",
+     "value": 31.935534,
+     "p": 0.3380424141605006
+    },
+    {
+     "source": "closingline",
+     "value": 39.234299,
+     "p": 0.7528781332167862
+    },
+    {
+     "source": "espn_proj",
+     "value": 38.8025917,
+     "p": 0.7175734097302162
+    }
+   ],
+   "kalshi_over": null,
+   "kalshi_note": "no market",
+   "novig_over": 0.5187593796898449
+  },
+  {
+   "player": "Jordan Love",
+   "team": "GB",
+   "market": "pass_yds",
+   "line": 264.5,
+   "over_odds": -113,
+   "under_odds": -111,
+   "n_models": 3,
+   "n_over": 1,
+   "n_under": 2,
+   "avg_p_over": 0.5151034318079319,
+   "avg_p_yes": null,
+   "implied_over": 0.5305164319248826,
+   "implied_under": 0.5260663507109005,
+   "hit_rate": "9/14",
+   "models": [
+    {
+     "source": "sasser",
+     "value": 256.853095,
+     "p": 0.4637889189376765
+    },
+    {
+     "source": "closingline",
+     "value": 260.690094,
+     "p": 0.4662640288284583
+    },
+    {
+     "source": "espn_proj",
+     "value": 277.6871693,
+     "p": 0.6152573476576612
+    }
+   ],
+   "kalshi_over": 0.499,
+   "kalshi_note": "interp Jordan Love: 250+ (0.595) / Jordan Love: 275+ (0.435)",
+   "novig_over": 0.5021058838394474
+  },
+  {
+   "player": "Jordan Love",
+   "team": "GB",
+   "market": "rush_yds",
+   "line": 5.5,
+   "over_odds": -117,
+   "under_odds": -107,
+   "n_models": 3,
+   "n_over": 3,
+   "n_under": 0,
+   "avg_p_over": 0.6023021088043033,
+   "avg_p_yes": null,
+   "implied_over": 0.5391705069124424,
+   "implied_under": 0.5169082125603864,
+   "hit_rate": "5/14",
+   "models": [
+    {
+     "source": "sasser",
+     "value": 10.120397,
+     "p": 0.5842780262794369
+    },
+    {
+     "source": "closingline",
+     "value": 20.278499,
+     "p": 0.7011821485689781
+    },
+    {
+     "source": "espn_proj",
+     "value": 7.005936549,
+     "p": 0.5214461515644949
+    }
+   ],
+   "kalshi_over": 0.511,
+   "kalshi_note": "interp Jordan Love: 5+ (0.545) / Jordan Love: 10+ (0.375)",
+   "novig_over": 0.5105400733589106
+  },
+  {
+   "player": "D'Andre Swift",
+   "team": "CHI",
+   "market": "rec_yds",
+   "line": 16.5,
+   "over_odds": -114,
+   "under_odds": -110,
+   "n_models": 3,
+   "n_over": 2,
+   "n_under": 1,
+   "avg_p_over": 0.5517090193036386,
+   "avg_p_yes": null,
+   "implied_over": 0.5327102803738317,
+   "implied_under": 0.5238095238095238,
+   "hit_rate": "6/13",
+   "models": [
+    {
+     "source": "sasser",
+     "value": 12.077366,
+     "p": 0.4193273257407293
+    },
+    {
+     "source": "closingline",
+     "value": 23.9436,
+     "p": 0.6217765544489993
+    },
+    {
+     "source": "espn_proj",
+     "value": 23.45568947,
+     "p": 0.6140231777211873
+    }
+   ],
+   "kalshi_over": 0.501,
+   "kalshi_note": "interp D'Andre Swift: 15+ (0.545) / D'Andre Swift: 20+ (0.435)",
+   "novig_over": 0.5042122999157539
+  },
+  {
+   "player": "D'Andre Swift",
+   "team": "CHI",
+   "market": "receptions",
+   "line": 2.5,
+   "over_odds": -111,
+   "under_odds": -115,
+   "n_models": 3,
+   "n_over": 1,
+   "n_under": 2,
+   "avg_p_over": 0.4382175815349992,
+   "avg_p_yes": null,
+   "implied_over": 0.5260663507109005,
+   "implied_under": 0.5348837209302325,
+   "hit_rate": "6/13",
+   "models": [
+    {
+     "source": "sasser",
+     "value": 1.548994,
+     "p": 0.27114388526790645
+    },
+    {
+     "source": "closingline",
+     "value": 2.1262,
+     "p": 0.40763805878919857
+    },
+    {
+     "source": "espn_proj",
+     "value": 3.055909087,
+     "p": 0.6358708005478926
+    }
+   ],
+   "kalshi_over": 0.475,
+   "kalshi_note": "exact",
+   "novig_over": 0.4958445875753168
+  },
+  {
+   "player": "D'Andre Swift",
+   "team": "CHI",
+   "market": "rush_att",
+   "line": 11.5,
+   "over_odds": null,
+   "under_odds": null,
+   "n_models": 2,
+   "n_over": 1,
+   "n_under": 1,
+   "avg_p_over": 0.3965576847949064,
+   "avg_p_yes": null,
+   "implied_over": null,
+   "implied_under": null,
+   "hit_rate": "10/13",
+   "models": [
+    {
+     "source": "sasser",
+     "value": 8.7272,
+     "p": 0.2591194723319763
+    },
+    {
+     "source": "espn_proj",
+     "value": 11.75595542,
+     "p": 0.5339958972578365
+    }
+   ],
+   "kalshi_over": null,
+   "kalshi_note": "no market"
+  },
+  {
+   "player": "D'Andre Swift",
+   "team": "CHI",
+   "market": "rush_yds",
+   "line": 48.5,
+   "over_odds": -114,
+   "under_odds": -110,
+   "n_models": 3,
+   "n_over": 1,
+   "n_under": 2,
+   "avg_p_over": 0.4320177743615847,
+   "avg_p_yes": null,
+   "implied_over": 0.5327102803738317,
+   "implied_under": 0.5238095238095238,
+   "hit_rate": "7/13",
+   "models": [
+    {
+     "source": "sasser",
+     "value": 40.019779,
+     "p": 0.3480234113787154
+    },
+    {
+     "source": "closingline",
+     "value": 41.022598,
+     "p": 0.3947153045443923
+    },
+    {
+     "source": "espn_proj",
+     "value": 52.25312562,
+     "p": 0.5533146071616464
+    }
+   ],
+   "kalshi_over": 0.508,
+   "kalshi_note": "interp D'Andre Swift: 40+ (0.625) / D'Andre Swift: 50+ (0.495)",
+   "novig_over": 0.5042122999157539
+  },
+  {
+   "player": "Christian Watson",
+   "team": "GB",
+   "market": "rec_yds",
+   "line": 74.5,
+   "over_odds": -110,
+   "under_odds": -114,
+   "n_models": 4,
+   "n_over": 3,
+   "n_under": 1,
+   "avg_p_over": 0.5334907455424367,
+   "avg_p_yes": null,
+   "implied_over": 0.5238095238095238,
+   "implied_under": 0.5327102803738317,
+   "hit_rate": "6/14",
+   "models": [
+    {
+     "source": "sasser",
+     "value": 64.662679,
+     "p": 0.325309430872311
+    },
+    {
+     "source": "closingline",
+     "value": 77.575996,
+     "p": 0.5509913947448988
+    },
+    {
+     "source": "espn_proj",
+     "value": 79.04225012,
+     "p": 0.5750556431937959
+    },
+    {
+     "source": "fantasypros",
+     "value": 85.9,
+     "p": 0.682606513358741
+    }
+   ],
+   "kalshi_over": 0.505,
+   "kalshi_note": "interp Christian Watson: 70+ (0.545) / Christian Watson: 80+ (0.465)",
+   "novig_over": 0.495787700084246
+  },
+  {
+   "player": "Christian Watson",
+   "team": "GB",
+   "market": "receptions",
+   "line": 4.5,
+   "over_odds": -145,
+   "under_odds": 114,
+   "n_models": 3,
+   "n_over": 2,
+   "n_under": 1,
+   "avg_p_over": 0.7198213350582278,
+   "avg_p_yes": null,
+   "implied_over": 0.5918367346938775,
+   "implied_under": 0.4672897196261682,
+   "hit_rate": "8/14",
+   "models": [
+    {
+     "source": "sasser",
+     "value": 4.374123,
+     "p": 0.4742762798033937
+    },
+    {
+     "source": "closingline",
+     "value": 6.9796,
+     "p": 0.9393992339343924
+    },
+    {
+     "source": "espn_proj",
+     "value": 5.558072325,
+     "p": 0.745788491436897
+    }
+   ],
+   "kalshi_over": 0.565,
+   "kalshi_note": "exact",
+   "novig_over": 0.558797046641455
+  },
+  {
+   "player": "Chris Brooks",
+   "team": "GB",
+   "market": "rec_yds",
+   "line": 11.5,
+   "over_odds": -116,
+   "under_odds": -108,
+   "n_models": 2,
+   "n_over": 2,
+   "n_under": 0,
+   "avg_p_over": 0.6291230006413714,
+   "avg_p_yes": null,
+   "implied_over": 0.5370370370370371,
+   "implied_under": 0.5192307692307693,
+   "hit_rate": "4/9",
+   "models": [
+    {
+     "source": "sasser",
+     "value": 14.3383,
+     "p": 0.551983055010516
+    },
+    {
+     "source": "closingline",
+     "value": 24.52,
+     "p": 0.7062629462722267
+    }
+   ],
+   "kalshi_over": 0.503,
+   "kalshi_note": "interp Chris Brooks: 10+ (0.555) / Chris Brooks: 15+ (0.425)",
+   "novig_over": 0.5084288604180714
+  },
+  {
+   "player": "Chris Brooks",
+   "team": "GB",
+   "market": "receptions",
+   "line": 1.5,
+   "over_odds": -134,
+   "under_odds": 105,
+   "n_models": 2,
+   "n_over": 2,
+   "n_under": 0,
+   "avg_p_over": 0.6183166814835644,
+   "avg_p_yes": null,
+   "implied_over": 0.5726495726495726,
+   "implied_under": 0.4878048780487805,
+   "hit_rate": "3/9",
+   "models": [
+    {
+     "source": "sasser",
+     "value": 1.832943,
+     "p": 0.5677570294435981
+    },
+    {
+     "source": "closingline",
+     "value": 2.1989,
+     "p": 0.6688763335235308
+    }
+   ],
+   "kalshi_over": 0.545,
+   "kalshi_note": "exact",
+   "novig_over": 0.5400039315903282
+  },
+  {
+   "player": "Chris Brooks",
+   "team": "GB",
+   "market": "rush_yds",
+   "line": 6.5,
+   "over_odds": -114,
+   "under_odds": -109,
+   "n_models": 2,
+   "n_over": 2,
+   "n_under": 0,
+   "avg_p_over": 0.5817379083967813,
+   "avg_p_yes": null,
+   "implied_over": 0.5327102803738317,
+   "implied_under": 0.5215311004784688,
+   "hit_rate": "6/9",
+   "models": [
+    {
+     "source": "sasser",
+     "value": 14.166924,
+     "p": 0.6380291807579285
+    },
+    {
+     "source": "closingline",
+     "value": 8.2872,
+     "p": 0.525446636035634
+    }
+   ],
+   "kalshi_over": null,
+   "kalshi_note": "outside ladder",
+   "novig_over": 0.5053020020359688
+  },
+  {
+   "player": "Caleb Williams",
+   "team": "CHI",
+   "market": "pass_att",
+   "line": 33.5,
+   "over_odds": -116,
+   "under_odds": -110,
+   "n_models": 4,
+   "n_over": 2,
+   "n_under": 2,
+   "avg_p_over": 0.563244100864126,
+   "avg_p_yes": null,
+   "implied_over": 0.5370370370370371,
+   "implied_under": 0.5238095238095238,
+   "hit_rate": "6/11",
+   "models": [
+    {
+     "source": "sasser",
+     "value": 33.106302,
+     "p": 0.486121700416111
+    },
+    {
+     "source": "closingline",
+     "value": 37.161701,
+     "p": 0.8200157861164115
+    },
+    {
+     "source": "espn_proj",
+     "value": 32.86432454,
+     "p": 0.43686639872874367
+    },
+    {
+     "source": "fantasypros",
+     "value": 33.6,
+     "p": 0.5099725181952381
+    }
+   ],
+   "kalshi_over": null,
+   "kalshi_note": "no market",
+   "novig_over": 0.5062344139650873
+  },
+  {
+   "player": "Caleb Williams",
+   "team": "CHI",
+   "market": "pass_yds",
+   "line": 237.5,
+   "over_odds": -112,
+   "under_odds": -112,
+   "n_models": 4,
+   "n_over": 4,
+   "n_under": 0,
+   "avg_p_over": 0.5958062559939687,
+   "avg_p_yes": null,
+   "implied_over": 0.5283018867924528,
+   "implied_under": 0.5283018867924528,
+   "hit_rate": "7/11",
+   "models": [
+    {
+     "source": "sasser",
+     "value": 246.697571,
+     "p": 0.5435273463589119
+    },
+    {
+     "source": "closingline",
+     "value": 253.220093,
+     "p": 0.6365812374524792
+    },
+    {
+     "source": "espn_proj",
+     "value": 248.9644986,
+     "p": 0.6005483269627236
+    },
+    {
+     "source": "fantasypros",
+     "value": 249.2,
+     "p": 0.6025681132017604
+    }
+   ],
+   "kalshi_over": 0.497,
+   "kalshi_note": "interp Caleb Williams: 225+ (0.575) / Caleb Williams: 250+ (0.425)",
+   "novig_over": 0.5
+  },
+  {
+   "player": "Caleb Williams",
+   "team": "CHI",
+   "market": "rush_att",
+   "line": 4.5,
+   "over_odds": null,
+   "under_odds": null,
+   "n_models": 3,
+   "n_over": 2,
+   "n_under": 1,
+   "avg_p_over": 0.49844524541989327,
+   "avg_p_yes": null,
+   "implied_over": null,
+   "implied_under": null,
+   "hit_rate": "6/11",
+   "models": [
+    {
+     "source": "sasser",
+     "value": 3.317421,
+     "p": 0.3681443082477137
+    },
+    {
+     "source": "espn_proj",
+     "value": 4.861312591,
+     "p": 0.5479317185728629
+    },
+    {
+     "source": "fantasypros",
+     "value": 5.1,
+     "p": 0.579259709439103
+    }
+   ],
+   "kalshi_over": null,
+   "kalshi_note": "no market"
+  },
+  {
+   "player": "Caleb Williams",
+   "team": "CHI",
+   "market": "rush_yds",
+   "line": 21.5,
+   "over_odds": -109,
+   "under_odds": -115,
+   "n_models": 4,
+   "n_over": 2,
+   "n_under": 2,
+   "avg_p_over": 0.4801922852323084,
+   "avg_p_yes": null,
+   "implied_over": 0.5215311004784688,
+   "implied_under": 0.5348837209302325,
+   "hit_rate": "3/11",
+   "models": [
+    {
+     "source": "sasser",
+     "value": 16.554726,
+     "p": 0.40989453392122077
+    },
+    {
+     "source": "closingline",
+     "value": 15.5305,
+     "p": 0.4155868769117168
+    },
+    {
+     "source": "espn_proj",
+     "value": 25.10407461,
+     "p": 0.5512091887293094
+    },
+    {
+     "source": "fantasypros",
+     "value": 24.6,
+     "p": 0.5440785413669867
+    }
+   ],
+   "kalshi_over": 0.511,
+   "kalshi_note": "interp Caleb Williams: 20+ (0.555) / Caleb Williams: 25+ (0.445)",
+   "novig_over": 0.4936802190857384
+  },
+  {
+   "player": "Rome Odunze",
+   "team": "CHI",
+   "market": "rec_yds",
+   "line": 58.5,
+   "over_odds": -113,
+   "under_odds": -111,
+   "n_models": 3,
+   "n_over": 0,
+   "n_under": 3,
+   "avg_p_over": 0.4293964395126495,
+   "avg_p_yes": null,
+   "implied_over": 0.5305164319248826,
+   "implied_under": 0.5260663507109005,
+   "hit_rate": "7/14",
+   "models": [
+    {
+     "source": "sasser",
+     "value": 47.326261,
+     "p": 0.303475599917187
+    },
+    {
+     "source": "closingline",
+     "value": 58.2216,
+     "p": 0.495372373329817
+    },
+    {
+     "source": "espn_proj",
+     "value": 57.85870885,
+     "p": 0.48934134529094453
+    }
+   ],
+   "kalshi_over": 0.504,
+   "kalshi_note": "interp Rome Odunze: 50+ (0.585) / Rome Odunze: 60+ (0.495)",
+   "novig_over": 0.5021058838394474
+  },
+  {
+   "player": "Rome Odunze",
+   "team": "CHI",
+   "market": "receptions",
+   "line": 3.5,
+   "over_odds": -150,
+   "under_odds": 120,
+   "n_models": 3,
+   "n_over": 2,
+   "n_under": 1,
+   "avg_p_over": 0.6273343196422828,
+   "avg_p_yes": null,
+   "implied_over": 0.6,
+   "implied_under": 0.45454545454545453,
+   "hit_rate": "4/14",
+   "models": [
+    {
+     "source": "sasser",
+     "value": 3.091232,
+     "p": 0.4306922342615094
+    },
+    {
+     "source": "closingline",
+     "value": 5.1302,
+     "p": 0.8458688431177369
+    },
+    {
+     "source": "espn_proj",
+     "value": 3.927933446,
+     "p": 0.6054418815476021
+    }
+   ],
+   "kalshi_over": 0.565,
+   "kalshi_note": "exact",
+   "novig_over": 0.5689655172413793
+  },
+  {
+   "player": "Savion Williams",
+   "team": "GB",
+   "market": "rec_yds",
+   "line": 35.5,
+   "over_odds": -114,
+   "under_odds": -110,
+   "n_models": 2,
+   "n_over": 1,
+   "n_under": 1,
+   "avg_p_over": 0.417042527276673,
+   "avg_p_yes": null,
+   "implied_over": 0.5327102803738317,
+   "implied_under": 0.5238095238095238,
+   "hit_rate": "2/9",
+   "models": [
+    {
+     "source": "sasser",
+     "value": 25.771512,
+     "p": 0.3271155550147138
+    },
+    {
+     "source": "closingline",
+     "value": 35.9193,
+     "p": 0.5069694995386322
+    }
+   ],
+   "kalshi_over": 0.469,
+   "kalshi_note": "interp Savion Williams: 30+ (0.565) / Savion Williams: 40+ (0.405)",
+   "novig_over": 0.5042122999157539
+  },
+  {
+   "player": "Savion Williams",
+   "team": "GB",
+   "market": "receptions",
+   "line": 3.5,
+   "over_odds": 121,
+   "under_odds": -151,
+   "n_models": 2,
+   "n_over": 0,
+   "n_under": 2,
+   "avg_p_over": 0.3327177671284676,
+   "avg_p_yes": null,
+   "implied_over": 0.45248868778280543,
+   "implied_under": 0.601593625498008,
+   "hit_rate": "2/9",
+   "models": [
+    {
+     "source": "sasser",
+     "value": 2.123944,
+     "p": 0.24029115349201335
+    },
+    {
+     "source": "closingline",
+     "value": 3.198,
+     "p": 0.4251443807649219
+    }
+   ],
+   "kalshi_over": 0.395,
+   "kalshi_note": "exact",
+   "novig_over": 0.4292726308768449
+  },
+  {
+   "player": "Savion Williams",
+   "team": "GB",
+   "market": "rush_yds",
+   "line": 5.5,
+   "over_odds": -105,
+   "under_odds": -119,
+   "n_models": 2,
+   "n_over": 1,
+   "n_under": 1,
+   "avg_p_over": 0.4946226293744853,
+   "avg_p_yes": null,
+   "implied_over": 0.5121951219512195,
+   "implied_under": 0.54337899543379,
+   "hit_rate": "5/9",
+   "models": [
+    {
+     "source": "sasser",
+     "value": 4.860839,
+     "p": 0.4882550280340674
+    },
+    {
+     "source": "closingline",
+     "value": 5.5695,
+     "p": 0.5009902307149032
+    }
+   ],
+   "kalshi_over": 0.491,
+   "kalshi_note": "interp Savion Williams: 5+ (0.525) / Savion Williams: 10+ (0.355)",
+   "novig_over": 0.4852289512555391
+  },
+  {
+   "player": "Kyle Monangai",
+   "team": "CHI",
+   "market": "rec_yds",
+   "line": 6.5,
+   "over_odds": -113,
+   "under_odds": -111,
+   "n_models": 3,
+   "n_over": 2,
+   "n_under": 1,
+   "avg_p_over": 0.5350274961094947,
+   "avg_p_yes": null,
+   "implied_over": 0.5305164319248826,
+   "implied_under": 0.5260663507109005,
+   "hit_rate": "6/9",
+   "models": [
+    {
+     "source": "sasser",
+     "value": 6.024035,
+     "p": 0.4912586537812246
+    },
+    {
+     "source": "closingline",
+     "value": 10.7123,
+     "p": 0.5696615251746375
+    },
+    {
+     "source": "espn_proj",
+     "value": 9.162213303,
+     "p": 0.5441623093726222
+    }
+   ],
+   "kalshi_over": null,
+   "kalshi_note": "outside ladder",
+   "novig_over": 0.5021058838394474
+  },
+  {
+   "player": "Kyle Monangai",
+   "team": "CHI",
+   "market": "receptions",
+   "line": 1.5,
+   "over_odds": 159,
+   "under_odds": -205,
+   "n_models": 3,
+   "n_over": 0,
+   "n_under": 3,
+   "avg_p_over": 0.3456085119517323,
+   "avg_p_yes": null,
+   "implied_over": 0.3861003861003861,
+   "implied_under": 0.6721311475409836,
+   "hit_rate": "2/9",
+   "models": [
+    {
+     "source": "sasser",
+     "value": 0.76646,
+     "p": 0.2654319927810702
+    },
+    {
+     "source": "closingline",
+     "value": 0.9559,
+     "p": 0.36690473064141516
+    },
+    {
+     "source": "espn_proj",
+     "value": 1.113207724,
+     "p": 0.40448881243271173
+    }
+   ],
+   "kalshi_over": 0.335,
+   "kalshi_note": "exact",
+   "novig_over": 0.3648543573180214
+  },
+  {
+   "player": "Kyle Monangai",
+   "team": "CHI",
+   "market": "rush_att",
+   "line": 11.5,
+   "over_odds": null,
+   "under_odds": null,
+   "n_models": 2,
+   "n_over": 0,
+   "n_under": 2,
+   "avg_p_over": 0.3502859655632807,
+   "avg_p_yes": null,
+   "implied_over": null,
+   "implied_under": null,
+   "hit_rate": "3/9",
+   "models": [
+    {
+     "source": "sasser",
+     "value": 8.875033,
+     "p": 0.27039549102259663
+    },
+    {
+     "source": "espn_proj",
+     "value": 10.97222506,
+     "p": 0.4301764401039647
+    }
+   ],
+   "kalshi_over": null,
+   "kalshi_note": "no market"
+  },
+  {
+   "player": "Kyle Monangai",
+   "team": "CHI",
+   "market": "rush_yds",
+   "line": 47.5,
+   "over_odds": -113,
+   "under_odds": -109,
+   "n_models": 3,
+   "n_over": 2,
+   "n_under": 1,
+   "avg_p_over": 0.4669372892168755,
+   "avg_p_yes": null,
+   "implied_over": 0.5305164319248826,
+   "implied_under": 0.5215311004784688,
+   "hit_rate": "5/9",
+   "models": [
+    {
+     "source": "sasser",
+     "value": 35.128821,
+     "p": 0.28436972038019226
+    },
+    {
+     "source": "closingline",
+     "value": 51.489101,
+     "p": 0.5566447807810668
+    },
+    {
+     "source": "espn_proj",
+     "value": 51.71275364,
+     "p": 0.5597973664893674
+    }
+   ],
+   "kalshi_over": 0.501,
+   "kalshi_note": "interp Kyle Monangai: 40+ (0.605) / Kyle Monangai: 50+ (0.475)",
+   "novig_over": 0.5042704018448135
+  },
+  {
+   "player": "Matthew Golden",
+   "team": "GB",
+   "market": "rec_yds",
+   "line": 75.5,
+   "over_odds": -112,
+   "under_odds": -110,
+   "n_models": 4,
+   "n_over": 2,
+   "n_under": 2,
+   "avg_p_over": 0.4770176996550717,
+   "avg_p_yes": null,
+   "implied_over": 0.5283018867924528,
+   "implied_under": 0.5238095238095238,
+   "hit_rate": "8/14",
+   "models": [
+    {
+     "source": "sasser",
+     "value": 62.80836,
+     "p": 0.2795047844878962
+    },
+    {
+     "source": "closingline",
+     "value": 67.941399,
+     "p": 0.3764029565593833
+    },
+    {
+     "source": "espn_proj",
+     "value": 79.52493688,
+     "p": 0.566592595434185
+    },
+    {
+     "source": "fantasypros",
+     "value": 87.1,
+     "p": 0.6855704621388223
+    }
+   ],
+   "kalshi_over": 0.48100000000000004,
+   "kalshi_note": "interp Matthew Golden: 70+ (0.535) / Matthew Golden: 80+ (0.445)",
+   "novig_over": 0.502134927412468
+  },
+  {
+   "player": "Matthew Golden",
+   "team": "GB",
+   "market": "receptions",
+   "line": 5.5,
+   "over_odds": 118,
+   "under_odds": -149,
+   "n_models": 3,
+   "n_over": 1,
+   "n_under": 2,
+   "avg_p_over": 0.43249570513434904,
+   "avg_p_yes": null,
+   "implied_over": 0.45871559633027525,
+   "implied_under": 0.5983935742971888,
+   "hit_rate": "7/14",
+   "models": [
+    {
+     "source": "sasser",
+     "value": 4.059459,
+     "p": 0.26916143978382534
+    },
+    {
+     "source": "closingline",
+     "value": 6.0664,
+     "p": 0.6383305583821042
+    },
+    {
+     "source": "espn_proj",
+     "value": 5.053069183,
+     "p": 0.38999511723711766
+    }
+   ],
+   "kalshi_over": 0.425,
+   "kalshi_note": "exact",
+   "novig_over": 0.43393398626747065
+  },
+  {
+   "player": "Luther Burden III",
+   "team": "CHI",
+   "market": "rec_yds",
+   "line": 54.5,
+   "over_odds": -111,
+   "under_odds": -113,
+   "n_models": 3,
+   "n_over": 2,
+   "n_under": 1,
+   "avg_p_over": 0.5266764089735892,
+   "avg_p_yes": null,
+   "implied_over": 0.5260663507109005,
+   "implied_under": 0.5305164319248826,
+   "hit_rate": "9/14",
+   "models": [
+    {
+     "source": "sasser",
+     "value": 50.555688,
+     "p": 0.42795104660811734
+    },
+    {
+     "source": "closingline",
+     "value": 58.324902,
+     "p": 0.5633116744158271
+    },
+    {
+     "source": "espn_proj",
+     "value": 59.88495477,
+     "p": 0.5887665058968232
+    }
+   ],
+   "kalshi_over": 0.5,
+   "kalshi_note": "interp Luther Burden III: 50+ (0.565) / Luther Burden III: 60+ (0.435)",
+   "novig_over": 0.4978941161605526
+  },
+  {
+   "player": "Luther Burden III",
+   "team": "CHI",
+   "market": "receptions",
+   "line": 4.5,
+   "over_odds": -114,
+   "under_odds": -112,
+   "n_models": 3,
+   "n_over": 2,
+   "n_under": 1,
+   "avg_p_over": 0.4943769693930878,
+   "avg_p_yes": null,
+   "implied_over": 0.5327102803738317,
+   "implied_under": 0.5283018867924528,
+   "hit_rate": "7/14",
+   "models": [
+    {
+     "source": "sasser",
+     "value": 3.560339,
+     "p": 0.3150201141670844
+    },
+    {
+     "source": "closingline",
+     "value": 5.1615,
+     "p": 0.6603569476507103
+    },
+    {
+     "source": "espn_proj",
+     "value": 4.531099575,
+     "p": 0.5077538463614688
+    }
+   ],
+   "kalshi_over": 0.475,
+   "kalshi_note": "exact",
+   "novig_over": 0.5020774472328402
+  },
+  {
+   "player": "Zavion Thomas",
+   "team": "CHI",
+   "market": "rec_yds",
+   "line": 6.5,
+   "over_odds": -112,
+   "under_odds": -110,
+   "n_models": 2,
+   "n_over": 2,
+   "n_under": 0,
+   "avg_p_over": 0.5666387189281201,
+   "avg_p_yes": null,
+   "implied_over": 0.5283018867924528,
+   "implied_under": 0.5238095238095238,
+   "hit_rate": "5/13",
+   "models": [
+    {
+     "source": "sasser",
+     "value": 8.434811,
+     "p": 0.5354897207722042
+    },
+    {
+     "source": "closingline",
+     "value": 12.443,
+     "p": 0.597787717084036
+    }
+   ],
+   "kalshi_over": null,
+   "kalshi_note": "outside ladder",
+   "novig_over": 0.502134927412468
+  },
+  {
+   "player": "Zavion Thomas",
+   "team": "CHI",
+   "market": "receptions",
+   "line": 0.5,
+   "over_odds": -197,
+   "under_odds": 153,
+   "n_models": 2,
+   "n_over": 2,
+   "n_under": 0,
+   "avg_p_over": 0.6131391923872935,
+   "avg_p_yes": null,
+   "implied_over": 0.6632996632996633,
+   "implied_under": 0.3952569169960474,
+   "hit_rate": "8/13",
+   "models": [
+    {
+     "source": "sasser",
+     "value": 0.742916,
+     "p": 0.5822024995829838
+    },
+    {
+     "source": "closingline",
+     "value": 1.091,
+     "p": 0.6440758851916034
+    }
+   ],
+   "kalshi_over": 0.635,
+   "kalshi_note": "exact",
+   "novig_over": 0.626607661457613
+  },
+  {
+   "player": "Caleb Williams",
+   "team": "CHI",
+   "market": "pass_td",
+   "line": 1.5,
+   "over_odds": -126,
+   "under_odds": 100,
+   "n_models": 3,
+   "n_over": 3,
+   "n_under": 0,
+   "avg_p_over": 0.5769219741003296,
+   "avg_p_yes": null,
+   "implied_over": 0.5575221238938053,
+   "implied_under": 0.5,
+   "hit_rate": null,
+   "models": [
+    {
+     "source": "closingline",
+     "value": 1.691,
+     "p": 0.5840331646251546
+    },
+    {
+     "source": "espn_proj",
+     "value": 1.733833772,
+     "p": 0.602496876630523
+    },
+    {
+     "source": "fantasypros",
+     "value": 1.6,
+     "p": 0.5442358810453114
+    }
+   ],
+   "kalshi_over": null,
+   "kalshi_note": "no market",
+   "novig_over": 0.5271966527196653
+  },
+  {
+   "player": "Rome Odunze",
+   "team": "CHI",
+   "market": "atd",
+   "line": null,
+   "over_odds": 170,
+   "under_odds": null,
+   "n_models": 2,
+   "n_over": 0,
+   "n_under": 0,
+   "avg_p_over": null,
+   "avg_p_yes": 0.3490076280019766,
+   "implied_over": 0.37037037037037035,
+   "implied_under": null,
+   "hit_rate": null,
+   "models": [
+    {
+     "source": "closingline",
+     "value": 0.32395794950530044,
+     "p": 0.32395794950530044
+    },
+    {
+     "source": "espn_proj",
+     "value": 0.37405730649865276,
+     "p": 0.37405730649865276
+    }
+   ],
+   "kalshi_yes": 0.355,
+   "kalshi_note": "exact"
+  },
+  {
+   "player": "Luther Burden III",
+   "team": "CHI",
+   "market": "atd",
+   "line": null,
+   "over_odds": 175,
+   "under_odds": null,
+   "n_models": 2,
+   "n_over": 0,
+   "n_under": 0,
+   "avg_p_over": null,
+   "avg_p_yes": 0.3232841715122976,
+   "implied_over": 0.36363636363636365,
+   "implied_under": null,
+   "hit_rate": null,
+   "models": [
+    {
+     "source": "closingline",
+     "value": 0.32002551256924194,
+     "p": 0.32002551256924194
+    },
+    {
+     "source": "espn_proj",
+     "value": 0.32654283045535326,
+     "p": 0.32654283045535326
+    }
+   ],
+   "kalshi_yes": 0.335,
+   "kalshi_note": "exact"
+  },
+  {
+   "player": "Kalif Raymond",
+   "team": "CHI",
+   "market": "atd",
+   "line": null,
+   "over_odds": 475,
+   "under_odds": null,
+   "n_models": 1,
+   "n_over": 0,
+   "n_under": 0,
+   "avg_p_over": null,
+   "avg_p_yes": 0.28071671482091176,
+   "implied_over": 0.17391304347826086,
+   "implied_under": null,
+   "hit_rate": null,
+   "models": [
+    {
+     "source": "closingline",
+     "value": 0.28071671482091176,
+     "p": 0.28071671482091176
+    }
+   ],
+   "kalshi_yes": 0.165,
+   "kalshi_note": "exact"
+  },
+  {
+   "player": "D'Andre Swift",
+   "team": "CHI",
+   "market": "atd",
+   "line": null,
+   "over_odds": -105,
+   "under_odds": null,
+   "n_models": 2,
+   "n_over": 0,
+   "n_under": 0,
+   "avg_p_over": null,
+   "avg_p_yes": 0.48863949599542467,
+   "implied_over": 0.5121951219512195,
+   "implied_under": null,
+   "hit_rate": null,
+   "models": [
+    {
+     "source": "closingline",
+     "value": 0.38534859929170406,
+     "p": 0.38534859929170406
+    },
+    {
+     "source": "espn_proj",
+     "value": 0.5919303926991453,
+     "p": 0.5919303926991453
+    }
+   ],
+   "kalshi_yes": 0.485,
+   "kalshi_note": "exact"
+  },
+  {
+   "player": "Sam Roush",
+   "team": "CHI",
+   "market": "rec_yds",
+   "line": 7.5,
+   "over_odds": -114,
+   "under_odds": -110,
+   "n_models": 1,
+   "n_over": 1,
+   "n_under": 0,
+   "avg_p_over": 0.718387631671519,
+   "avg_p_yes": null,
+   "implied_over": 0.5327102803738317,
+   "implied_under": 0.5238095238095238,
+   "hit_rate": null,
+   "models": [
+    {
+     "source": "closingline",
+     "value": 21.3734,
+     "p": 0.718387631671519
+    }
+   ],
+   "kalshi_over": null,
+   "kalshi_note": "outside ladder",
+   "novig_over": 0.5042122999157539
+  },
+  {
+   "player": "Sam Roush",
+   "team": "CHI",
+   "market": "receptions",
+   "line": 1.5,
+   "over_odds": 174,
+   "under_odds": -225,
+   "n_models": 1,
+   "n_over": 1,
+   "n_under": 0,
+   "avg_p_over": 0.596989539443578,
+   "avg_p_yes": null,
+   "implied_over": 0.36496350364963503,
+   "implied_under": 0.6923076923076923,
+   "hit_rate": null,
+   "models": [
+    {
+     "source": "closingline",
+     "value": 1.8929,
+     "p": 0.596989539443578
+    }
+   ],
+   "kalshi_over": 0.325,
+   "kalshi_note": "exact",
+   "novig_over": 0.34519383961763145
+  },
+  {
+   "player": "Sam Roush",
+   "team": "CHI",
+   "market": "atd",
+   "line": null,
+   "over_odds": 700,
+   "under_odds": null,
+   "n_models": 1,
+   "n_over": 0,
+   "n_under": 0,
+   "avg_p_over": null,
+   "avg_p_yes": 0.13765512385743695,
+   "implied_over": 0.125,
+   "implied_under": null,
+   "hit_rate": null,
+   "models": [
+    {
+     "source": "closingline",
+     "value": 0.13765512385743695,
+     "p": 0.13765512385743695
+    }
+   ],
+   "kalshi_yes": 0.11499999999999999,
+   "kalshi_note": "exact"
+  },
+  {
+   "player": "Zavion Thomas",
+   "team": "CHI",
+   "market": "atd",
+   "line": null,
+   "over_odds": 900,
+   "under_odds": null,
+   "n_models": 1,
+   "n_over": 0,
+   "n_under": 0,
+   "avg_p_over": null,
+   "avg_p_yes": 0.0821304492146131,
+   "implied_over": 0.1,
+   "implied_under": null,
+   "hit_rate": null,
+   "models": [
+    {
+     "source": "closingline",
+     "value": 0.0821304492146131,
+     "p": 0.0821304492146131
+    }
+   ],
+   "kalshi_yes": 0.08499999999999999,
+   "kalshi_note": "exact"
+  },
+  {
+   "player": "Kyle Monangai",
+   "team": "CHI",
+   "market": "atd",
+   "line": null,
+   "over_odds": 130,
+   "under_odds": null,
+   "n_models": 2,
+   "n_over": 0,
+   "n_under": 0,
+   "avg_p_over": null,
+   "avg_p_yes": 0.43909859407801877,
+   "implied_over": 0.43478260869565216,
+   "implied_under": null,
+   "hit_rate": null,
+   "models": [
+    {
+     "source": "closingline",
+     "value": 0.3878022942330621,
+     "p": 0.3878022942330621
+    },
+    {
+     "source": "espn_proj",
+     "value": 0.4903948939229754,
+     "p": 0.4903948939229754
+    }
+   ],
+   "kalshi_yes": 0.415,
+   "kalshi_note": "exact"
+  },
+  {
+   "player": "Colston Loveland",
+   "team": "CHI",
+   "market": "rec_yds",
+   "line": 27.5,
+   "over_odds": -110,
+   "under_odds": -114,
+   "n_models": 3,
+   "n_over": 2,
+   "n_under": 1,
+   "avg_p_over": 0.5437377865660852,
+   "avg_p_yes": null,
+   "implied_over": 0.5238095238095238,
+   "implied_under": 0.5327102803738317,
+   "hit_rate": null,
+   "models": [
+    {
+     "source": "closingline",
+     "value": 10.7067,
+     "p": 0.24205083162954932
+    },
+    {
+     "source": "espn_proj",
+     "value": 40.02825479,
+     "p": 0.6991685305279902
+    },
+    {
+     "source": "fantasypros",
+     "value": 39.4,
+     "p": 0.6899939975407159
+    }
+   ],
+   "kalshi_over": 0.511,
+   "kalshi_note": "interp Colston Loveland: 25+ (0.565) / Colston Loveland: 30+ (0.475)",
+   "novig_over": 0.495787700084246
+  },
+  {
+   "player": "Colston Loveland",
+   "team": "CHI",
+   "market": "receptions",
+   "line": 3.5,
+   "over_odds": 122,
+   "under_odds": -156,
+   "n_models": 2,
+   "n_over": 1,
+   "n_under": 1,
+   "avg_p_over": 0.3156064645152654,
+   "avg_p_yes": null,
+   "implied_over": 0.45045045045045046,
+   "implied_under": 0.609375,
+   "hit_rate": null,
+   "models": [
+    {
+     "source": "closingline",
+     "value": 0.9489,
+     "p": 0.05541903944020221
+    },
+    {
+     "source": "espn_proj",
+     "value": 3.805831534,
+     "p": 0.5757938895903286
+    }
+   ],
+   "kalshi_over": 0.415,
+   "kalshi_note": "exact",
+   "novig_over": 0.42502324345862663
+  },
+  {
+   "player": "Colston Loveland",
+   "team": "CHI",
+   "market": "atd",
+   "line": null,
+   "over_odds": 225,
+   "under_odds": null,
+   "n_models": 3,
+   "n_over": 0,
+   "n_under": 0,
+   "avg_p_over": null,
+   "avg_p_yes": 0.20850574566643607,
+   "implied_over": 0.3076923076923077,
+   "implied_under": null,
+   "hit_rate": null,
+   "models": [
+    {
+     "source": "closingline",
+     "value": 0.06564609570397062,
+     "p": 0.06564609570397062
+    },
+    {
+     "source": "espn_proj",
+     "value": 0.3006893619770554,
+     "p": 0.3006893619770554
+    },
+    {
+     "source": "fantasypros",
+     "value": 0.2591817793182821,
+     "p": 0.2591817793182821
+    }
+   ],
+   "kalshi_yes": 0.295,
+   "kalshi_note": "exact"
+  },
+  {
+   "player": "Salvon Ahmed",
+   "team": "CHI",
+   "market": "rush_yds",
+   "line": null,
+   "over_odds": null,
+   "under_odds": null,
+   "n_models": 1,
+   "n_over": 0,
+   "n_under": 0,
+   "avg_p_over": null,
+   "avg_p_yes": null,
+   "implied_over": null,
+   "implied_under": null,
+   "hit_rate": null,
+   "models": [
+    {
+     "source": "closingline",
+     "value": 12.4498,
+     "p": null
+    }
+   ]
+  },
+  {
+   "player": "Salvon Ahmed",
+   "team": "CHI",
+   "market": "atd",
+   "line": null,
+   "over_odds": 3500,
+   "under_odds": null,
+   "n_models": 1,
+   "n_over": 0,
+   "n_under": 0,
+   "avg_p_over": null,
+   "avg_p_yes": 0.09226246451317044,
+   "implied_over": 0.027777777777777776,
+   "implied_under": null,
+   "hit_rate": null,
+   "models": [
+    {
+     "source": "closingline",
+     "value": 0.09226246451317044,
+     "p": 0.09226246451317044
+    }
+   ],
+   "kalshi_yes": null,
+   "kalshi_note": "no market"
+  },
+  {
+   "player": "Jordan Love",
+   "team": "GB",
+   "market": "pass_td",
+   "line": 1.5,
+   "over_odds": -144,
+   "under_odds": 113,
+   "n_models": 2,
+   "n_over": 2,
+   "n_under": 0,
+   "avg_p_over": 0.6040415874632782,
+   "avg_p_yes": null,
+   "implied_over": 0.5901639344262295,
+   "implied_under": 0.4694835680751174,
+   "hit_rate": null,
+   "models": [
+    {
+     "source": "closingline",
+     "value": 1.6582,
+     "p": 0.5697657357225292
+    },
+    {
+     "source": "espn_proj",
+     "value": 1.81856849,
+     "p": 0.6383174392040272
+    }
+   ],
+   "kalshi_over": null,
+   "kalshi_note": "no market",
+   "novig_over": 0.5569436374201047
+  },
+  {
+   "player": "Jordan Love",
+   "team": "GB",
+   "market": "atd",
+   "line": null,
+   "over_odds": 900,
+   "under_odds": null,
+   "n_models": 2,
+   "n_over": 0,
+   "n_under": 0,
+   "avg_p_over": null,
+   "avg_p_yes": 0.07399234295405549,
+   "implied_over": 0.1,
+   "implied_under": null,
+   "hit_rate": null,
+   "models": [
+    {
+     "source": "closingline",
+     "value": 0.028097705853863397,
+     "p": 0.028097705853863397
+    },
+    {
+     "source": "espn_proj",
+     "value": 0.11988698005424758,
+     "p": 0.11988698005424758
+    }
+   ],
+   "kalshi_yes": 0.10500000000000001,
+   "kalshi_note": "exact"
+  },
+  {
+   "player": "Christian Watson",
+   "team": "GB",
+   "market": "atd",
+   "line": null,
+   "over_odds": 115,
+   "under_odds": null,
+   "n_models": 3,
+   "n_over": 0,
+   "n_under": 0,
+   "avg_p_over": null,
+   "avg_p_yes": 0.40765970687375636,
+   "implied_over": 0.46511627906976744,
+   "implied_under": null,
+   "hit_rate": null,
+   "models": [
+    {
+     "source": "closingline",
+     "value": 0.3875573661684082,
+     "p": 0.3875573661684082
+    },
+    {
+     "source": "espn_proj",
+     "value": 0.3842333905468871,
+     "p": 0.3842333905468871
+    },
+    {
+     "source": "fantasypros",
+     "value": 0.4511883639059736,
+     "p": 0.4511883639059736
+    }
+   ],
+   "kalshi_yes": 0.435,
+   "kalshi_note": "exact"
+  },
+  {
+   "player": "Matthew Golden",
+   "team": "GB",
+   "market": "atd",
+   "line": null,
+   "over_odds": 125,
+   "under_odds": null,
+   "n_models": 3,
+   "n_over": 0,
+   "n_under": 0,
+   "avg_p_over": null,
+   "avg_p_yes": 0.3922258420140676,
+   "implied_over": 0.4444444444444444,
+   "implied_under": null,
+   "hit_rate": null,
+   "models": [
+    {
+     "source": "closingline",
+     "value": 0.3504659374618111,
+     "p": 0.3504659374618111
+    },
+    {
+     "source": "espn_proj",
+     "value": 0.4327422482930253,
+     "p": 0.4327422482930253
+    },
+    {
+     "source": "fantasypros",
+     "value": 0.3934693402873666,
+     "p": 0.3934693402873666
+    }
+   ],
+   "kalshi_yes": 0.405,
+   "kalshi_note": "exact"
+  },
+  {
+   "player": "Savion Williams",
+   "team": "GB",
+   "market": "atd",
+   "line": null,
+   "over_odds": 400,
+   "under_odds": null,
+   "n_models": 1,
+   "n_over": 0,
+   "n_under": 0,
+   "avg_p_over": null,
+   "avg_p_yes": 0.24232443539702553,
+   "implied_over": 0.2,
+   "implied_under": null,
+   "hit_rate": null,
+   "models": [
+    {
+     "source": "closingline",
+     "value": 0.24232443539702553,
+     "p": 0.24232443539702553
+    }
+   ],
+   "kalshi_yes": 0.165,
+   "kalshi_note": "exact"
+  },
+  {
+   "player": "Chris Brooks",
+   "team": "GB",
+   "market": "atd",
+   "line": null,
+   "over_odds": 750,
+   "under_odds": null,
+   "n_models": 1,
+   "n_over": 0,
+   "n_under": 0,
+   "avg_p_over": null,
+   "avg_p_yes": 0.1985237986402486,
+   "implied_over": 0.11764705882352941,
+   "implied_under": null,
+   "hit_rate": null,
+   "models": [
+    {
+     "source": "closingline",
+     "value": 0.1985237986402486,
+     "p": 0.1985237986402486
+    }
+   ],
+   "kalshi_yes": 0.10500000000000001,
+   "kalshi_note": "exact"
+  },
+  {
+   "player": "Josh Jacobs",
+   "team": "GB",
+   "market": "atd",
+   "line": null,
+   "over_odds": -130,
+   "under_odds": null,
+   "n_models": 2,
+   "n_over": 0,
+   "n_under": 0,
+   "avg_p_over": null,
+   "avg_p_yes": 0.4512864779073937,
+   "implied_over": 0.5652173913043478,
+   "implied_under": null,
+   "hit_rate": null,
+   "models": [
+    {
+     "source": "closingline",
+     "value": 0.3786743882978926,
+     "p": 0.3786743882978926
+    },
+    {
+     "source": "espn_proj",
+     "value": 0.5238985675168948,
+     "p": 0.5238985675168948
+    }
+   ],
+   "kalshi_yes": 0.535,
+   "kalshi_note": "exact"
+  },
+  {
+   "player": "Bo Melton",
+   "team": "GB",
+   "market": "rec_yds",
+   "line": 9.5,
+   "over_odds": 141,
+   "under_odds": null,
+   "n_models": 1,
+   "n_over": 1,
+   "n_under": 0,
+   "avg_p_over": 0.5405505555083854,
+   "avg_p_yes": null,
+   "implied_over": 0.4149377593360996,
+   "implied_under": null,
+   "hit_rate": null,
+   "models": [
+    {
+     "source": "closingline",
+     "value": 11.9437,
+     "p": 0.5405505555083854
+    }
+   ],
+   "kalshi_over": 0.31,
+   "kalshi_note": "exact"
+  },
+  {
+   "player": "Bo Melton",
+   "team": "GB",
+   "market": "receptions",
+   "line": 0.5,
+   "over_odds": -108,
+   "under_odds": -118,
+   "n_models": 1,
+   "n_over": 1,
+   "n_under": 0,
+   "avg_p_over": 0.6386349683775285,
+   "avg_p_yes": null,
+   "implied_over": 0.5192307692307693,
+   "implied_under": 0.5412844036697247,
+   "hit_rate": null,
+   "models": [
+    {
+     "source": "closingline",
+     "value": 1.0677,
+     "p": 0.6386349683775285
+    }
+   ],
+   "kalshi_over": 0.48,
+   "kalshi_note": "exact",
+   "novig_over": 0.4896023956080519
+  },
+  {
+   "player": "Bo Melton",
+   "team": "GB",
+   "market": "atd",
+   "line": null,
+   "over_odds": 1900,
+   "under_odds": null,
+   "n_models": 1,
+   "n_over": 0,
+   "n_under": 0,
+   "avg_p_over": null,
+   "avg_p_yes": 0.07132830615871277,
+   "implied_over": 0.05,
+   "implied_under": null,
+   "hit_rate": null,
+   "models": [
+    {
+     "source": "closingline",
+     "value": 0.07132830615871277,
+     "p": 0.07132830615871277
+    }
+   ],
+   "kalshi_yes": 0.055,
+   "kalshi_note": "exact"
+  },
+  {
+   "player": "Kaleb Johnson",
+   "team": "GB",
+   "market": "rush_yds",
+   "line": null,
+   "over_odds": null,
+   "under_odds": null,
+   "n_models": 1,
+   "n_over": 0,
+   "n_under": 0,
+   "avg_p_over": null,
+   "avg_p_yes": null,
+   "implied_over": null,
+   "implied_under": null,
+   "hit_rate": null,
+   "models": [
+    {
+     "source": "closingline",
+     "value": 21.3794,
+     "p": null
+    }
+   ]
+  },
+  {
+   "player": "Kaleb Johnson",
+   "team": "GB",
+   "market": "atd",
+   "line": null,
+   "over_odds": 1900,
+   "under_odds": null,
+   "n_models": 1,
+   "n_over": 0,
+   "n_under": 0,
+   "avg_p_over": null,
+   "avg_p_yes": 0.14708893640192577,
+   "implied_over": 0.05,
+   "implied_under": null,
+   "hit_rate": null,
+   "models": [
+    {
+     "source": "closingline",
+     "value": 0.14708893640192577,
+     "p": 0.14708893640192577
+    }
+   ],
+   "kalshi_yes": 0.035,
+   "kalshi_note": "exact"
+  },
+  {
+   "player": "Luther Burden III",
+   "team": "CHI",
+   "market": "rush_yds",
+   "line": 1.5,
+   "over_odds": -114,
+   "under_odds": -110,
+   "n_models": 1,
+   "n_over": 1,
+   "n_under": 0,
+   "avg_p_over": 0.5280694828227617,
+   "avg_p_yes": null,
+   "implied_over": 0.5327102803738317,
+   "implied_under": 0.5238095238095238,
+   "hit_rate": null,
+   "models": [
+    {
+     "source": "espn_proj",
+     "value": 3.471701556,
+     "p": 0.5280694828227617
+    }
+   ],
+   "kalshi_over": null,
+   "kalshi_note": "outside ladder",
+   "novig_over": 0.5042122999157539
+  },
+  {
+   "player": "Caleb Williams",
+   "team": "CHI",
+   "market": "atd",
+   "line": null,
+   "over_odds": 425,
+   "under_odds": null,
+   "n_models": 2,
+   "n_over": 0,
+   "n_under": 0,
+   "avg_p_over": null,
+   "avg_p_yes": 0.22994600282087702,
+   "implied_over": 0.19047619047619047,
+   "implied_under": null,
+   "hit_rate": null,
+   "models": [
+    {
+     "source": "espn_proj",
+     "value": 0.27862275871973585,
+     "p": 0.27862275871973585
+    },
+    {
+     "source": "fantasypros",
+     "value": 0.18126924692201818,
+     "p": 0.18126924692201818
+    }
+   ],
+   "kalshi_yes": 0.185,
+   "kalshi_note": "exact"
+  },
+  {
+   "player": "Caleb Williams",
+   "team": "CHI",
+   "market": "pass_cmp",
+   "line": 21.5,
+   "over_odds": -107,
+   "under_odds": -117,
+   "n_models": 2,
+   "n_over": 1,
+   "n_under": 1,
+   "avg_p_over": 0.5112115942403449,
+   "avg_p_yes": null,
+   "implied_over": 0.5169082125603864,
+   "implied_under": 0.5391705069124424,
+   "hit_rate": null,
+   "models": [
+    {
+     "source": "espn_proj",
+     "value": 21.46876728,
+     "p": 0.4958467241803248
+    },
+    {
+     "source": "fantasypros",
+     "value": 21.7,
+     "p": 0.526576464300365
+    }
+   ],
+   "kalshi_over": null,
+   "kalshi_note": "no market",
+   "novig_over": 0.48945992664108945
+  },
+  {
+   "player": "Caleb Williams",
+   "team": "CHI",
+   "market": "pass_int",
+   "line": 0.5,
+   "over_odds": -112,
+   "under_odds": -114,
+   "n_models": 2,
+   "n_over": 2,
+   "n_under": 0,
+   "avg_p_over": 0.6276572881470348,
+   "avg_p_yes": null,
+   "implied_over": 0.5283018867924528,
+   "implied_under": 0.5327102803738317,
+   "hit_rate": null,
+   "models": [
+    {
+     "source": "espn_proj",
+     "value": 0.690797445,
+     "p": 0.6247559164758332
+    },
+    {
+     "source": "fantasypros",
+     "value": 0.7,
+     "p": 0.6305586598182363
+    }
+   ],
+   "kalshi_over": null,
+   "kalshi_note": "no market",
+   "novig_over": 0.4979225527671597
+  },
+  {
+   "player": "Jordan Love",
+   "team": "GB",
+   "market": "pass_cmp",
+   "line": 21.5,
+   "over_odds": -129,
+   "under_odds": 103,
+   "n_models": 1,
+   "n_over": 1,
+   "n_under": 0,
+   "avg_p_over": 0.7649049712278007,
+   "avg_p_yes": null,
+   "implied_over": 0.5633187772925764,
+   "implied_under": 0.49261083743842365,
+   "hit_rate": null,
+   "models": [
+    {
+     "source": "espn_proj",
+     "value": 23.66650955,
+     "p": 0.7649049712278007
+    }
+   ],
+   "kalshi_over": null,
+   "kalshi_note": "no market",
+   "novig_over": 0.5334813698127814
+  },
+  {
+   "player": "Jordan Love",
+   "team": "GB",
+   "market": "pass_int",
+   "line": 0.5,
+   "over_odds": -136,
+   "under_odds": 106,
+   "n_models": 1,
+   "n_over": 1,
+   "n_under": 0,
+   "avg_p_over": 0.7048838047244251,
+   "avg_p_yes": null,
+   "implied_over": 0.576271186440678,
+   "implied_under": 0.4854368932038835,
+   "hit_rate": null,
+   "models": [
+    {
+     "source": "espn_proj",
+     "value": 0.823099578,
+     "p": 0.7048838047244251
+    }
+   ],
+   "kalshi_over": null,
+   "kalshi_note": "no market",
+   "novig_over": 0.5427774333539988
+  },
+  {
+   "player": "Cairo Santos",
+   "team": "CHI",
+   "market": "kick_pts",
+   "line": 8.5,
+   "over_odds": -119,
+   "under_odds": -107,
+   "n_models": 1,
+   "n_over": 0,
+   "n_under": 1,
+   "avg_p_over": 0.23641936217360215,
+   "avg_p_yes": null,
+   "implied_over": 0.54337899543379,
+   "implied_under": 0.5169082125603864,
+   "hit_rate": null,
+   "models": [
+    {
+     "source": "espn_proj",
+     "value": 6.346396214,
+     "p": 0.23641936217360215
+    }
+   ],
+   "kalshi_over": null,
+   "kalshi_note": "no market",
+   "novig_over": 0.512482836100362
+  },
+  {
+   "player": "Matthew Golden",
+   "team": "GB",
+   "market": "rush_att",
+   "line": null,
+   "over_odds": null,
+   "under_odds": null,
+   "n_models": 2,
+   "n_over": 0,
+   "n_under": 0,
+   "avg_p_over": null,
+   "avg_p_yes": null,
+   "implied_over": null,
+   "implied_under": null,
+   "hit_rate": null,
+   "models": [
+    {
+     "source": "espn_proj",
+     "value": 0.208676904,
+     "p": null
+    },
+    {
+     "source": "fantasypros",
+     "value": 0.2,
+     "p": null
+    }
+   ]
+  },
+  {
+   "player": "Matthew Golden",
+   "team": "GB",
+   "market": "rush_yds",
+   "line": null,
+   "over_odds": null,
+   "under_odds": null,
+   "n_models": 2,
+   "n_over": 0,
+   "n_under": 0,
+   "avg_p_over": null,
+   "avg_p_yes": null,
+   "implied_over": null,
+   "implied_under": null,
+   "hit_rate": null,
+   "models": [
+    {
+     "source": "espn_proj",
+     "value": 1.259678483,
+     "p": null
+    },
+    {
+     "source": "fantasypros",
+     "value": 1.1,
+     "p": null
+    }
+   ]
+  },
+  {
+   "player": "Luther Burden III",
+   "team": "CHI",
+   "market": "rush_att",
+   "line": null,
+   "over_odds": null,
+   "under_odds": null,
+   "n_models": 1,
+   "n_over": 0,
+   "n_under": 0,
+   "avg_p_over": null,
+   "avg_p_yes": null,
+   "implied_over": null,
+   "implied_under": null,
+   "hit_rate": null,
+   "models": [
+    {
+     "source": "espn_proj",
+     "value": 0.653108635,
+     "p": null
+    }
+   ]
+  },
+  {
+   "player": "Jordan Love",
+   "team": "GB",
+   "market": "rush_att",
+   "line": null,
+   "over_odds": null,
+   "under_odds": null,
+   "n_models": 1,
+   "n_over": 0,
+   "n_under": 0,
+   "avg_p_over": null,
+   "avg_p_yes": null,
+   "implied_over": null,
+   "implied_under": null,
+   "hit_rate": null,
+   "models": [
+    {
+     "source": "espn_proj",
+     "value": 1.557542066,
+     "p": null
+    }
+   ]
+  },
+  {
+   "player": "Christian Watson",
+   "team": "GB",
+   "market": "rush_yds",
+   "line": null,
+   "over_odds": null,
+   "under_odds": null,
+   "n_models": 1,
+   "n_over": 0,
+   "n_under": 0,
+   "avg_p_over": null,
+   "avg_p_yes": null,
+   "implied_over": null,
+   "implied_under": null,
+   "hit_rate": null,
+   "models": [
+    {
+     "source": "fantasypros",
+     "value": 0.2,
+     "p": null
+    }
+   ]
+  },
+  {
+   "player": "Christian Watson",
+   "team": "GB",
+   "market": "rush_att",
+   "line": null,
+   "over_odds": null,
+   "under_odds": null,
+   "n_models": 1,
+   "n_over": 0,
+   "n_under": 0,
+   "avg_p_over": null,
+   "avg_p_yes": null,
+   "implied_over": null,
+   "implied_under": null,
+   "hit_rate": null,
+   "models": [
+    {
+     "source": "fantasypros",
+     "value": 0.1,
+     "p": null
+    }
+   ]
+  }
+ ]
+}

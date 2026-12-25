@@ -212,19 +212,32 @@ def game_lines(run, pm, picks):
         tot = g(f"KXNFLTOTAL-{ev_date}-{int(mk.get('total', 43.5) + 0.5)}")
     else:
         ml_tb = sp = tot = None
-    pq = lambda q, o: next(((r["prices"][r["outcomes"].index(o)], r["slug"]) for r in poly if r.get("question") == q), (None, None))
+    def pq(q, o):
+        for r in poly:
+            if r.get("question") == q and r.get("prices") and o in (r.get("outcomes") or []):
+                return (r["prices"][r["outcomes"].index(o)], r["slug"])
+        return (None, None)
     hs = mk.get("home_spread")
-    tb_ml_poly = pq(next((r["question"] for r in poly if r.get("type") == "moneyline"), ""), "Buccaneers")
+    home_nick = (picks.get("title", "").split("@")[-1].strip().split() or [""])[-1]
+    ml_q = next((r["question"] for r in poly if r.get("type") in ("moneyline", "football_team_full_game_winner")), "")
+    tb_ml_poly = pq(ml_q, home_nick)
+    if tb_ml_poly[0] is None:
+        pus = next((r for r in pm.get("polymarket_us", []) if r.get("type") == "football_team_full_game_winner"), None)
+        if pus and pus.get("best_bid") is not None and pus.get("best_ask") is not None:
+            mid = (pus["best_bid"] + pus["best_ask"]) / 2
+            tb_ml_poly = (mid if pus.get("long_outcome") == home_nick else 1 - mid, pus.get("slug"))
     rows.append(dict(label=f"{mk.get('home')} ML {fmt_odds(mk.get('home_ml'))} / {mk.get('away')} {fmt_odds(mk.get('away_ml'))}",
                      book=implied(mk.get("home_ml")), what=f"{mk.get('home')} win", kalshi=ml_tb and ml_tb["mid"], kt=ml_tb,
                      poly=tb_ml_poly[0], slug=tb_ml_poly[1]))
-    sp_poly = pq(f"Spread: Buccaneers ({hs})", "Buccaneers")
-    rows.append(dict(label=f"{mk.get('home')} {hs} ({fmt_odds(mk.get('home_spread_price'))}) / {mk.get('away')} +{abs(hs)} ({fmt_odds(mk.get('away_spread_price'))})",
-                     book=implied(mk.get("home_spread_price")), what=f"{mk.get('home')} {hs} covers", kalshi=sp and sp["mid"], kt=sp,
+    sp_poly = pq(f"Spread: {home_nick} ({hs})", home_nick)
+    hs_str = f"+{hs}" if (hs is not None and hs > 0) else f"{hs}"
+    as_str = f"{-hs}" if (hs is not None and hs > 0) else f"+{abs(hs)}" if hs is not None else "—"
+    rows.append(dict(label=f"{mk.get('home')} {hs_str} ({fmt_odds(mk.get('home_spread_price'))}) / {mk.get('away')} {as_str} ({fmt_odds(mk.get('away_spread_price'))})",
+                     book=implied(mk.get("home_spread_price")), what=f"{mk.get('home')} {hs_str} covers", kalshi=sp and sp["mid"], kt=sp,
                      poly=sp_poly[0], slug=sp_poly[1]))
     rows.append(dict(label=f"Total {mk.get('total')} (O {fmt_odds(mk.get('over_price'))} / U {fmt_odds(mk.get('under_price'))})",
                      book=implied(mk.get("over_price")), what=f"Over {mk.get('total')}", kalshi=tot and tot["mid"], kt=tot,
-                     poly=None, slug=None, poly_note="Polymarket lists O/U 42.5 & 44.5 only"))
+                     poly=None, slug=None, poly_note=""))
     return mk, rows
 
 
@@ -513,7 +526,7 @@ def render(run_dir: Path, game: str, verify: bool, live: bool = True):
     a("</table></div>")
     # X alpha
     if xp:
-        a("<h2>X alpha (public reads, sweep 3:23 PM ET)</h2><div class='card tcard'><table><tr><th>Pick</th><th class=num>#</th><th>Accounts (ET)</th><th>Stated edge</th><th>vs model consensus</th></tr>")
+        a("<h2>X alpha (public reads, 5h sweep)</h2><div class='card tcard'><table><tr><th>Pick</th><th class=num>#</th><th>Accounts (ET)</th><th>Stated edge</th><th>vs model consensus</th></tr>")
         groups = {}
         for p in xp: groups.setdefault(p["pick"], []).append(p)
         for pick, ps in sorted(groups.items(), key=lambda kv: -len({x["account"] for x in kv[1]})):

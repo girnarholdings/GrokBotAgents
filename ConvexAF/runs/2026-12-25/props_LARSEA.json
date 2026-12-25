@@ -1,0 +1,2191 @@
+{
+ "date": "2026-12-25",
+ "game": "LAR@SEA",
+ "dk_props_fetched": "9:14 AM ET",
+ "pm_fetched": "9:14 AM ET",
+ "props": [
+  {
+   "player": "Matthew Stafford",
+   "team": "LAR",
+   "market": "pass_att",
+   "line": 31.5,
+   "over_odds": -106,
+   "under_odds": -120,
+   "n_models": 2,
+   "n_over": 1,
+   "n_under": 1,
+   "avg_p_over": 0.6446365096063044,
+   "avg_p_yes": null,
+   "implied_over": 0.5145631067961165,
+   "implied_under": 0.5454545454545454,
+   "hit_rate": "7/14",
+   "models": [
+    {
+     "source": "sasser",
+     "value": 28.104626,
+     "p": 0.3820577572884236
+    },
+    {
+     "source": "closingline",
+     "value": 36.7952,
+     "p": 0.9072152619241851
+    }
+   ],
+   "kalshi_over": null,
+   "kalshi_note": "no market",
+   "novig_over": 0.48542880932556204
+  },
+  {
+   "player": "Matthew Stafford",
+   "team": "LAR",
+   "market": "pass_yds",
+   "line": 197.5,
+   "over_odds": -113,
+   "under_odds": -111,
+   "n_models": 2,
+   "n_over": 2,
+   "n_under": 0,
+   "avg_p_over": 0.6531145312647246,
+   "avg_p_yes": null,
+   "implied_over": 0.5305164319248826,
+   "implied_under": 0.5260663507109005,
+   "hit_rate": "8/14",
+   "models": [
+    {
+     "source": "sasser",
+     "value": 205.132161,
+     "p": 0.5361414539677914
+    },
+    {
+     "source": "closingline",
+     "value": 230.761093,
+     "p": 0.7700876085616578
+    }
+   ],
+   "kalshi_over": 0.49579999999999996,
+   "kalshi_note": "interp Matthew Stafford: 175+ (0.620) / Matthew Stafford: 200+ (0.485)",
+   "novig_over": 0.5021058838394474
+  },
+  {
+   "player": "Matthew Stafford",
+   "team": "LAR",
+   "market": "rush_yds",
+   "line": 0.5,
+   "over_odds": 104,
+   "under_odds": -131,
+   "n_models": 2,
+   "n_over": 2,
+   "n_under": 0,
+   "avg_p_over": 0.6057657589299916,
+   "avg_p_yes": null,
+   "implied_over": 0.49019607843137253,
+   "implied_under": 0.5670995670995671,
+   "hit_rate": "4/14",
+   "models": [
+    {
+     "source": "sasser",
+     "value": 1.30728,
+     "p": 0.5148329851357594
+    },
+    {
+     "source": "closingline",
+     "value": 14.918,
+     "p": 0.696698532724224
+    }
+   ],
+   "kalshi_over": null,
+   "kalshi_note": "outside ladder",
+   "novig_over": 0.4636319845857418
+  },
+  {
+   "player": "Tyler Higbee",
+   "team": "LAR",
+   "market": "rec_yds",
+   "line": 27.5,
+   "over_odds": -109,
+   "under_odds": -115,
+   "n_models": 2,
+   "n_over": 1,
+   "n_under": 1,
+   "avg_p_over": 0.47599260036725366,
+   "avg_p_yes": null,
+   "implied_over": 0.5215311004784688,
+   "implied_under": 0.5348837209302325,
+   "hit_rate": "5/14",
+   "models": [
+    {
+     "source": "sasser",
+     "value": 15.43857,
+     "p": 0.2893451239174717
+    },
+    {
+     "source": "closingline",
+     "value": 37.5723,
+     "p": 0.6626400768170356
+    }
+   ],
+   "kalshi_over": 0.47400000000000003,
+   "kalshi_note": "interp Tyler Higbee: 25+ (0.525) / Tyler Higbee: 30+ (0.440)",
+   "novig_over": 0.4936802190857384
+  },
+  {
+   "player": "Tyler Higbee",
+   "team": "LAR",
+   "market": "receptions",
+   "line": 2.5,
+   "over_odds": -159,
+   "under_odds": 124,
+   "n_models": 2,
+   "n_over": 1,
+   "n_under": 1,
+   "avg_p_over": 0.46228866346114655,
+   "avg_p_yes": null,
+   "implied_over": 0.6138996138996139,
+   "implied_under": 0.44642857142857145,
+   "hit_rate": "6/14",
+   "models": [
+    {
+     "source": "sasser",
+     "value": 1.204029,
+     "p": 0.2031581928188143
+    },
+    {
+     "source": "closingline",
+     "value": 3.4393,
+     "p": 0.7214191341034788
+    }
+   ],
+   "kalshi_over": 0.565,
+   "kalshi_note": "exact",
+   "novig_over": 0.5789713245334547
+  },
+  {
+   "player": "Cooper Kupp",
+   "team": "SEA",
+   "market": "rec_yds",
+   "line": 20.5,
+   "over_odds": -110,
+   "under_odds": -114,
+   "n_models": 2,
+   "n_over": 2,
+   "n_under": 0,
+   "avg_p_over": 0.6561894053042101,
+   "avg_p_yes": null,
+   "implied_over": 0.5238095238095238,
+   "implied_under": 0.5327102803738317,
+   "hit_rate": "7/14",
+   "models": [
+    {
+     "source": "sasser",
+     "value": 21.530788,
+     "p": 0.5189253719049203
+    },
+    {
+     "source": "closingline",
+     "value": 40.143101,
+     "p": 0.7934534387034999
+    }
+   ],
+   "kalshi_over": 0.507,
+   "kalshi_note": "interp Cooper Kupp: 20+ (0.525) / Cooper Kupp: 25+ (0.435)",
+   "novig_over": 0.495787700084246
+  },
+  {
+   "player": "Cooper Kupp",
+   "team": "SEA",
+   "market": "receptions",
+   "line": 2.5,
+   "over_odds": 128,
+   "under_odds": -164,
+   "n_models": 2,
+   "n_over": 1,
+   "n_under": 1,
+   "avg_p_over": 0.5733214101787169,
+   "avg_p_yes": null,
+   "implied_over": 0.43859649122807015,
+   "implied_under": 0.6212121212121212,
+   "hit_rate": "5/14",
+   "models": [
+    {
+     "source": "sasser",
+     "value": 1.960643,
+     "p": 0.3910918604387563
+    },
+    {
+     "source": "closingline",
+     "value": 3.6073,
+     "p": 0.7555509599186774
+    }
+   ],
+   "kalshi_over": 0.405,
+   "kalshi_note": "exact",
+   "novig_over": 0.41384499623777277
+  },
+  {
+   "player": "Sam Darnold",
+   "team": "SEA",
+   "market": "pass_att",
+   "line": 29.5,
+   "over_odds": -113,
+   "under_odds": -113,
+   "n_models": 3,
+   "n_over": 1,
+   "n_under": 2,
+   "avg_p_over": 0.564473592948549,
+   "avg_p_yes": null,
+   "implied_over": 0.5305164319248826,
+   "implied_under": 0.5305164319248826,
+   "hit_rate": "3/11",
+   "models": [
+    {
+     "source": "sasser",
+     "value": 28.2436,
+     "p": 0.4557924066857246
+    },
+    {
+     "source": "closingline",
+     "value": 34.983501,
+     "p": 0.9147930760436068
+    },
+    {
+     "source": "espn_proj",
+     "value": 27.66086023,
+     "p": 0.3228352961163157
+    }
+   ],
+   "kalshi_over": null,
+   "kalshi_note": "no market",
+   "novig_over": 0.5
+  },
+  {
+   "player": "Sam Darnold",
+   "team": "SEA",
+   "market": "pass_yds",
+   "line": 220.5,
+   "over_odds": -113,
+   "under_odds": -111,
+   "n_models": 3,
+   "n_over": 2,
+   "n_under": 1,
+   "avg_p_over": 0.5008189258984378,
+   "avg_p_yes": null,
+   "implied_over": 0.5305164319248826,
+   "implied_under": 0.5260663507109005,
+   "hit_rate": "4/11",
+   "models": [
+    {
+     "source": "sasser",
+     "value": 202.62004,
+     "p": 0.4158487561468137
+    },
+    {
+     "source": "closingline",
+     "value": 227.952896,
+     "p": 0.5657719615511936
+    },
+    {
+     "source": "espn_proj",
+     "value": 222.8513411,
+     "p": 0.5208360599973061
+    }
+   ],
+   "kalshi_over": 0.4906,
+   "kalshi_note": "interp Sam Darnold: 200+ (0.625) / Sam Darnold: 225+ (0.465)",
+   "novig_over": 0.5021058838394474
+  },
+  {
+   "player": "Colby Parkinson",
+   "team": "LAR",
+   "market": "rec_yds",
+   "line": 31.5,
+   "over_odds": -115,
+   "under_odds": -109,
+   "n_models": 2,
+   "n_over": 1,
+   "n_under": 1,
+   "avg_p_over": 0.604975608698074,
+   "avg_p_yes": null,
+   "implied_over": 0.5348837209302325,
+   "implied_under": 0.5215311004784688,
+   "hit_rate": "3/12",
+   "models": [
+    {
+     "source": "sasser",
+     "value": 30.451423,
+     "p": 0.4807482717499627
+    },
+    {
+     "source": "closingline",
+     "value": 46.1497,
+     "p": 0.7292029456461853
+    }
+   ],
+   "kalshi_over": 0.483,
+   "kalshi_note": "interp Colby Parkinson: 30+ (0.515) / Colby Parkinson: 40+ (0.355)",
+   "novig_over": 0.5063197809142617
+  },
+  {
+   "player": "Colby Parkinson",
+   "team": "LAR",
+   "market": "receptions",
+   "line": 3.5,
+   "over_odds": -158,
+   "under_odds": 124,
+   "n_models": 2,
+   "n_over": 1,
+   "n_under": 1,
+   "avg_p_over": 0.517591145076792,
+   "avg_p_yes": null,
+   "implied_over": 0.6124031007751938,
+   "implied_under": 0.44642857142857145,
+   "hit_rate": "6/12",
+   "models": [
+    {
+     "source": "sasser",
+     "value": 2.755884,
+     "p": 0.3514406694211534
+    },
+    {
+     "source": "closingline",
+     "value": 4.2651,
+     "p": 0.6837416207324307
+    }
+   ],
+   "kalshi_over": 0.545,
+   "kalshi_note": "exact",
+   "novig_over": 0.5783762583344229
+  },
+  {
+   "player": "Tutu Atwell",
+   "team": "LAR",
+   "market": "rec_yds",
+   "line": 9.5,
+   "over_odds": -110,
+   "under_odds": -114,
+   "n_models": 2,
+   "n_over": 2,
+   "n_under": 0,
+   "avg_p_over": 0.597070276848888,
+   "avg_p_yes": null,
+   "implied_over": 0.5238095238095238,
+   "implied_under": 0.5327102803738317,
+   "hit_rate": "6/11",
+   "models": [
+    {
+     "source": "sasser",
+     "value": 10.720292,
+     "p": 0.5224013095853586
+    },
+    {
+     "source": "closingline",
+     "value": 20.1733,
+     "p": 0.6717392441124176
+    }
+   ],
+   "kalshi_over": 0.505,
+   "kalshi_note": "exact",
+   "novig_over": 0.495787700084246
+  },
+  {
+   "player": "Tutu Atwell",
+   "team": "LAR",
+   "market": "receptions",
+   "line": 0.5,
+   "over_odds": -183,
+   "under_odds": 143,
+   "n_models": 2,
+   "n_over": 2,
+   "n_under": 0,
+   "avg_p_over": 0.6935206526544881,
+   "avg_p_yes": null,
+   "implied_over": 0.6466431095406361,
+   "implied_under": 0.411522633744856,
+   "hit_rate": "8/11",
+   "models": [
+    {
+     "source": "sasser",
+     "value": 0.75476,
+     "p": 0.5861490724795714
+    },
+    {
+     "source": "closingline",
+     "value": 1.8517,
+     "p": 0.8008922328294048
+    }
+   ],
+   "kalshi_over": 0.625,
+   "kalshi_note": "exact",
+   "novig_over": 0.6110981324465088
+  },
+  {
+   "player": "Rashid Shaheed",
+   "team": "SEA",
+   "market": "rec_yds",
+   "line": 17.5,
+   "over_odds": -108,
+   "under_odds": -116,
+   "n_models": 3,
+   "n_over": 1,
+   "n_under": 2,
+   "avg_p_over": 0.48079515642669374,
+   "avg_p_yes": null,
+   "implied_over": 0.5192307692307693,
+   "implied_under": 0.5370370370370371,
+   "hit_rate": "5/12",
+   "models": [
+    {
+     "source": "sasser",
+     "value": 8.74063,
+     "p": 0.3433731140199875
+    },
+    {
+     "source": "closingline",
+     "value": 16.615499,
+     "p": 0.48530062568881727
+    },
+    {
+     "source": "espn_proj",
+     "value": 24.43615169,
+     "p": 0.6137117295712764
+    }
+   ],
+   "kalshi_over": 0.49100000000000005,
+   "kalshi_note": "interp Rashid Shaheed: 15+ (0.545) / Rashid Shaheed: 20+ (0.455)",
+   "novig_over": 0.4915711395819285
+  },
+  {
+   "player": "Rashid Shaheed",
+   "team": "SEA",
+   "market": "receptions",
+   "line": 1.5,
+   "over_odds": -130,
+   "under_odds": 102,
+   "n_models": 3,
+   "n_over": 1,
+   "n_under": 2,
+   "avg_p_over": 0.4586736699674773,
+   "avg_p_yes": null,
+   "implied_over": 0.5652173913043478,
+   "implied_under": 0.49504950495049505,
+   "hit_rate": "7/12",
+   "models": [
+    {
+     "source": "sasser",
+     "value": 0.897186,
+     "p": 0.34965462648168666
+    },
+    {
+     "source": "closingline",
+     "value": 1.4713,
+     "p": 0.4928443565733943
+    },
+    {
+     "source": "espn_proj",
+     "value": 1.634602217,
+     "p": 0.5335220268473511
+    }
+   ],
+   "kalshi_over": 0.545,
+   "kalshi_note": "exact",
+   "novig_over": 0.5330897279740154
+  },
+  {
+   "player": "Kyren Williams",
+   "team": "LAR",
+   "market": "rec_yds",
+   "line": 15.5,
+   "over_odds": -107,
+   "under_odds": -117,
+   "n_models": 2,
+   "n_over": 1,
+   "n_under": 1,
+   "avg_p_over": 0.5656267007759769,
+   "avg_p_yes": null,
+   "implied_over": 0.5169082125603864,
+   "implied_under": 0.5391705069124424,
+   "hit_rate": "9/14",
+   "models": [
+    {
+     "source": "sasser",
+     "value": 11.56577,
+     "p": 0.42813320214796424
+    },
+    {
+     "source": "closingline",
+     "value": 28.3015,
+     "p": 0.7031201994039895
+    }
+   ],
+   "kalshi_over": 0.489,
+   "kalshi_note": "interp Kyren Williams: 15+ (0.515) / Kyren Williams: 20+ (0.385)",
+   "novig_over": 0.48945992664108945
+  },
+  {
+   "player": "Kyren Williams",
+   "team": "LAR",
+   "market": "receptions",
+   "line": 2.5,
+   "over_odds": -113,
+   "under_odds": -113,
+   "n_models": 2,
+   "n_over": 1,
+   "n_under": 1,
+   "avg_p_over": 0.37865767403103423,
+   "avg_p_yes": null,
+   "implied_over": 0.5305164319248826,
+   "implied_under": 0.5305164319248826,
+   "hit_rate": "8/14",
+   "models": [
+    {
+     "source": "sasser",
+     "value": 1.357028,
+     "p": 0.23197464406092572
+    },
+    {
+     "source": "closingline",
+     "value": 2.6017,
+     "p": 0.5253407040011427
+    }
+   ],
+   "kalshi_over": 0.505,
+   "kalshi_note": "exact",
+   "novig_over": 0.5
+  },
+  {
+   "player": "Kyren Williams",
+   "team": "LAR",
+   "market": "rush_att",
+   "line": 5.5,
+   "over_odds": null,
+   "under_odds": null,
+   "n_models": 1,
+   "n_over": 0,
+   "n_under": 1,
+   "avg_p_over": 0.4377493194541314,
+   "avg_p_yes": null,
+   "implied_over": null,
+   "implied_under": null,
+   "hit_rate": "13/14",
+   "models": [
+    {
+     "source": "sasser",
+     "value": 4.888693,
+     "p": 0.4377493194541314
+    }
+   ],
+   "kalshi_over": null,
+   "kalshi_note": "no market"
+  },
+  {
+   "player": "Kyren Williams",
+   "team": "LAR",
+   "market": "rush_yds",
+   "line": 20.5,
+   "over_odds": -106,
+   "under_odds": -118,
+   "n_models": 2,
+   "n_over": 1,
+   "n_under": 1,
+   "avg_p_over": 0.5460138761485447,
+   "avg_p_yes": null,
+   "implied_over": 0.5145631067961165,
+   "implied_under": 0.5412844036697247,
+   "hit_rate": "13/14",
+   "models": [
+    {
+     "source": "sasser",
+     "value": 20.142676,
+     "p": 0.4934333020304871
+    },
+    {
+     "source": "closingline",
+     "value": 27.491899,
+     "p": 0.5985944502666024
+    }
+   ],
+   "kalshi_over": 0.501,
+   "kalshi_note": "interp Kyren Williams: 20+ (0.525) / Kyren Williams: 25+ (0.405)",
+   "novig_over": 0.4873460435296103
+  },
+  {
+   "player": "Xavier Smith",
+   "team": "LAR",
+   "market": "rec_yds",
+   "line": 2.5,
+   "over_odds": -112,
+   "under_odds": -112,
+   "n_models": 2,
+   "n_over": 2,
+   "n_under": 0,
+   "avg_p_over": 0.6040916849267642,
+   "avg_p_yes": null,
+   "implied_over": 0.5283018867924528,
+   "implied_under": 0.5283018867924528,
+   "hit_rate": "2/8",
+   "models": [
+    {
+     "source": "sasser",
+     "value": 6.197744,
+     "p": 0.5675897992075145
+    },
+    {
+     "source": "closingline",
+     "value": 11.1411,
+     "p": 0.640593570646014
+    }
+   ],
+   "kalshi_over": null,
+   "kalshi_note": "outside ladder",
+   "novig_over": 0.5
+  },
+  {
+   "player": "Xavier Smith",
+   "team": "LAR",
+   "market": "receptions",
+   "line": 0.5,
+   "over_odds": -142,
+   "under_odds": 111,
+   "n_models": 2,
+   "n_over": 2,
+   "n_under": 0,
+   "avg_p_over": 0.6048653104931143,
+   "avg_p_yes": null,
+   "implied_over": 0.5867768595041323,
+   "implied_under": 0.47393364928909953,
+   "hit_rate": "4/8",
+   "models": [
+    {
+     "source": "sasser",
+     "value": 0.74391,
+     "p": 0.5825340374352064
+    },
+    {
+     "source": "closingline",
+     "value": 1.0191,
+     "p": 0.6271965835510221
+    }
+   ],
+   "kalshi_over": 0.545,
+   "kalshi_note": "exact",
+   "novig_over": 0.5531922750267716
+  },
+  {
+   "player": "Jaxon Smith-Njigba",
+   "team": "SEA",
+   "market": "rec_yds",
+   "line": 94.5,
+   "over_odds": -113,
+   "under_odds": -111,
+   "n_models": 4,
+   "n_over": 3,
+   "n_under": 1,
+   "avg_p_over": 0.5473953419747631,
+   "avg_p_yes": null,
+   "implied_over": 0.5305164319248826,
+   "implied_under": 0.5260663507109005,
+   "hit_rate": "10/14",
+   "models": [
+    {
+     "source": "sasser",
+     "value": 93.547248,
+     "p": 0.48250642066210636
+    },
+    {
+     "source": "closingline",
+     "value": 94.9813,
+     "p": 0.5079999187572679
+    },
+    {
+     "source": "espn_proj",
+     "value": 97.59817803,
+     "p": 0.5513570798960373
+    },
+    {
+     "source": "fantasypros",
+     "value": 103.6,
+     "p": 0.647717948583641
+    }
+   ],
+   "kalshi_over": 0.52,
+   "kalshi_note": "interp Jaxon Smith-Njigba: 90+ (0.565) / Jaxon Smith-Njigba: 100+ (0.475)",
+   "novig_over": 0.5021058838394474
+  },
+  {
+   "player": "Jaxon Smith-Njigba",
+   "team": "SEA",
+   "market": "receptions",
+   "line": 6.5,
+   "over_odds": -120,
+   "under_odds": -105,
+   "n_models": 3,
+   "n_over": 2,
+   "n_under": 1,
+   "avg_p_over": 0.6228152490325756,
+   "avg_p_yes": null,
+   "implied_over": 0.5454545454545454,
+   "implied_under": 0.5121951219512195,
+   "hit_rate": "9/14",
+   "models": [
+    {
+     "source": "sasser",
+     "value": 6.094919,
+     "p": 0.43131113273995125
+    },
+    {
+     "source": "closingline",
+     "value": 8.5241,
+     "p": 0.8970755378823378
+    },
+    {
+     "source": "espn_proj",
+     "value": 6.660932085,
+     "p": 0.5400590764754377
+    }
+   ],
+   "kalshi_over": 0.535,
+   "kalshi_note": "exact",
+   "novig_over": 0.5157232704402516
+  },
+  {
+   "player": "Blake Corum",
+   "team": "LAR",
+   "market": "rec_yds",
+   "line": 10.5,
+   "over_odds": -110,
+   "under_odds": -114,
+   "n_models": 2,
+   "n_over": 1,
+   "n_under": 1,
+   "avg_p_over": 0.5567268849522928,
+   "avg_p_yes": null,
+   "implied_over": 0.5238095238095238,
+   "implied_under": 0.5327102803738317,
+   "hit_rate": "6/14",
+   "models": [
+    {
+     "source": "sasser",
+     "value": 8.019702,
+     "p": 0.4545431951589137
+    },
+    {
+     "source": "closingline",
+     "value": 20.327801,
+     "p": 0.6589105747456718
+    }
+   ],
+   "kalshi_over": 0.501,
+   "kalshi_note": "interp Blake Corum: 10+ (0.530) / Blake Corum: 15+ (0.385)",
+   "novig_over": 0.495787700084246
+  },
+  {
+   "player": "Blake Corum",
+   "team": "LAR",
+   "market": "receptions",
+   "line": 1.5,
+   "over_odds": -126,
+   "under_odds": -101,
+   "n_models": 2,
+   "n_over": 1,
+   "n_under": 1,
+   "avg_p_over": 0.5058506859165854,
+   "avg_p_yes": null,
+   "implied_over": 0.5575221238938053,
+   "implied_under": 0.5024875621890548,
+   "hit_rate": "7/14",
+   "models": [
+    {
+     "source": "sasser",
+     "value": 1.202239,
+     "p": 0.42434492048623995
+    },
+    {
+     "source": "closingline",
+     "value": 1.8532,
+     "p": 0.5873564513469309
+    }
+   ],
+   "kalshi_over": 0.535,
+   "kalshi_note": "exact",
+   "novig_over": 0.5259594617046021
+  },
+  {
+   "player": "Blake Corum",
+   "team": "LAR",
+   "market": "rush_att",
+   "line": 17.5,
+   "over_odds": null,
+   "under_odds": null,
+   "n_models": 1,
+   "n_over": 1,
+   "n_under": 0,
+   "avg_p_over": 0.5038731277314742,
+   "avg_p_yes": null,
+   "implied_over": null,
+   "implied_under": null,
+   "hit_rate": "3/14",
+   "models": [
+    {
+     "source": "sasser",
+     "value": 17.541668,
+     "p": 0.5038731277314742
+    }
+   ],
+   "kalshi_over": null,
+   "kalshi_note": "no market"
+  },
+  {
+   "player": "Blake Corum",
+   "team": "LAR",
+   "market": "rush_yds",
+   "line": 73.5,
+   "over_odds": -113,
+   "under_odds": -111,
+   "n_models": 2,
+   "n_over": 1,
+   "n_under": 1,
+   "avg_p_over": 0.45632765806839726,
+   "avg_p_yes": null,
+   "implied_over": 0.5305164319248826,
+   "implied_under": 0.5260663507109005,
+   "hit_rate": "7/14",
+   "models": [
+    {
+     "source": "sasser",
+     "value": 75.156206,
+     "p": 0.5304086841194657
+    },
+    {
+     "source": "closingline",
+     "value": 65.111603,
+     "p": 0.3822466320173288
+    }
+   ],
+   "kalshi_over": 0.481,
+   "kalshi_note": "interp Blake Corum: 70+ (0.525) / Blake Corum: 80+ (0.415)",
+   "novig_over": 0.5021058838394474
+  },
+  {
+   "player": "A.J. Barner",
+   "team": "SEA",
+   "market": "rec_yds",
+   "line": 19.5,
+   "over_odds": null,
+   "under_odds": null,
+   "n_models": 1,
+   "n_over": 1,
+   "n_under": 0,
+   "avg_p_over": 0.6016926994906733,
+   "avg_p_yes": null,
+   "implied_over": null,
+   "implied_under": null,
+   "hit_rate": "6/14",
+   "models": [
+    {
+     "source": "sasser",
+     "value": 25.098072,
+     "p": 0.6016926994906733
+    }
+   ],
+   "kalshi_over": null,
+   "kalshi_note": "no market"
+  },
+  {
+   "player": "A.J. Barner",
+   "team": "SEA",
+   "market": "receptions",
+   "line": 2.5,
+   "over_odds": null,
+   "under_odds": null,
+   "n_models": 1,
+   "n_over": 0,
+   "n_under": 1,
+   "avg_p_over": 0.4163458402000161,
+   "avg_p_yes": null,
+   "implied_over": null,
+   "implied_under": null,
+   "hit_rate": "7/14",
+   "models": [
+    {
+     "source": "sasser",
+     "value": 2.087884,
+     "p": 0.4163458402000161
+    }
+   ],
+   "kalshi_over": null,
+   "kalshi_note": "no market"
+  },
+  {
+   "player": "Konata Mumpfield",
+   "team": "LAR",
+   "market": "rec_yds",
+   "line": 40.5,
+   "over_odds": -114,
+   "under_odds": -110,
+   "n_models": 2,
+   "n_over": 1,
+   "n_under": 1,
+   "avg_p_over": 0.44840921991799926,
+   "avg_p_yes": null,
+   "implied_over": 0.5327102803738317,
+   "implied_under": 0.5238095238095238,
+   "hit_rate": "5/14",
+   "models": [
+    {
+     "source": "sasser",
+     "value": 30.123448,
+     "p": 0.316421763909452
+    },
+    {
+     "source": "closingline",
+     "value": 45.369801,
+     "p": 0.5803966759265465
+    }
+   ],
+   "kalshi_over": 0.5195000000000001,
+   "kalshi_note": "interp Konata Mumpfield: 40+ (0.535) / Konata Mumpfield: 50+ (0.380)",
+   "novig_over": 0.5042122999157539
+  },
+  {
+   "player": "Konata Mumpfield",
+   "team": "LAR",
+   "market": "receptions",
+   "line": 3.5,
+   "over_odds": -108,
+   "under_odds": -118,
+   "n_models": 2,
+   "n_over": 1,
+   "n_under": 1,
+   "avg_p_over": 0.478062142364791,
+   "avg_p_yes": null,
+   "implied_over": 0.5192307692307693,
+   "implied_under": 0.5412844036697247,
+   "hit_rate": "4/14",
+   "models": [
+    {
+     "source": "sasser",
+     "value": 2.47679,
+     "p": 0.29996629786694684
+    },
+    {
+     "source": "closingline",
+     "value": 4.1432,
+     "p": 0.6561579868626352
+    }
+   ],
+   "kalshi_over": 0.495,
+   "kalshi_note": "exact",
+   "novig_over": 0.4896023956080519
+  },
+  {
+   "player": "CJ Daniels",
+   "team": "LAR",
+   "market": "rec_yds",
+   "line": 6.5,
+   "over_odds": -109,
+   "under_odds": -115,
+   "n_models": 2,
+   "n_over": 2,
+   "n_under": 0,
+   "avg_p_over": 0.5696651844552462,
+   "avg_p_yes": null,
+   "implied_over": 0.5215311004784688,
+   "implied_under": 0.5348837209302325,
+   "hit_rate": "3/8",
+   "models": [
+    {
+     "source": "sasser",
+     "value": 8.416664,
+     "p": 0.5351577217292545
+    },
+    {
+     "source": "closingline",
+     "value": 12.8399,
+     "p": 0.6041726471812379
+    }
+   ],
+   "kalshi_over": null,
+   "kalshi_note": "outside ladder",
+   "novig_over": 0.4936802190857384
+  },
+  {
+   "player": "CJ Daniels",
+   "team": "LAR",
+   "market": "receptions",
+   "line": 0.5,
+   "over_odds": -196,
+   "under_odds": 153,
+   "n_models": 2,
+   "n_over": 2,
+   "n_under": 0,
+   "avg_p_over": 0.6034483858450805,
+   "avg_p_yes": null,
+   "implied_over": 0.6621621621621622,
+   "implied_under": 0.3952569169960474,
+   "hit_rate": "3/8",
+   "models": [
+    {
+     "source": "sasser",
+     "value": 0.614329,
+     "p": 0.5389048461816106
+    },
+    {
+     "source": "closingline",
+     "value": 1.195,
+     "p": 0.6679919255085504
+    }
+   ],
+   "kalshi_over": 0.62,
+   "kalshi_note": "exact",
+   "novig_over": 0.6262059908066878
+  },
+  {
+   "player": "Max Klare",
+   "team": "LAR",
+   "market": "rec_yds",
+   "line": 9.5,
+   "over_odds": -118,
+   "under_odds": -106,
+   "n_models": 2,
+   "n_over": 1,
+   "n_under": 1,
+   "avg_p_over": 0.4992463564765935,
+   "avg_p_yes": null,
+   "implied_over": 0.5412844036697247,
+   "implied_under": 0.5145631067961165,
+   "hit_rate": "3/7",
+   "models": [
+    {
+     "source": "sasser",
+     "value": 9.973869,
+     "p": 0.5087028582026569
+    },
+    {
+     "source": "closingline",
+     "value": 8.8857,
+     "p": 0.48978985475053005
+    }
+   ],
+   "kalshi_over": 0.525,
+   "kalshi_note": "exact",
+   "novig_over": 0.5126539564703898
+  },
+  {
+   "player": "Max Klare",
+   "team": "LAR",
+   "market": "receptions",
+   "line": 1.5,
+   "over_odds": 163,
+   "under_odds": -211,
+   "n_models": 2,
+   "n_over": 0,
+   "n_under": 2,
+   "avg_p_over": 0.3378458088440476,
+   "avg_p_yes": null,
+   "implied_over": 0.38022813688212925,
+   "implied_under": 0.6784565916398714,
+   "hit_rate": "1/7",
+   "models": [
+    {
+     "source": "sasser",
+     "value": 0.848304,
+     "p": 0.3381292273075116
+    },
+    {
+     "source": "closingline",
+     "value": 0.8294,
+     "p": 0.33756239038058355
+    }
+   ],
+   "kalshi_over": 0.36,
+   "kalshi_note": "exact",
+   "novig_over": 0.3591514325638331
+  },
+  {
+   "player": "Sam Darnold",
+   "team": "SEA",
+   "market": "rush_yds",
+   "line": 4.5,
+   "over_odds": -119,
+   "under_odds": -106,
+   "n_models": 2,
+   "n_over": 2,
+   "n_under": 0,
+   "avg_p_over": 0.5781791198971855,
+   "avg_p_yes": null,
+   "implied_over": 0.54337899543379,
+   "implied_under": 0.5145631067961165,
+   "hit_rate": null,
+   "models": [
+    {
+     "source": "closingline",
+     "value": 14.5734,
+     "p": 0.6404882934079476
+    },
+    {
+     "source": "espn_proj",
+     "value": 5.614135507,
+     "p": 0.5158699463864236
+    }
+   ],
+   "kalshi_over": null,
+   "kalshi_note": "outside ladder",
+   "novig_over": 0.5136188400938653
+  },
+  {
+   "player": "Sam Darnold",
+   "team": "SEA",
+   "market": "pass_td",
+   "line": 1.5,
+   "over_odds": 121,
+   "under_odds": -154,
+   "n_models": 2,
+   "n_over": 0,
+   "n_under": 2,
+   "avg_p_over": 0.44212962841745007,
+   "avg_p_yes": null,
+   "implied_over": 0.45248868778280543,
+   "implied_under": 0.6062992125984252,
+   "hit_rate": null,
+   "models": [
+    {
+     "source": "closingline",
+     "value": 1.3917,
+     "p": 0.452109549885096
+    },
+    {
+     "source": "espn_proj",
+     "value": 1.346186586,
+     "p": 0.43214970694980415
+    }
+   ],
+   "kalshi_over": null,
+   "kalshi_note": "no market",
+   "novig_over": 0.4273648080223441
+  },
+  {
+   "player": "Jaxon Smith-Njigba",
+   "team": "SEA",
+   "market": "atd",
+   "line": null,
+   "over_odds": -105,
+   "under_odds": null,
+   "n_models": 3,
+   "n_over": 0,
+   "n_under": 0,
+   "avg_p_over": null,
+   "avg_p_yes": 0.4598589728348843,
+   "implied_over": 0.5121951219512195,
+   "implied_under": null,
+   "hit_rate": null,
+   "models": [
+    {
+     "source": "closingline",
+     "value": 0.4433953079032561,
+     "p": 0.4433953079032561
+    },
+    {
+     "source": "espn_proj",
+     "value": 0.43276691439280635,
+     "p": 0.43276691439280635
+    },
+    {
+     "source": "fantasypros",
+     "value": 0.5034146962085905,
+     "p": 0.5034146962085905
+    }
+   ],
+   "kalshi_yes": 0.485,
+   "kalshi_note": "exact"
+  },
+  {
+   "player": "Cooper Kupp",
+   "team": "SEA",
+   "market": "atd",
+   "line": null,
+   "over_odds": 340,
+   "under_odds": null,
+   "n_models": 1,
+   "n_over": 0,
+   "n_under": 0,
+   "avg_p_over": null,
+   "avg_p_yes": 0.21478679551048974,
+   "implied_over": 0.22727272727272727,
+   "implied_under": null,
+   "hit_rate": null,
+   "models": [
+    {
+     "source": "closingline",
+     "value": 0.21478679551048974,
+     "p": 0.21478679551048974
+    }
+   ],
+   "kalshi_yes": 0.20500000000000002,
+   "kalshi_note": "exact"
+  },
+  {
+   "player": "AJ Barner",
+   "team": "SEA",
+   "market": "rush_yds",
+   "line": null,
+   "over_odds": null,
+   "under_odds": null,
+   "n_models": 2,
+   "n_over": 0,
+   "n_under": 0,
+   "avg_p_over": null,
+   "avg_p_yes": null,
+   "implied_over": null,
+   "implied_under": null,
+   "hit_rate": null,
+   "models": [
+    {
+     "source": "closingline",
+     "value": 14.8898,
+     "p": null
+    },
+    {
+     "source": "espn_proj",
+     "value": 2.168049645,
+     "p": null
+    }
+   ]
+  },
+  {
+   "player": "AJ Barner",
+   "team": "SEA",
+   "market": "rec_yds",
+   "line": 19.5,
+   "over_odds": -108,
+   "under_odds": -116,
+   "n_models": 2,
+   "n_over": 2,
+   "n_under": 0,
+   "avg_p_over": 0.7110307627379461,
+   "avg_p_yes": null,
+   "implied_over": 0.5192307692307693,
+   "implied_under": 0.5370370370370371,
+   "hit_rate": null,
+   "models": [
+    {
+     "source": "closingline",
+     "value": 38.480099,
+     "p": 0.7854805759309664
+    },
+    {
+     "source": "espn_proj",
+     "value": 27.88403119,
+     "p": 0.6365809495449257
+    }
+   ],
+   "kalshi_over": 0.505,
+   "kalshi_note": "exact",
+   "novig_over": 0.4915711395819285
+  },
+  {
+   "player": "AJ Barner",
+   "team": "SEA",
+   "market": "receptions",
+   "line": 2.5,
+   "over_odds": 105,
+   "under_odds": -134,
+   "n_models": 2,
+   "n_over": 1,
+   "n_under": 1,
+   "avg_p_over": 0.612204281352411,
+   "avg_p_yes": null,
+   "implied_over": 0.4878048780487805,
+   "implied_under": 0.5726495726495726,
+   "hit_rate": null,
+   "models": [
+    {
+     "source": "closingline",
+     "value": 3.4769,
+     "p": 0.7292553725049246
+    },
+    {
+     "source": "espn_proj",
+     "value": 2.480560881,
+     "p": 0.49515319019989745
+    }
+   ],
+   "kalshi_over": 0.475,
+   "kalshi_note": "exact",
+   "novig_over": 0.4599960684096717
+  },
+  {
+   "player": "AJ Barner",
+   "team": "SEA",
+   "market": "atd",
+   "line": null,
+   "over_odds": 195,
+   "under_odds": null,
+   "n_models": 2,
+   "n_over": 0,
+   "n_under": 0,
+   "avg_p_over": null,
+   "avg_p_yes": 0.26842564478335257,
+   "implied_over": 0.3389830508474576,
+   "implied_under": null,
+   "hit_rate": null,
+   "models": [
+    {
+     "source": "closingline",
+     "value": 0.29100017551292146,
+     "p": 0.29100017551292146
+    },
+    {
+     "source": "espn_proj",
+     "value": 0.24585111405378368,
+     "p": 0.24585111405378368
+    }
+   ],
+   "kalshi_yes": 0.325,
+   "kalshi_note": "exact"
+  },
+  {
+   "player": "Rashid Shaheed",
+   "team": "SEA",
+   "market": "atd",
+   "line": null,
+   "over_odds": 475,
+   "under_odds": null,
+   "n_models": 2,
+   "n_over": 0,
+   "n_under": 0,
+   "avg_p_over": null,
+   "avg_p_yes": 0.09537720532305499,
+   "implied_over": 0.17391304347826086,
+   "implied_under": null,
+   "hit_rate": null,
+   "models": [
+    {
+     "source": "closingline",
+     "value": 0.09135427295758847,
+     "p": 0.09135427295758847
+    },
+    {
+     "source": "espn_proj",
+     "value": 0.09940013768852152,
+     "p": 0.09940013768852152
+    }
+   ],
+   "kalshi_yes": 0.155,
+   "kalshi_note": "exact"
+  },
+  {
+   "player": "Emanuel Wilson",
+   "team": "SEA",
+   "market": "rush_yds",
+   "line": 62.5,
+   "over_odds": -113,
+   "under_odds": -111,
+   "n_models": 2,
+   "n_over": 2,
+   "n_under": 0,
+   "avg_p_over": 0.7285356914874805,
+   "avg_p_yes": null,
+   "implied_over": 0.5305164319248826,
+   "implied_under": 0.5260663507109005,
+   "hit_rate": null,
+   "models": [
+    {
+     "source": "closingline",
+     "value": 89.046303,
+     "p": 0.8284562081398551
+    },
+    {
+     "source": "espn_proj",
+     "value": 71.68925919,
+     "p": 0.6286151748351061
+    }
+   ],
+   "kalshi_over": 0.5229999999999999,
+   "kalshi_note": "interp Emanuel Wilson: 60+ (0.565) / Emanuel Wilson: 70+ (0.425)",
+   "novig_over": 0.5021058838394474
+  },
+  {
+   "player": "Emanuel Wilson",
+   "team": "SEA",
+   "market": "rec_yds",
+   "line": 14.5,
+   "over_odds": -109,
+   "under_odds": -115,
+   "n_models": 2,
+   "n_over": 1,
+   "n_under": 1,
+   "avg_p_over": 0.5027790230298586,
+   "avg_p_yes": null,
+   "implied_over": 0.5215311004784688,
+   "implied_under": 0.5348837209302325,
+   "hit_rate": null,
+   "models": [
+    {
+     "source": "closingline",
+     "value": 14.9199,
+     "p": 0.5069794715714653
+    },
+    {
+     "source": "espn_proj",
+     "value": 14.41448817,
+     "p": 0.4985785744882517
+    }
+   ],
+   "kalshi_over": 0.45999999999999996,
+   "kalshi_note": "exact",
+   "novig_over": 0.4936802190857384
+  },
+  {
+   "player": "Emanuel Wilson",
+   "team": "SEA",
+   "market": "receptions",
+   "line": 2.5,
+   "over_odds": 128,
+   "under_odds": -163,
+   "n_models": 2,
+   "n_over": 0,
+   "n_under": 2,
+   "avg_p_over": 0.253992567727944,
+   "avg_p_yes": null,
+   "implied_over": 0.43859649122807015,
+   "implied_under": 0.6197718631178707,
+   "hit_rate": null,
+   "models": [
+    {
+     "source": "closingline",
+     "value": 1.3562,
+     "p": 0.23734314307315207
+    },
+    {
+     "source": "espn_proj",
+     "value": 1.522603983,
+     "p": 0.2706419923827359
+    }
+   ],
+   "kalshi_over": 0.405,
+   "kalshi_note": "exact",
+   "novig_over": 0.4144081684104374
+  },
+  {
+   "player": "Emanuel Wilson",
+   "team": "SEA",
+   "market": "atd",
+   "line": null,
+   "over_odds": 100,
+   "under_odds": null,
+   "n_models": 2,
+   "n_over": 0,
+   "n_under": 0,
+   "avg_p_over": null,
+   "avg_p_yes": 0.4766452467449478,
+   "implied_over": 0.5,
+   "implied_under": null,
+   "hit_rate": null,
+   "models": [
+    {
+     "source": "closingline",
+     "value": 0.526782421770889,
+     "p": 0.526782421770889
+    },
+    {
+     "source": "espn_proj",
+     "value": 0.4265080717190066,
+     "p": 0.4265080717190066
+    }
+   ],
+   "kalshi_yes": 0.475,
+   "kalshi_note": "exact"
+  },
+  {
+   "player": "Eric Saubert",
+   "team": "SEA",
+   "market": "rec_yds",
+   "line": null,
+   "over_odds": null,
+   "under_odds": null,
+   "n_models": 1,
+   "n_over": 0,
+   "n_under": 0,
+   "avg_p_over": null,
+   "avg_p_yes": null,
+   "implied_over": null,
+   "implied_under": null,
+   "hit_rate": null,
+   "models": [
+    {
+     "source": "closingline",
+     "value": 9.155,
+     "p": null
+    }
+   ]
+  },
+  {
+   "player": "Eric Saubert",
+   "team": "SEA",
+   "market": "receptions",
+   "line": null,
+   "over_odds": null,
+   "under_odds": null,
+   "n_models": 1,
+   "n_over": 0,
+   "n_under": 0,
+   "avg_p_over": null,
+   "avg_p_yes": null,
+   "implied_over": null,
+   "implied_under": null,
+   "hit_rate": null,
+   "models": [
+    {
+     "source": "closingline",
+     "value": 0.8383,
+     "p": null
+    }
+   ]
+  },
+  {
+   "player": "Eric Saubert",
+   "team": "SEA",
+   "market": "atd",
+   "line": null,
+   "over_odds": 1500,
+   "under_odds": null,
+   "n_models": 1,
+   "n_over": 0,
+   "n_under": 0,
+   "avg_p_over": null,
+   "avg_p_yes": 0.051619987517701804,
+   "implied_over": 0.0625,
+   "implied_under": null,
+   "hit_rate": null,
+   "models": [
+    {
+     "source": "closingline",
+     "value": 0.051619987517701804,
+     "p": 0.051619987517701804
+    }
+   ],
+   "kalshi_yes": null,
+   "kalshi_note": "no market"
+  },
+  {
+   "player": "Velus Jones Jr.",
+   "team": "SEA",
+   "market": "rush_yds",
+   "line": null,
+   "over_odds": null,
+   "under_odds": null,
+   "n_models": 1,
+   "n_over": 0,
+   "n_under": 0,
+   "avg_p_over": null,
+   "avg_p_yes": null,
+   "implied_over": null,
+   "implied_under": null,
+   "hit_rate": null,
+   "models": [
+    {
+     "source": "closingline",
+     "value": 5.458,
+     "p": null
+    }
+   ]
+  },
+  {
+   "player": "Velus Jones Jr.",
+   "team": "SEA",
+   "market": "atd",
+   "line": null,
+   "over_odds": 850,
+   "under_odds": null,
+   "n_models": 1,
+   "n_over": 0,
+   "n_under": 0,
+   "avg_p_over": null,
+   "avg_p_yes": 0.03738332558948532,
+   "implied_over": 0.10526315789473684,
+   "implied_under": null,
+   "hit_rate": null,
+   "models": [
+    {
+     "source": "closingline",
+     "value": 0.03738332558948532,
+     "p": 0.03738332558948532
+    }
+   ],
+   "kalshi_yes": 0.065,
+   "kalshi_note": "exact"
+  },
+  {
+   "player": "Matthew Stafford",
+   "team": "LAR",
+   "market": "pass_td",
+   "line": 1.5,
+   "over_odds": 207,
+   "under_odds": -270,
+   "n_models": 1,
+   "n_over": 0,
+   "n_under": 1,
+   "avg_p_over": 0.43832306490536055,
+   "avg_p_yes": null,
+   "implied_over": 0.3257328990228013,
+   "implied_under": 0.7297297297297297,
+   "hit_rate": null,
+   "models": [
+    {
+     "source": "closingline",
+     "value": 1.3603,
+     "p": 0.43832306490536055
+    }
+   ],
+   "kalshi_over": null,
+   "kalshi_note": "no market",
+   "novig_over": 0.30861623154558343
+  },
+  {
+   "player": "Colby Parkinson",
+   "team": "LAR",
+   "market": "atd",
+   "line": null,
+   "over_odds": 370,
+   "under_odds": null,
+   "n_models": 1,
+   "n_over": 0,
+   "n_under": 0,
+   "avg_p_over": null,
+   "avg_p_yes": 0.2380695496746552,
+   "implied_over": 0.2127659574468085,
+   "implied_under": null,
+   "hit_rate": null,
+   "models": [
+    {
+     "source": "closingline",
+     "value": 0.2380695496746552,
+     "p": 0.2380695496746552
+    }
+   ],
+   "kalshi_yes": 0.20500000000000002,
+   "kalshi_note": "exact"
+  },
+  {
+   "player": "Konata Mumpfield",
+   "team": "LAR",
+   "market": "atd",
+   "line": null,
+   "over_odds": 400,
+   "under_odds": null,
+   "n_models": 1,
+   "n_over": 0,
+   "n_under": 0,
+   "avg_p_over": null,
+   "avg_p_yes": 0.23110433893351445,
+   "implied_over": 0.2,
+   "implied_under": null,
+   "hit_rate": null,
+   "models": [
+    {
+     "source": "closingline",
+     "value": 0.23110433893351445,
+     "p": 0.23110433893351445
+    }
+   ],
+   "kalshi_yes": 0.195,
+   "kalshi_note": "exact"
+  },
+  {
+   "player": "Tyler Higbee",
+   "team": "LAR",
+   "market": "atd",
+   "line": null,
+   "over_odds": 390,
+   "under_odds": null,
+   "n_models": 1,
+   "n_over": 0,
+   "n_under": 0,
+   "avg_p_over": null,
+   "avg_p_yes": 0.2007647931476294,
+   "implied_over": 0.20408163265306123,
+   "implied_under": null,
+   "hit_rate": null,
+   "models": [
+    {
+     "source": "closingline",
+     "value": 0.2007647931476294,
+     "p": 0.2007647931476294
+    }
+   ],
+   "kalshi_yes": 0.165,
+   "kalshi_note": "exact"
+  },
+  {
+   "player": "Kyren Williams",
+   "team": "LAR",
+   "market": "atd",
+   "line": null,
+   "over_odds": 270,
+   "under_odds": null,
+   "n_models": 1,
+   "n_over": 0,
+   "n_under": 0,
+   "avg_p_over": null,
+   "avg_p_yes": 0.30892021584114326,
+   "implied_over": 0.2702702702702703,
+   "implied_under": null,
+   "hit_rate": null,
+   "models": [
+    {
+     "source": "closingline",
+     "value": 0.30892021584114326,
+     "p": 0.30892021584114326
+    }
+   ],
+   "kalshi_yes": 0.245,
+   "kalshi_note": "exact"
+  },
+  {
+   "player": "Tutu Atwell",
+   "team": "LAR",
+   "market": "atd",
+   "line": null,
+   "over_odds": 1000,
+   "under_odds": null,
+   "n_models": 1,
+   "n_over": 0,
+   "n_under": 0,
+   "avg_p_over": null,
+   "avg_p_yes": 0.11077056975652655,
+   "implied_over": 0.09090909090909091,
+   "implied_under": null,
+   "hit_rate": null,
+   "models": [
+    {
+     "source": "closingline",
+     "value": 0.11077056975652655,
+     "p": 0.11077056975652655
+    }
+   ],
+   "kalshi_yes": 0.07500000000000001,
+   "kalshi_note": "exact"
+  },
+  {
+   "player": "Blake Corum",
+   "team": "LAR",
+   "market": "atd",
+   "line": null,
+   "over_odds": 125,
+   "under_odds": null,
+   "n_models": 1,
+   "n_over": 0,
+   "n_under": 0,
+   "avg_p_over": null,
+   "avg_p_yes": 0.44105265206288813,
+   "implied_over": 0.4444444444444444,
+   "implied_under": null,
+   "hit_rate": null,
+   "models": [
+    {
+     "source": "closingline",
+     "value": 0.44105265206288813,
+     "p": 0.44105265206288813
+    }
+   ],
+   "kalshi_yes": 0.425,
+   "kalshi_note": "exact"
+  },
+  {
+   "player": "CJ Daniels",
+   "team": "LAR",
+   "market": "atd",
+   "line": null,
+   "over_odds": 1000,
+   "under_odds": null,
+   "n_models": 1,
+   "n_over": 0,
+   "n_under": 0,
+   "avg_p_over": null,
+   "avg_p_yes": 0.07132830615871277,
+   "implied_over": 0.09090909090909091,
+   "implied_under": null,
+   "hit_rate": null,
+   "models": [
+    {
+     "source": "closingline",
+     "value": 0.07132830615871277,
+     "p": 0.07132830615871277
+    }
+   ],
+   "kalshi_yes": 0.065,
+   "kalshi_note": "exact"
+  },
+  {
+   "player": "Xavier Smith",
+   "team": "LAR",
+   "market": "atd",
+   "line": null,
+   "over_odds": 1300,
+   "under_odds": null,
+   "n_models": 1,
+   "n_over": 0,
+   "n_under": 0,
+   "avg_p_over": null,
+   "avg_p_yes": 0.0662999145736759,
+   "implied_over": 0.07142857142857142,
+   "implied_under": null,
+   "hit_rate": null,
+   "models": [
+    {
+     "source": "closingline",
+     "value": 0.0662999145736759,
+     "p": 0.0662999145736759
+    }
+   ],
+   "kalshi_yes": 0.07500000000000001,
+   "kalshi_note": "exact"
+  },
+  {
+   "player": "Max Klare",
+   "team": "LAR",
+   "market": "atd",
+   "line": null,
+   "over_odds": 850,
+   "under_odds": null,
+   "n_models": 1,
+   "n_over": 0,
+   "n_under": 0,
+   "avg_p_over": null,
+   "avg_p_yes": 0.05019635003780043,
+   "implied_over": 0.10526315789473684,
+   "implied_under": null,
+   "hit_rate": null,
+   "models": [
+    {
+     "source": "closingline",
+     "value": 0.05019635003780043,
+     "p": 0.05019635003780043
+    }
+   ],
+   "kalshi_yes": 0.095,
+   "kalshi_note": "exact"
+  },
+  {
+   "player": "Ronnie Rivers",
+   "team": "LAR",
+   "market": "rush_yds",
+   "line": null,
+   "over_odds": null,
+   "under_odds": null,
+   "n_models": 1,
+   "n_over": 0,
+   "n_under": 0,
+   "avg_p_over": null,
+   "avg_p_yes": null,
+   "implied_over": null,
+   "implied_under": null,
+   "hit_rate": null,
+   "models": [
+    {
+     "source": "closingline",
+     "value": 6.5343,
+     "p": null
+    }
+   ]
+  },
+  {
+   "player": "Ronnie Rivers",
+   "team": "LAR",
+   "market": "atd",
+   "line": null,
+   "over_odds": 2800,
+   "under_odds": null,
+   "n_models": 1,
+   "n_over": 0,
+   "n_under": 0,
+   "avg_p_over": null,
+   "avg_p_yes": 0.046198785699266165,
+   "implied_over": 0.034482758620689655,
+   "implied_under": null,
+   "hit_rate": null,
+   "models": [
+    {
+     "source": "closingline",
+     "value": 0.046198785699266165,
+     "p": 0.046198785699266165
+    }
+   ],
+   "kalshi_yes": null,
+   "kalshi_note": "no market"
+  },
+  {
+   "player": "Sam Darnold",
+   "team": "SEA",
+   "market": "atd",
+   "line": null,
+   "over_odds": 1700,
+   "under_odds": null,
+   "n_models": 1,
+   "n_over": 0,
+   "n_under": 0,
+   "avg_p_over": null,
+   "avg_p_yes": 0.027575282697402392,
+   "implied_over": 0.05555555555555555,
+   "implied_under": null,
+   "hit_rate": null,
+   "models": [
+    {
+     "source": "espn_proj",
+     "value": 0.027575282697402392,
+     "p": 0.027575282697402392
+    }
+   ],
+   "kalshi_yes": 0.055,
+   "kalshi_note": "exact"
+  },
+  {
+   "player": "Sam Darnold",
+   "team": "SEA",
+   "market": "pass_cmp",
+   "line": 18.5,
+   "over_odds": -127,
+   "under_odds": 100,
+   "n_models": 1,
+   "n_over": 0,
+   "n_under": 1,
+   "avg_p_over": 0.42238080331967287,
+   "avg_p_yes": null,
+   "implied_over": 0.5594713656387665,
+   "implied_under": 0.5,
+   "hit_rate": null,
+   "models": [
+    {
+     "source": "espn_proj",
+     "value": 17.91258044,
+     "p": 0.42238080331967287
+    }
+   ],
+   "kalshi_over": null,
+   "kalshi_note": "no market",
+   "novig_over": 0.528066528066528
+  },
+  {
+   "player": "Sam Darnold",
+   "team": "SEA",
+   "market": "pass_int",
+   "line": 0.5,
+   "over_odds": -139,
+   "under_odds": 109,
+   "n_models": 1,
+   "n_over": 1,
+   "n_under": 0,
+   "avg_p_over": 0.7879311817059362,
+   "avg_p_yes": null,
+   "implied_over": 0.5815899581589958,
+   "implied_under": 0.4784688995215311,
+   "hit_rate": null,
+   "models": [
+    {
+     "source": "espn_proj",
+     "value": 0.979558102,
+     "p": 0.7879311817059362
+    }
+   ],
+   "kalshi_over": null,
+   "kalshi_note": "no market",
+   "novig_over": 0.5486393080395082
+  },
+  {
+   "player": "Jason Myers",
+   "team": "SEA",
+   "market": "kick_pts",
+   "line": 7.5,
+   "over_odds": -112,
+   "under_odds": -114,
+   "n_models": 1,
+   "n_over": 0,
+   "n_under": 1,
+   "avg_p_over": 0.2532194450874202,
+   "avg_p_yes": null,
+   "implied_over": 0.5283018867924528,
+   "implied_under": 0.5327102803738317,
+   "hit_rate": null,
+   "models": [
+    {
+     "source": "espn_proj",
+     "value": 5.506821367,
+     "p": 0.2532194450874202
+    }
+   ],
+   "kalshi_over": null,
+   "kalshi_note": "no market",
+   "novig_over": 0.4979225527671597
+  },
+  {
+   "player": "Jaxon Smith-Njigba",
+   "team": "SEA",
+   "market": "rush_att",
+   "line": null,
+   "over_odds": null,
+   "under_odds": null,
+   "n_models": 2,
+   "n_over": 0,
+   "n_under": 0,
+   "avg_p_over": null,
+   "avg_p_yes": null,
+   "implied_over": null,
+   "implied_under": null,
+   "hit_rate": null,
+   "models": [
+    {
+     "source": "espn_proj",
+     "value": 0.30077315,
+     "p": null
+    },
+    {
+     "source": "fantasypros",
+     "value": 0.3,
+     "p": null
+    }
+   ]
+  },
+  {
+   "player": "Jaxon Smith-Njigba",
+   "team": "SEA",
+   "market": "rush_yds",
+   "line": null,
+   "over_odds": null,
+   "under_odds": null,
+   "n_models": 2,
+   "n_over": 0,
+   "n_under": 0,
+   "avg_p_over": null,
+   "avg_p_yes": null,
+   "implied_over": null,
+   "implied_under": null,
+   "hit_rate": null,
+   "models": [
+    {
+     "source": "espn_proj",
+     "value": 1.644361837,
+     "p": null
+    },
+    {
+     "source": "fantasypros",
+     "value": 1.7,
+     "p": null
+    }
+   ]
+  },
+  {
+   "player": "Emanuel Wilson",
+   "team": "SEA",
+   "market": "rush_att",
+   "line": null,
+   "over_odds": null,
+   "under_odds": null,
+   "n_models": 1,
+   "n_over": 0,
+   "n_under": 0,
+   "avg_p_over": null,
+   "avg_p_yes": null,
+   "implied_over": null,
+   "implied_under": null,
+   "hit_rate": null,
+   "models": [
+    {
+     "source": "espn_proj",
+     "value": 18.04638899,
+     "p": null
+    }
+   ]
+  },
+  {
+   "player": "AJ Barner",
+   "team": "SEA",
+   "market": "rush_att",
+   "line": null,
+   "over_odds": null,
+   "under_odds": null,
+   "n_models": 1,
+   "n_over": 0,
+   "n_under": 0,
+   "avg_p_over": null,
+   "avg_p_yes": null,
+   "implied_over": null,
+   "implied_under": null,
+   "hit_rate": null,
+   "models": [
+    {
+     "source": "espn_proj",
+     "value": 0.902319449,
+     "p": null
+    }
+   ]
+  },
+  {
+   "player": "Sam Darnold",
+   "team": "SEA",
+   "market": "rush_att",
+   "line": null,
+   "over_odds": null,
+   "under_odds": null,
+   "n_models": 1,
+   "n_over": 0,
+   "n_under": 0,
+   "avg_p_over": null,
+   "avg_p_yes": null,
+   "implied_over": null,
+   "implied_under": null,
+   "hit_rate": null,
+   "models": [
+    {
+     "source": "espn_proj",
+     "value": 1.730066791,
+     "p": null
+    }
+   ]
+  },
+  {
+   "player": "Rashid Shaheed",
+   "team": "SEA",
+   "market": "rush_att",
+   "line": null,
+   "over_odds": null,
+   "under_odds": null,
+   "n_models": 1,
+   "n_over": 0,
+   "n_under": 0,
+   "avg_p_over": null,
+   "avg_p_yes": null,
+   "implied_over": null,
+   "implied_under": null,
+   "hit_rate": null,
+   "models": [
+    {
+     "source": "espn_proj",
+     "value": 0.30077315,
+     "p": null
+    }
+   ]
+  },
+  {
+   "player": "Rashid Shaheed",
+   "team": "SEA",
+   "market": "rush_yds",
+   "line": null,
+   "over_odds": null,
+   "under_odds": null,
+   "n_models": 1,
+   "n_over": 0,
+   "n_under": 0,
+   "avg_p_over": null,
+   "avg_p_yes": null,
+   "implied_over": null,
+   "implied_under": null,
+   "hit_rate": null,
+   "models": [
+    {
+     "source": "espn_proj",
+     "value": 1.830900685,
+     "p": null
+    }
+   ]
+  }
+ ]
+}
