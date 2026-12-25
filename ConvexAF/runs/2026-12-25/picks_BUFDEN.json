@@ -1,11 +1,11 @@
 {
   "game_id": "BUF@DEN",
   "title": "Buffalo Bills @ Denver Broncos",
-  "subtitle": "Christmas Day · Week 16 · Empower Field at Mile High · Netflix",
-  "kickoff_et": "Fri Dec 25, 2026 · 4:30 PM ET",
-  "line_note": "Sportsbook line at 9:14 AM ET (RotoWire feed): BUF -3.0 (-120) / DEN +3.0 (+100), total 52.5 (o-114 / u-105), ML BUF -180 / DEN +151. Opened BUF -2.5 / 48.5. Mile High weather: 51°F, 5 mph gusts, dry. Kalshi/Polymarket re-priced live at render.",
-  "final_state_at": "9:20 AM ET (pre-inactives; official inactives ~3:00 PM ET)",
-  "top_slip": "A",
+  "subtitle": "Christmas Day \u00b7 Week 16 \u00b7 Empower Field at Mile High \u00b7 Netflix",
+  "kickoff_et": "Fri Dec 25, 2026 \u00b7 4:30 PM ET",
+  "line_note": "Sportsbook line at inactives check (ESPN/DraftKings, 3:11 PM ET): BUF -3, total 53.5 (o-105 / u-114), ML BUF -169 / DEN +142. Morning line was BUF -3.0 / total 52.5 (o-114 / u-105). Total moved up a point, against Under 52.5. Mile High weather: 55\u00b0F, 5 mph gusts. Kalshi/Polymarket re-priced live at render.",
+  "final_state_at": "3:11 PM ET (post-inactives; kickoff 4:30 PM ET)",
+  "top_slip": "B",
   "legs": {
     "under_525": {
       "kind": "game",
@@ -19,7 +19,7 @@
         "invert": true,
         "desc": "1 - 'Over 53.5' (nearest Kalshi strike; 52.5 interpolates ~50.2%)"
       },
-      "bear": "Total steamed 48.5 to 52.5 (62% handle on over) in pristine Mile High weather (51°F, 5 mph wind), and DEN is missing LBs Jonathon Cooper & Alex Singleton. Kalshi interpolates Under 52.5 near 50.2% (slightly below 51.2% break-even). Kept: 5-0 model unanimity under (45.1 to 50.9; avg P 62.3% = +11.1% edge)."
+      "bear": "POST-INACTIVES CUT: sportsbook total moved from 52.5 to 53.5 (under now -114 at 53.5), a point against Under 52.5. Polymarket Under 52.5 is 48.5%, below the 51.2% break-even. Kalshi Over 53.5 mid is 47.5%, so Under 53.5 is about 52.5%, but interpolating Kalshi to Under 52.5 is about 49.2% (morning interpolation was about 50.2%). Greg Rousseau is ACTIVE, and Denver RT Mike McGlinchey and DT Malcolm Roach are ACTIVE, so the questionable tags did not create a new under edge. Models were 5-0 under this morning, but the market moved through the number."
     },
     "allen_rush_u": {
       "kind": "prop",
@@ -35,7 +35,7 @@
           50
         ]
       },
-      "bear": "DEN missing LBs Jonathon Cooper & Alex Singleton could soften scramble contain, and Allen's legs are always live in a 1-seed battle. Kept: 4-0 models 7 to 19 yds under (Sasser 24.4, CL 28.2, ESPN 36.6, FP 36.0; avg 68.0% vs 52.2% implied), under in 9 of 14 games, Kalshi live 52.1% matches break-even."
+      "bear": "POST-INACTIVES HOLD: Josh Allen is active. Kalshi Allen 40+ mid 53.5% and 50+ mid 38.5%, essentially unchanged from the morning; interpolated Under 43.5 is about 52.5% vs 52.2% implied. Denver is still without LBs Jonathon Cooper and Alex Singleton. No inactive changes the rush-under case."
     },
     "jcoleman_rec_o": {
       "kind": "prop",
@@ -51,7 +51,7 @@
           15
         ]
       },
-      "bear": "RJ Harvey shares passing-down work; Kalshi 50.5% is 2.1 pts below book implied 52.6%. Kept: 3-0 models over (Sasser 17.0, CL 28.4, ESPN 12.9; avg 64.3%), hit 7/10 games, and if DEN OT Mike McGlinchey (Q) is limited, quicker checkdowns help."
+      "bear": "POST-INACTIVES HOLD: Jonah Coleman is not on Denver's inactive list. RT Mike McGlinchey is ACTIVE, so the possible checkdown boost from a limited McGlinchey is gone, but that was only a conditional plus, not the reason the leg was kept. 3-0 models still project the over. Kalshi Coleman 10+ mid 54.0% / 15+ mid 39.5%, interpolated Over 10.5 about 51.1% vs 52.6% implied."
     },
     "harvey_rec_u": {
       "kind": "prop",
@@ -67,7 +67,7 @@
           5
         ]
       },
-      "bear": "ESPN projects 4.43 (tight to 4.5); -152 juice (60.3% implied vs Kalshi 56.5%). Kept: 3-0 models under (Sasser 3.53, CL 2.36, ESPN 4.43; avg 70.5%), and correlates positively with Jonah Coleman absorbing RB receiving volume."
+      "bear": "POST-INACTIVES HOLD: RJ Harvey is not on Denver's inactive list. Kalshi Harvey 5+ receptions mid 44.5%, so Under 4.5 is about 55.5% vs 60.3% implied (morning Kalshi under 56.5%). 3-0 models still under. No status change to the DEN RB split."
     },
     "jcoleman_ftd": {
       "kind": "first_td",
@@ -82,18 +82,19 @@
         "series": "KXNFLFIRSTTD",
         "player": "Jonah Coleman"
       },
-      "bear": "Priced off Kalshi (~11.5c = +770); James Cook (17%) and Josh Allen (13.5%) command big red-zone share for BUF. Kept: highest ATD-share in the game (14.8%) vs 11.5% Kalshi, plus BUF missing DE Landon Jackson & DTs Zane Durant/Greg Gaines."
+      "bear": "POST-INACTIVES HOLD: Jonah Coleman is active. Kalshi first TD still bid 0.11 / ask 0.12, mid 11.5%, matching the +770 break-even. Model ATD share 14.8% remains above that price. Greg Rousseau being active is a small negative for Denver scoring, not enough to cut the longshot."
     }
   },
   "slips": [
     {
       "id": "A",
-      "name": "5-0 Under + 4-0 Allen rush under",
+      "name": "CUT after inactives: Under 52.5 removed; Allen rush under remains on Slip B",
       "legs": [
         "under_525",
         "allen_rush_u"
       ],
-      "corr": "Positive: fewer Josh Allen explosive scrambles reduce Buffalo scoring efficiency and support Under 52.5. Same game: SGP will reprice."
+      "corr": "Under 52.5 cut after the total moved to 53.5 and Polymarket priced Under 52.5 at 48.5%. Josh Allen under 43.5 rushing yards still holds and stays on Slip B.",
+      "status": "cut"
     },
     {
       "id": "B",
@@ -103,7 +104,8 @@
         "jcoleman_rec_o",
         "harvey_rec_u"
       ],
-      "corr": "Coleman rec yds over and Harvey receptions under correlate positively (shared DEN RB target pie). Allen rush under is independent (other offense). Same game."
+      "corr": "Coleman rec yds over and Harvey receptions under correlate positively (shared DEN RB target pie). Allen rush under is independent (other offense). Same game.",
+      "status": "hold"
     },
     {
       "id": "C",
@@ -111,10 +113,15 @@
       "legs": [
         "jcoleman_ftd"
       ],
-      "corr": "Single longshot."
+      "corr": "Single longshot.",
+      "status": "hold"
     }
   ],
   "cuts": [
+    {
+      "leg": "Under 52.5 (-105)",
+      "why": "POST-INACTIVES CUT: total moved from 52.5 to 53.5. Polymarket Under 52.5 is 48.5% vs 51.2% break-even. Kalshi interpolation to Under 52.5 is about 49.2%. Slip A is cut; Allen rush under stays on Slip B."
+    },
     {
       "leg": "Dalton Kincaid U41.5 rec yds (-110) & U3.5 receptions (-131)",
       "why": "MATCHUP + INJURY CUT: 3-0 models under, but @xEP_Network (7:44 AM ET) flags DEN as one of the 5 worst defenses vs TEs in the NFL, AND both starting DEN LBs (Alex Singleton, Jonathon Cooper) are OUT."
@@ -143,26 +150,37 @@
     }
   ],
   "inactives": {
-    "DEN": [
-      "LB Jonathon Cooper (Out)",
-      "LB Alex Singleton (Out)",
-      "TE Caleb Lohner (IR)",
-      "OT Mike McGlinchey (Questionable)",
-      "DT Malcolm Roach (Questionable)"
-    ],
     "BUF": [
-      "DE Landon Jackson (Out)",
-      "TE Keleki Latu (Out)",
+      "WR Skyler Bell (Inactive)",
+      "S Jalon Kilgore (Inactive)",
+      "OLB Mike Danna (Inactive)",
+      "T/G Jude Bowry (Inactive)",
+      "TE Keleki Latu (Inactive)",
+      "DL Landon Jackson (Inactive)",
       "DT Zane Durant (IR)",
       "DT Greg Gaines (IR)",
-      "LB Greg Rousseau (Questionable)"
+      "OLB Greg Rousseau (ACTIVE)"
+    ],
+    "DEN": [
+      "OLB Jonathon Cooper (Inactive - Ankle)",
+      "ILB Alex Singleton (Inactive - Ankle)",
+      "QB Sam Ehlinger (Inactive - QB3)",
+      "DT Tyler Onyedim (Inactive)",
+      "S Taylor Rapp (Inactive)",
+      "OL Kage Casey (Inactive)",
+      "TE Dallen Bentley (Inactive)",
+      "TE Caleb Lohner (IR)",
+      "OT Mike McGlinchey (ACTIVE)",
+      "DT Malcolm Roach (ACTIVE)"
     ]
   },
   "news": [
-    "Pre-inactives report (9:20 AM ET); official inactives drop ~3:00 PM ET for 4:30 PM ET kickoff.",
-    "AFC #1 seed battle in clean Mile High weather (51°F, 5 mph gusts, 0% precip).",
-    "Denver is without both starting LBs Jonathon Cooper and Alex Singleton (pushed us off Dalton Kincaid unders).",
-    "Monitor Questionable tags at 3:00 PM ET: DEN OT Mike McGlinchey, DEN DT Malcolm Roach, BUF EDGE Greg Rousseau."
+    "Post-inactives (3:11 PM ET): Under 52.5 CUT. Allen rush under, Jonah Coleman receiving-yards over, RJ Harvey receptions under, and Jonah Coleman first TD HOLD.",
+    "Official Bills inactives (team site, 3:09 PM ET): WR Skyler Bell, S Jalon Kilgore, OLB Mike Danna, T/G Jude Bowry, TE Keleki Latu, DL Landon Jackson. OLB Greg Rousseau is ACTIVE, returning after missing two games with a knee injury. An earlier X post claiming Rousseau was inactive was wrong.",
+    "Broncos inactives (Parker Gabriel / team post, 3:10 PM ET): OLB Jonathon Cooper, ILB Alex Singleton, QB Sam Ehlinger, DT Tyler Onyedim, S Taylor Rapp, OL Kage Casey, TE Dallen Bentley. RT Mike McGlinchey (ankle) and DT Malcolm Roach (illness) are both ACTIVE.",
+    "Josh Allen, Jonah Coleman and RJ Harvey are not on either inactive list.",
+    "Sportsbook total is 53.5 (o-105 / u-114), up from 52.5 this morning. Spread still BUF -3. Moneylines BUF -169 / DEN +142.",
+    "Weather remains calm at Mile High: 55\u00b0F, 5 mph gusts."
   ],
   "sources_used": [
     "Armchair Logan (API)",
@@ -202,8 +220,8 @@
     "TheModelManSam / ArmChairLogan / davidsasser / jakevenomapp / hedging_henry (no NFL picks posted in 5h window as of 9:18 AM ET)"
   ],
   "caveats": [
-    "Sportsbook prices are the 9:14 AM ET pull. Kalshi/Polymarket prices are fetched live each time this dashboard renders.",
-    "Official inactives are not yet out (expected ~3:00 PM ET). Re-check before kickoff.",
+    "Official inactives confirmed at 3:11 PM ET. Sportsbook game line checked via ESPN/DraftKings at 3:11 PM ET; prop book lines remain the 9:14 AM ET RotoWire pull. Kalshi/Polymarket prices fetched live at render.",
+    "Under 52.5 was cut after inactives. Slip A is no longer a play. Slip B and the Coleman first-TD longshot still stand.",
     "Same-game parlay pricing will differ from straight-multiplied odds shown.",
     "Analysis only. No bets placed, nothing posted."
   ]

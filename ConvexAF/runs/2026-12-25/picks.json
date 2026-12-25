@@ -1,174 +1,186 @@
 {
-  "game_id": "GB@CHI",
-  "title": "Green Bay Packers @ Chicago Bears",
-  "subtitle": "Christmas Day · Week 16 · Soldier Field · Netflix",
-  "kickoff_et": "Fri Dec 25, 2026 · 1:00 PM ET",
-  "line_note": "Sportsbook line at 11:35 AM ET (ESPN/DK): CHI -3.5 (-103) / GB +3.5 (-116), total 47.5 (o-114 / u-105), ML GB +151 / CHI -180. Opened CHI -4.5 / 48.5. Soldier Field confirmed: 30°F, 18–20 mph sustained WSW wind / 30–31 mph gusts. Kalshi/Polymarket re-priced live at render.",
-  "final_state_at": "11:35 AM ET (post-inactives confirmed; kickoff 1:00 PM ET)",
-  "top_slip": "A",
+  "game_id": "BUF@DEN",
+  "title": "Buffalo Bills @ Denver Broncos",
+  "subtitle": "Christmas Day \u00b7 Week 16 \u00b7 Empower Field at Mile High \u00b7 Netflix",
+  "kickoff_et": "Fri Dec 25, 2026 \u00b7 4:30 PM ET",
+  "line_note": "Sportsbook line at inactives check (ESPN/DraftKings, 3:11 PM ET): BUF -3, total 53.5 (o-105 / u-114), ML BUF -169 / DEN +142. Morning line was BUF -3.0 / total 52.5 (o-114 / u-105). Total moved up a point, against Under 52.5. Mile High weather: 55\u00b0F, 5 mph gusts. Kalshi/Polymarket re-priced live at render.",
+  "final_state_at": "3:11 PM ET (post-inactives; kickoff 4:30 PM ET)",
+  "top_slip": "B",
   "legs": {
-    "gb_spread": {
+    "under_525": {
       "kind": "game",
-      "market": "spread",
-      "side": "away",
-      "label": "Packers +3.5",
-      "price": -116,
+      "market": "total",
+      "side": "under",
+      "label": "Under 52.5",
+      "price": -105,
       "kalshi": {
-        "series": "KXNFLSPREAD",
-        "ticker": "KXNFLSPREAD-26DEC25GBCHI-CHI4",
+        "series": "KXNFLTOTAL",
+        "ticker": "KXNFLTOTAL-26DEC25BUFDEN-54",
         "invert": true,
-        "desc": "1 - 'Chicago wins by over 3.5'"
+        "desc": "1 - 'Over 53.5' (nearest Kalshi strike; 52.5 interpolates ~50.2%)"
       },
-      "bear": "Bears are 11-3 at home and get TE Colston Loveland back; 68% of spread handle is on CHI. Kept: 6 of 7 models on GB +3.5 (CHI -1.2 to -3.0), @dfskitchen 10k sims 53.0% GB +3.5, sharp line move from CHI -4.5 to -3.5, and Bears missing CBs Kyler Gordon & Clark Phillips III plus S Coby Bryant & Elijah Hicks."
+      "bear": "POST-INACTIVES CUT: sportsbook total moved from 52.5 to 53.5 (under now -114 at 53.5), a point against Under 52.5. Polymarket Under 52.5 is 48.5%, below the 51.2% break-even. Kalshi Over 53.5 mid is 47.5%, so Under 53.5 is about 52.5%, but interpolating Kalshi to Under 52.5 is about 49.2% (morning interpolation was about 50.2%). Greg Rousseau is ACTIVE, and Denver RT Mike McGlinchey and DT Malcolm Roach are ACTIVE, so the questionable tags did not create a new under edge. Models were 5-0 under this morning, but the market moved through the number."
     },
-    "jacobs_rec_u": {
+    "allen_rush_u": {
       "kind": "prop",
-      "player": "Josh Jacobs",
-      "market": "receptions",
-      "side": "under",
-      "label": "Josh Jacobs U3.5 receptions",
-      "kalshi": {
-        "series": "KXNFLREC",
-        "player": "Josh Jacobs",
-        "strikes": [
-          4
-        ]
-      },
-      "bear": "Heavy -173 juice; 20-30 mph Soldier Field wind could invite short RB checkdowns. Kept: 3-0 models decisively under (Sasser 1.83, CL 1.52, ESPN 2.79; avg 78.9% vs 63.4% implied), Kalshi live 64.0% sits ABOVE book implied, and Chris Brooks handles passing-down snaps."
-    },
-    "odunze_yds_u": {
-      "kind": "prop",
-      "player": "Rome Odunze",
-      "market": "rec_yds",
-      "side": "under",
-      "label": "Rome Odunze U58.5 rec yds",
-      "kalshi": {
-        "series": "KXNFLRECYDS",
-        "player": "Rome Odunze",
-        "strikes": [
-          60
-        ]
-      },
-      "bear": "Hit 40+ yds in 13/14 games (@MySpariEdge) and 58.5+ in 7/14; GB missing CBs Kamal Hadden & Brandon Cisse. Kept: 3-0 models under (Sasser 47.3, CL 58.2, ESPN 57.9), Soldier Field 20 mph sustained / 31 mph wind gusts directly cap downfield WR yardage, and TE Colston Loveland returns to share targets."
-    },
-    "love_rush_o": {
-      "kind": "prop",
-      "player": "Jordan Love",
+      "player": "Josh Allen",
       "market": "rush_yds",
-      "side": "over",
-      "label": "Jordan Love O5.5 rush yds",
+      "side": "under",
+      "label": "Josh Allen U43.5 rush yds",
       "kalshi": {
         "series": "KXNFLRSHYDS",
-        "player": "Jordan Love",
+        "player": "Josh Allen",
         "strikes": [
-          5,
-          10
+          40,
+          50
         ]
       },
-      "bear": "Hit over 5.5 in only 5/14 games; late kneel-downs can erase a 6-yard scramble. Kept: 3-0 models over (Sasser 10.1, CL 20.3, ESPN 7.0; avg 60.2% vs 53.9% implied), 30 mph wind encourages QB scrambles, and Bears LB Buddy Johnson is OUT."
+      "bear": "POST-INACTIVES HOLD: Josh Allen is active. Kalshi Allen 40+ mid 53.5% and 50+ mid 38.5%, essentially unchanged from the morning; interpolated Under 43.5 is about 52.5% vs 52.2% implied. Denver is still without LBs Jonathon Cooper and Alex Singleton. No inactive changes the rush-under case."
     },
-    "raymond_ftd": {
+    "jcoleman_rec_o": {
+      "kind": "prop",
+      "player": "Jonah Coleman",
+      "market": "rec_yds",
+      "side": "over",
+      "label": "Jonah Coleman O10.5 rec yds",
+      "kalshi": {
+        "series": "KXNFLRECYDS",
+        "player": "Jonah Coleman",
+        "strikes": [
+          10,
+          15
+        ]
+      },
+      "bear": "POST-INACTIVES HOLD: Jonah Coleman is not on Denver's inactive list. RT Mike McGlinchey is ACTIVE, so the possible checkdown boost from a limited McGlinchey is gone, but that was only a conditional plus, not the reason the leg was kept. 3-0 models still project the over. Kalshi Coleman 10+ mid 54.0% / 15+ mid 39.5%, interpolated Over 10.5 about 51.1% vs 52.6% implied."
+    },
+    "harvey_rec_u": {
+      "kind": "prop",
+      "player": "RJ Harvey",
+      "market": "receptions",
+      "side": "under",
+      "label": "RJ Harvey U4.5 receptions",
+      "kalshi": {
+        "series": "KXNFLREC",
+        "player": "RJ Harvey",
+        "strikes": [
+          4,
+          5
+        ]
+      },
+      "bear": "POST-INACTIVES HOLD: RJ Harvey is not on Denver's inactive list. Kalshi Harvey 5+ receptions mid 44.5%, so Under 4.5 is about 55.5% vs 60.3% implied (morning Kalshi under 56.5%). 3-0 models still under. No status change to the DEN RB split."
+    },
+    "jcoleman_ftd": {
       "kind": "first_td",
-      "player": "Kalif Raymond",
-      "label": "Kalif Raymond first TD",
-      "price": 2757,
+      "player": "Jonah Coleman",
+      "label": "Jonah Coleman first TD",
+      "price": 770,
       "model": {
-        "p": 0.058,
-        "source": "ATD-share method: model xTD 0.330 / 5.65 game xTD (avg of Sasser + ClosingLine ATD)"
+        "p": 0.148,
+        "source": "ATD-share method: model xTD 0.779 / 5.27 game xTD (also 10.6% in @dfskitchen 10k sims)"
       },
       "kalshi": {
         "series": "KXNFLFIRSTTD",
-        "player": "Kalif Raymond"
+        "player": "Jonah Coleman"
       },
-      "bear": "True longshot priced off Kalshi (~3.5c = +2757) since no sportsbook first-TD feed; 31 mph wind favors RBs (Jacobs/Swift) over WRs, though short red-zone rub/gadget plays give Raymond 5.8% ATD-share vs 3.5% market."
+      "bear": "POST-INACTIVES HOLD: Jonah Coleman is active. Kalshi first TD still bid 0.11 / ask 0.12, mid 11.5%, matching the +770 break-even. Model ATD share 14.8% remains above that price. Greg Rousseau being active is a small negative for Denver scoring, not enough to cut the longshot."
     }
   },
   "slips": [
     {
       "id": "A",
-      "name": "Packers +3.5 + wind-aligned unders",
+      "name": "CUT after inactives: Under 52.5 removed; Allen rush under remains on Slip B",
       "legs": [
-        "gb_spread",
-        "jacobs_rec_u",
-        "odunze_yds_u"
+        "under_525",
+        "allen_rush_u"
       ],
-      "corr": "Odunze under correlates positively with GB +3.5 (Bears pass game bottled up in 31 mph gusts). Jacobs under is mildly positive with GB controlling game script (fewer trailing checkdowns). Same game: SGP will reprice."
+      "corr": "Under 52.5 cut after the total moved to 53.5 and Polymarket priced Under 52.5 at 48.5%. Josh Allen under 43.5 rushing yards still holds and stays on Slip B.",
+      "status": "cut"
     },
     {
       "id": "B",
-      "name": "Packers +3.5 + Love scrambles",
+      "name": "Allen rush under + DEN RB pass-game split",
       "legs": [
-        "gb_spread",
-        "love_rush_o"
+        "allen_rush_u",
+        "jcoleman_rec_o",
+        "harvey_rec_u"
       ],
-      "corr": "Mildly positive: Love extending drives with his legs in 31 mph wind supports GB staying inside +3.5. Same game."
+      "corr": "Coleman rec yds over and Harvey receptions under correlate positively (shared DEN RB target pie). Allen rush under is independent (other offense). Same game.",
+      "status": "hold"
     },
     {
       "id": "C",
       "name": "First-TD longshot",
       "legs": [
-        "raymond_ftd"
+        "jcoleman_ftd"
       ],
-      "corr": "Single longshot."
+      "corr": "Single longshot.",
+      "status": "hold"
     }
   ],
   "cuts": [
     {
-      "leg": "Caleb Williams O237.5 pass yds (-112)",
-      "why": "WEATHER CUT: 4-0 models over (247-253), but Soldier Field forecast is 30°F with 20 mph sustained winds and 31 mph gusts (@Football__Gold: 20 mph wind games average 38 pts over 15 yrs). Kalshi live 49.7% is 3.1 pts below book implied 52.8%."
+      "leg": "Under 52.5 (-105)",
+      "why": "POST-INACTIVES CUT: total moved from 52.5 to 53.5. Polymarket Under 52.5 is 48.5% vs 51.2% break-even. Kalshi interpolation to Under 52.5 is about 49.2%. Slip A is cut; Allen rush under stays on Slip B."
     },
     {
-      "leg": "Kalif Raymond O22.5 rec yds (-111)",
-      "why": "WEATHER + DISPERSION CUT: Only 2 models with massive gap (Sasser 26.0 vs CL 49.5), TE Colston Loveland returns for CHI, 31 mph Soldier Field wind gusts, and Kalshi 49.6% below 52.6% implied."
+      "leg": "Dalton Kincaid U41.5 rec yds (-110) & U3.5 receptions (-131)",
+      "why": "MATCHUP + INJURY CUT: 3-0 models under, but @xEP_Network (7:44 AM ET) flags DEN as one of the 5 worst defenses vs TEs in the NFL, AND both starting DEN LBs (Alex Singleton, Jonathon Cooper) are OUT."
     },
     {
-      "leg": "Christian Watson O4.5 receptions (-145)",
-      "why": "WEATHER + PRICE CUT: Sasser projects under (4.37), -145 juice (59.2% implied vs Kalshi 56.5%), and 31 mph wind hurts deep-threat WR volume."
+      "leg": "Pat Bryant U60.5 rec yds (-114)",
+      "why": "KALSHI + DFS CUT: Kalshi live 47.8% is 5.5 pts below book implied 53.3%, and @dfskitchen 10k sims rate Bryant as top WR DFS value ($5,100)."
     },
     {
-      "leg": "D'Andre Swift U48.5 rush yds (-110)",
-      "why": "MATCHUP CUT: @xEP_Network flags GB as a top-4 RB rush matchup (110.1 rush yds/g allowed), 31 mph wind pushes Chicago run-heavy, and ESPN projects 52.3 over."
+      "leg": "Josh Allen O0.5 INTs (-135) & Bo Nix O34.5 pass att (-122)",
+      "why": "No Kalshi market to cross-check; high-variance binary INT prop; Nix pass att conflicts with Under 52.5."
+    },
+    {
+      "leg": "Troy Franklin O7.5 rec yds (-111)",
+      "why": "No Kalshi market; only 2 models on a thin WR4 depth role."
     }
   ],
   "fades": [
     {
-      "leg": "Game Over 47.5 (-114)",
-      "why": "87% of over handle is public, line dropped 48.5 -> 47.5, and 20 mph sustained / 31 mph gusts at Soldier Field make 47.5 a severe weather trap."
+      "leg": "Bills -3.0 (-120)",
+      "why": "Models lean DEN +3 (3-2); @dfskitchen (60.5%) & @MySpariEdge (59.5%) both put BUF ML below -180 implied 64.3%."
     },
     {
-      "leg": "Caleb Williams anytime TD (+425)",
-      "why": "Kalshi 18.5% sits below book implied 19.0%; thin +3.9% model edge on only 2 models."
+      "leg": "James Cook U93.5 rush yds (-113)",
+      "why": "Models split 2o/2u (Sasser 77 / CL 85 vs ESPN 95 / FP 96); @MySpariEdge notes Cook 3/3 for 80+ rush yds vs DEN and DEN missing two starting LBs."
     }
   ],
   "inactives": {
-    "CHI": [
-      "CB Kyler Gordon (Inactive - Hamstring)",
-      "CB Clark Phillips III (Inactive - Knee)",
-      "LB Buddy Johnson (Inactive - Hamstring)",
-      "RB Salvon Ahmed (Inactive)",
-      "DT Jordan van den Berg (Inactive)",
-      "QB Case Keenum (Inactive - Emergency 3rd QB)",
-      "S Coby Bryant (IR)",
-      "S Elijah Hicks (IR)",
-      "RB Zavier Scott (IR)"
+    "BUF": [
+      "WR Skyler Bell (Inactive)",
+      "S Jalon Kilgore (Inactive)",
+      "OLB Mike Danna (Inactive)",
+      "T/G Jude Bowry (Inactive)",
+      "TE Keleki Latu (Inactive)",
+      "DL Landon Jackson (Inactive)",
+      "DT Zane Durant (IR)",
+      "DT Greg Gaines (IR)",
+      "OLB Greg Rousseau (ACTIVE)"
     ],
-    "GB": [
-      "CB Kamal Hadden (Inactive - Hamstring)",
-      "CB Brandon Cisse (Inactive - Ankle)",
-      "RB Kaleb Johnson (Inactive - Healthy scratch; MarShawn Lloyd active)",
-      "C/G Jager Burton (Inactive)",
-      "G/T Donovan Jennings (Inactive)",
-      "G/T Travis Glover (Inactive)",
-      "DE Collin Oliver (IR)",
-      "DT Karl Brooks (IR)"
+    "DEN": [
+      "OLB Jonathon Cooper (Inactive - Ankle)",
+      "ILB Alex Singleton (Inactive - Ankle)",
+      "QB Sam Ehlinger (Inactive - QB3)",
+      "DT Tyler Onyedim (Inactive)",
+      "S Taylor Rapp (Inactive)",
+      "OL Kage Casey (Inactive)",
+      "TE Dallen Bentley (Inactive)",
+      "TE Caleb Lohner (IR)",
+      "OT Mike McGlinchey (ACTIVE)",
+      "DT Malcolm Roach (ACTIVE)"
     ]
   },
   "news": [
-    "Post-inactives confirmed (11:35 AM ET): All 5 slip legs HOLD. No surprise scratches among key skill players.",
-    "Packers DT Warren Brinson is ACTIVE (season debut, groin) and RB MarShawn Lloyd is ACTIVE (RB Kaleb Johnson inactive after drops last week).",
-    "Bears TE Colston Loveland is officially ACTIVE (back after 3 games) along with S Dillon Thieneman, Cam Lewis, and Austin Booker; CBs Kyler Gordon & Clark Phillips III and LB Buddy Johnson are officially INACTIVE.",
-    "SEVERE WIND CONFIRMED at Soldier Field: 30°F, 18–20 mph sustained WSW winds, 30–31 mph gusts (ESPN weather / NWS / beat reports).",
-    "Line steady at CHI -3.5 / 47.5 after sharp move from CHI -4.5 / 48.5."
+    "Post-inactives (3:11 PM ET): Under 52.5 CUT. Allen rush under, Jonah Coleman receiving-yards over, RJ Harvey receptions under, and Jonah Coleman first TD HOLD.",
+    "Official Bills inactives (team site, 3:09 PM ET): WR Skyler Bell, S Jalon Kilgore, OLB Mike Danna, T/G Jude Bowry, TE Keleki Latu, DL Landon Jackson. OLB Greg Rousseau is ACTIVE, returning after missing two games with a knee injury. An earlier X post claiming Rousseau was inactive was wrong.",
+    "Broncos inactives (Parker Gabriel / team post, 3:10 PM ET): OLB Jonathon Cooper, ILB Alex Singleton, QB Sam Ehlinger, DT Tyler Onyedim, S Taylor Rapp, OL Kage Casey, TE Dallen Bentley. RT Mike McGlinchey (ankle) and DT Malcolm Roach (illness) are both ACTIVE.",
+    "Josh Allen, Jonah Coleman and RJ Harvey are not on either inactive list.",
+    "Sportsbook total is 53.5 (o-105 / u-114), up from 52.5 this morning. Spread still BUF -3. Moneylines BUF -169 / DEN +142.",
+    "Weather remains calm at Mile High: 55\u00b0F, 5 mph gusts."
   ],
   "sources_used": [
     "Armchair Logan (API)",
@@ -208,7 +220,8 @@
     "TheModelManSam / ArmChairLogan / davidsasser / jakevenomapp / hedging_henry (no NFL picks posted in 5h window as of 9:18 AM ET)"
   ],
   "caveats": [
-    "Official inactives confirmed at 11:35 AM ET. Sportsbook game line verified live via ESPN/DK; prop book lines from 9:14 AM ET RotoWire pull. Kalshi/Polymarket prices fetched live at render.",
+    "Official inactives confirmed at 3:11 PM ET. Sportsbook game line checked via ESPN/DraftKings at 3:11 PM ET; prop book lines remain the 9:14 AM ET RotoWire pull. Kalshi/Polymarket prices fetched live at render.",
+    "Under 52.5 was cut after inactives. Slip A is no longer a play. Slip B and the Coleman first-TD longshot still stand.",
     "Same-game parlay pricing will differ from straight-multiplied odds shown.",
     "Analysis only. No bets placed, nothing posted."
   ]
